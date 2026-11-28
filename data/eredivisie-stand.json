@@ -3,13 +3,13 @@
     "positie": 1,
     "club": "PSV",
     "logo": "https://crests.football-data.org/674.png",
-    "gespeeld": 13,
-    "punten": 29,
-    "gewonnen": 9,
+    "gespeeld": 14,
+    "punten": 32,
+    "gewonnen": 10,
     "gelijk": 2,
     "verloren": 2,
-    "doelsaldo": 28,
-    "voor": 44,
+    "doelsaldo": 32,
+    "voor": 48,
     "tegen": 16
   },
   {
@@ -94,30 +94,43 @@
     "positie": 8,
     "club": "SC Cambuur-Leeuwarden",
     "logo": "https://crests.football-data.org/1909.png",
-    "gespeeld": 13,
-    "punten": 18,
+    "gespeeld": 14,
+    "punten": 19,
     "gewonnen": 5,
-    "gelijk": 3,
+    "gelijk": 4,
     "verloren": 5,
     "doelsaldo": -1,
-    "voor": 28,
-    "tegen": 29
+    "voor": 29,
+    "tegen": 30
   },
   {
     "positie": 9,
     "club": "Go Ahead Eagles",
     "logo": "https://crests.football-data.org/718.png",
-    "gespeeld": 13,
+    "gespeeld": 14,
     "punten": 17,
     "gewonnen": 4,
     "gelijk": 5,
-    "verloren": 4,
-    "doelsaldo": -4,
+    "verloren": 5,
+    "doelsaldo": -8,
     "voor": 24,
-    "tegen": 28
+    "tegen": 32
   },
   {
     "positie": 10,
+    "club": "SBV Excelsior",
+    "logo": "https://crests.football-data.org/670.png",
+    "gespeeld": 14,
+    "punten": 17,
+    "gewonnen": 5,
+    "gelijk": 2,
+    "verloren": 7,
+    "doelsaldo": -11,
+    "voor": 20,
+    "tegen": 31
+  },
+  {
+    "positie": 11,
     "club": "Groningen",
     "logo": "https://crests.football-data.org/677.png",
     "gespeeld": 14,
@@ -130,7 +143,7 @@
     "tegen": 32
   },
   {
-    "positie": 11,
+    "positie": 12,
     "club": "PEC Zwolle",
     "logo": "https://crests.football-data.org/684.png",
     "gespeeld": 13,
@@ -143,7 +156,7 @@
     "tegen": 25
   },
   {
-    "positie": 12,
+    "positie": 13,
     "club": "NEC",
     "logo": "https://crests.football-data.org/1915.png",
     "gespeeld": 13,
@@ -156,30 +169,17 @@
     "tegen": 25
   },
   {
-    "positie": 13,
-    "club": "SBV Excelsior",
-    "logo": "https://crests.football-data.org/670.png",
-    "gespeeld": 13,
-    "punten": 14,
-    "gewonnen": 4,
-    "gelijk": 2,
-    "verloren": 7,
-    "doelsaldo": -12,
-    "voor": 19,
-    "tegen": 31
-  },
-  {
     "positie": 14,
     "club": "Sparta",
     "logo": "https://crests.football-data.org/6806.png",
-    "gespeeld": 13,
-    "punten": 12,
+    "gespeeld": 14,
+    "punten": 13,
     "gewonnen": 3,
-    "gelijk": 3,
+    "gelijk": 4,
     "verloren": 7,
     "doelsaldo": -12,
-    "voor": 22,
-    "tegen": 34
+    "voor": 23,
+    "tegen": 35
   },
   {
     "positie": 15,
@@ -198,14 +198,14 @@
     "positie": 16,
     "club": "Telstar 1963",
     "logo": "https://crests.football-data.org/1912.png",
-    "gespeeld": 13,
+    "gespeeld": 14,
     "punten": 10,
     "gewonnen": 2,
     "gelijk": 4,
-    "verloren": 7,
-    "doelsaldo": -9,
+    "verloren": 8,
+    "doelsaldo": -10,
     "voor": 19,
-    "tegen": 28
+    "tegen": 29
   },
   {
     "positie": 17,
