@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "AFC Ajax 35+1",
+    "logo": "images/afc.png",
+    "gespeeld": 6,
+    "gewonnen": 5,
+    "gelijk": 1,
+    "verloren": 0,
+    "voor": 59,
+    "tegen": 11,
+    "doelsaldo": 48,
+    "punten": 16
+  },
+  {
+    "positie": 2,
     "club": "VVA/Spartaan 35+1",
     "logo": "",
     "gespeeld": 7,
@@ -13,7 +26,7 @@
     "punten": 16
   },
   {
-    "positie": 2,
+    "positie": 3,
     "club": "Geinburgia sv. 35+1",
     "logo": "",
     "gespeeld": 7,
@@ -26,7 +39,7 @@
     "punten": 15
   },
   {
-    "positie": 3,
+    "positie": 4,
     "club": "Meteoor De sv. 35+1",
     "logo": "",
     "gespeeld": 6,
@@ -39,7 +52,7 @@
     "punten": 14
   },
   {
-    "positie": 4,
+    "positie": 5,
     "club": "ZSGOWMS 35+1",
     "logo": "",
     "gespeeld": 7,
@@ -50,19 +63,6 @@
     "tegen": 13,
     "doelsaldo": 5,
     "punten": 14
-  },
-  {
-    "positie": 5,
-    "club": "AFC Ajax 35+1",
-    "logo": "images/afc.png",
-    "gespeeld": 5,
-    "gewonnen": 4,
-    "gelijk": 1,
-    "verloren": 0,
-    "voor": 41,
-    "tegen": 7,
-    "doelsaldo": 34,
-    "punten": 13
   },
   {
     "positie": 6,
@@ -94,13 +94,13 @@
     "positie": 8,
     "club": "Zuidoost United 35+1",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 2,
     "gelijk": 1,
-    "verloren": 2,
-    "voor": 19,
-    "tegen": 21,
-    "doelsaldo": -2,
+    "verloren": 3,
+    "voor": 23,
+    "tegen": 39,
+    "doelsaldo": -16,
     "punten": 7
   },
   {

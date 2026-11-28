@@ -3,13 +3,13 @@
     "positie": 1,
     "club": "SDOB 2",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 5,
     "gelijk": 1,
-    "verloren": 1,
-    "voor": 22,
-    "tegen": 12,
-    "doelsaldo": 10,
+    "verloren": 2,
+    "voor": 27,
+    "tegen": 18,
+    "doelsaldo": 9,
     "punten": 16
   },
   {
@@ -40,6 +40,19 @@
   },
   {
     "positie": 4,
+    "club": "Monnickendam 2",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 4,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 23,
+    "tegen": 22,
+    "doelsaldo": 1,
+    "punten": 13
+  },
+  {
+    "positie": 5,
     "club": "TOS-Actief 2",
     "logo": "",
     "gespeeld": 7,
@@ -52,7 +65,7 @@
     "punten": 12
   },
   {
-    "positie": 5,
+    "positie": 6,
     "club": "Marken sv. 2",
     "logo": "",
     "gespeeld": 8,
@@ -63,19 +76,6 @@
     "tegen": 22,
     "doelsaldo": 2,
     "punten": 12
-  },
-  {
-    "positie": 6,
-    "club": "Monnickendam 2",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 3,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 17,
-    "tegen": 17,
-    "doelsaldo": 0,
-    "punten": 10
   },
   {
     "positie": 7,
