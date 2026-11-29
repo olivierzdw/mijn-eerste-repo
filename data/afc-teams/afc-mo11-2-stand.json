@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "EVC MO11-1",
+    "logo": "",
+    "gespeeld": 6,
+    "gewonnen": 4,
+    "gelijk": 2,
+    "verloren": 0,
+    "voor": 16,
+    "tegen": 6,
+    "doelsaldo": 10,
+    "punten": 14
+  },
+  {
+    "positie": 2,
     "club": "AFC MO11-2",
     "logo": "images/afc.png",
     "gespeeld": 5,
@@ -13,29 +26,16 @@
     "punten": 12
   },
   {
-    "positie": 2,
-    "club": "EVC MO11-1",
-    "logo": "",
-    "gespeeld": 5,
-    "gewonnen": 3,
-    "gelijk": 2,
-    "verloren": 0,
-    "voor": 11,
-    "tegen": 6,
-    "doelsaldo": 5,
-    "punten": 11
-  },
-  {
     "positie": 3,
     "club": "ASC De Volewijckers MO11-1",
     "logo": "",
-    "gespeeld": 4,
+    "gespeeld": 5,
     "gewonnen": 3,
     "gelijk": 1,
-    "verloren": 0,
+    "verloren": 1,
     "voor": 10,
-    "tegen": 7,
-    "doelsaldo": 3,
+    "tegen": 12,
+    "doelsaldo": -2,
     "punten": 10
   },
   {

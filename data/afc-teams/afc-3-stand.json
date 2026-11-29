@@ -14,6 +14,19 @@
   },
   {
     "positie": 2,
+    "club": "Swift 6",
+    "logo": "",
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "gelijk": 2,
+    "verloren": 1,
+    "voor": 38,
+    "tegen": 16,
+    "doelsaldo": 22,
+    "punten": 14
+  },
+  {
+    "positie": 3,
     "club": "Sloterdijk avv. 2",
     "logo": "images/sloterdijk.png",
     "gespeeld": 7,
@@ -24,19 +37,6 @@
     "tegen": 8,
     "doelsaldo": 10,
     "punten": 14
-  },
-  {
-    "positie": 3,
-    "club": "Swift 6",
-    "logo": "",
-    "gespeeld": 6,
-    "gewonnen": 4,
-    "gelijk": 1,
-    "verloren": 1,
-    "voor": 33,
-    "tegen": 11,
-    "doelsaldo": 22,
-    "punten": 13
   },
   {
     "positie": 4,
@@ -55,14 +55,14 @@
     "positie": 5,
     "club": "TOS-Actief 3",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 2,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 2,
-    "voor": 17,
-    "tegen": 12,
+    "voor": 22,
+    "tegen": 17,
     "doelsaldo": 5,
-    "punten": 7
+    "punten": 8
   },
   {
     "positie": 6,

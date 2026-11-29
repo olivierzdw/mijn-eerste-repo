@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "SDOB 2",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 5,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 42,
+    "tegen": 30,
+    "doelsaldo": 12,
+    "punten": 16
+  },
+  {
+    "positie": 4,
     "club": "HYS 3",
     "logo": "",
     "gespeeld": 6,
@@ -39,56 +52,43 @@
     "punten": 15
   },
   {
-    "positie": 4,
-    "club": "SDOB 2",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 4,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 37,
-    "tegen": 26,
-    "doelsaldo": 11,
-    "punten": 13
-  },
-  {
     "positie": 5,
     "club": "SCPB'22 3",
     "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 4,
+    "gespeeld": 8,
+    "gewonnen": 5,
     "gelijk": 0,
     "verloren": 3,
-    "voor": 23,
-    "tegen": 18,
-    "doelsaldo": 5,
-    "punten": 12
+    "voor": 29,
+    "tegen": 20,
+    "doelsaldo": 9,
+    "punten": 15
   },
   {
     "positie": 6,
-    "club": "Hercules Zaandam sc 3",
+    "club": "SDZ 7",
     "logo": "",
     "gespeeld": 8,
     "gewonnen": 4,
-    "gelijk": 0,
-    "verloren": 4,
-    "voor": 33,
-    "tegen": 34,
-    "doelsaldo": -1,
-    "punten": 12
+    "gelijk": 2,
+    "verloren": 2,
+    "voor": 28,
+    "tegen": 22,
+    "doelsaldo": 6,
+    "punten": 14
   },
   {
     "positie": 7,
-    "club": "SDZ 7",
+    "club": "Hercules Zaandam sc 3",
     "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 3,
-    "gelijk": 2,
-    "verloren": 2,
-    "voor": 20,
-    "tegen": 17,
-    "doelsaldo": 3,
-    "punten": 11
+    "gespeeld": 9,
+    "gewonnen": 4,
+    "gelijk": 0,
+    "verloren": 5,
+    "voor": 37,
+    "tegen": 39,
+    "doelsaldo": -2,
+    "punten": 12
   },
   {
     "positie": 8,
@@ -118,19 +118,6 @@
   },
   {
     "positie": 10,
-    "club": "Sloterdijk avv. 3",
-    "logo": "images/sloterdijk.png",
-    "gespeeld": 8,
-    "gewonnen": 1,
-    "gelijk": 1,
-    "verloren": 6,
-    "voor": 14,
-    "tegen": 25,
-    "doelsaldo": -11,
-    "punten": 4
-  },
-  {
-    "positie": 11,
     "club": "WV-HEDW 4",
     "logo": "",
     "gespeeld": 8,
@@ -143,16 +130,29 @@
     "punten": 4
   },
   {
+    "positie": 11,
+    "club": "Sloterdijk avv. 3",
+    "logo": "images/sloterdijk.png",
+    "gespeeld": 9,
+    "gewonnen": 1,
+    "gelijk": 1,
+    "verloren": 7,
+    "voor": 16,
+    "tegen": 31,
+    "doelsaldo": -15,
+    "punten": 4
+  },
+  {
     "positie": 12,
     "club": "VVA/Spartaan, 4",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 0,
     "gelijk": 0,
-    "verloren": 7,
-    "voor": 15,
-    "tegen": 36,
-    "doelsaldo": -21,
+    "verloren": 8,
+    "voor": 20,
+    "tegen": 44,
+    "doelsaldo": -24,
     "punten": 0
   }
 ]

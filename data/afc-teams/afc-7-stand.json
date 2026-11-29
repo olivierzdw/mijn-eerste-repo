@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "SCPB'22 4",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 3,
+    "gelijk": 1,
+    "verloren": 6,
+    "voor": 23,
+    "tegen": 37,
+    "doelsaldo": -14,
+    "punten": 10
+  },
+  {
+    "positie": 10,
     "club": "Sporting Martinus 4",
     "logo": "",
     "gespeeld": 8,
@@ -117,7 +130,7 @@
     "punten": 9
   },
   {
-    "positie": 10,
+    "positie": 11,
     "club": "VVA/Spartaan, 5",
     "logo": "",
     "gespeeld": 8,
@@ -128,19 +141,6 @@
     "tegen": 32,
     "doelsaldo": 4,
     "punten": 9
-  },
-  {
-    "positie": 11,
-    "club": "SCPB'22 4",
-    "logo": "",
-    "gespeeld": 9,
-    "gewonnen": 2,
-    "gelijk": 1,
-    "verloren": 6,
-    "voor": 18,
-    "tegen": 34,
-    "doelsaldo": -16,
-    "punten": 7
   },
   {
     "positie": 12,
@@ -159,13 +159,13 @@
     "positie": 13,
     "club": "AFC 7",
     "logo": "images/afc.png",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 1,
     "gelijk": 0,
-    "verloren": 7,
-    "voor": 13,
-    "tegen": 58,
-    "doelsaldo": -45,
+    "verloren": 8,
+    "voor": 16,
+    "tegen": 63,
+    "doelsaldo": -47,
     "punten": 3
   },
   {
