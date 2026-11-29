@@ -1,12 +1,5 @@
 [
   {
-    "datum": "zo 28 november 12:30",
-    "thuis": "Meer De sv. 5",
-    "thuisLogo": "",
-    "uit": "AFC 6",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "za 5 december 13:00",
     "thuis": "Zouaven (de) 2",
     "thuisLogo": "",
@@ -88,6 +81,20 @@
     "thuis": "AFC 6",
     "thuisLogo": "images/afc.png",
     "uit": "Meer De sv. 7",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 8 mei 15:00",
+    "thuis": "AFC 6",
+    "thuisLogo": "images/afc.png",
+    "uit": "Meer De sv. 5",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 22 mei 15:00",
+    "thuis": "AFC 6",
+    "thuisLogo": "images/afc.png",
+    "uit": "Zouaven (de) 2",
     "uitLogo": ""
   }
 ]

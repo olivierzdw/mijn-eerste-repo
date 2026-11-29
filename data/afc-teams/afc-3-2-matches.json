@@ -1,12 +1,5 @@
 [
   {
-    "datum": "zo 28 november 15:00",
-    "thuis": "Swift 5",
-    "thuisLogo": "",
-    "uit": "AFC 3",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "za 5 december 16:00",
     "thuis": "Wartburgia asv 3",
     "thuisLogo": "",
@@ -75,5 +68,26 @@
     "thuisLogo": "images/afc.png",
     "uit": "vv Zwanenburg 2",
     "uitLogo": ""
+  },
+  {
+    "datum": "za 8 mei 15:00",
+    "thuis": "AFC 3",
+    "thuisLogo": "images/afc.png",
+    "uit": "Swift 5",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 15 mei 15:00",
+    "thuis": "AFC 3",
+    "thuisLogo": "images/afc.png",
+    "uit": "Wartburgia asv 3",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 22 mei 16:15",
+    "thuis": "Foresters 3",
+    "thuisLogo": "",
+    "uit": "AFC 3",
+    "uitLogo": "images/afc.png"
   }
 ]

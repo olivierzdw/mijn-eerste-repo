@@ -1,12 +1,5 @@
 [
   {
-    "datum": "zo 28 november 17:50",
-    "thuis": "DRC 45+1",
-    "thuisLogo": "",
-    "uit": "AFC 45+2",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "za 5 december 14:15",
     "thuis": "AFC 45+2",
     "thuisLogo": "images/afc.png",
@@ -95,6 +88,34 @@
     "thuis": "AFC 45+2",
     "thuisLogo": "images/afc.png",
     "uit": "DRC 45+1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 24 april 12:00",
+    "thuis": "Geinburgia sv. 45+1",
+    "thuisLogo": "",
+    "uit": "AFC 45+2",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 8 mei 13:00",
+    "thuis": "AFC 45+2",
+    "thuisLogo": "images/afc.png",
+    "uit": "ASV Arsenal 45+1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 15 mei 14:00",
+    "thuis": "ST Weesp FC/Muiden SC 45+1",
+    "thuisLogo": "",
+    "uit": "AFC 45+2",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 22 mei 15:00",
+    "thuis": "AFC 45+2",
+    "thuisLogo": "images/afc.png",
+    "uit": "GeuzenMiddenmeer 45+2",
     "uitLogo": ""
   }
 ]

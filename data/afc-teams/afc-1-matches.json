@@ -75,5 +75,33 @@
     "thuisLogo": "images/afc.png",
     "uit": "Ouderkerk sv. 1",
     "uitLogo": ""
+  },
+  {
+    "datum": "za 24 april 14:30",
+    "thuis": "AMVJ 1",
+    "thuisLogo": "",
+    "uit": "AFC 1",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 8 mei 14:30",
+    "thuis": "Nederhorst vv 1",
+    "thuisLogo": "",
+    "uit": "AFC 1",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 15 mei 15:00",
+    "thuis": "AFC 1",
+    "thuisLogo": "images/afc.png",
+    "uit": "Altius 1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 22 mei 14:30",
+    "thuis": "AH'78 1",
+    "thuisLogo": "",
+    "uit": "AFC 1",
+    "uitLogo": "images/afc.png"
   }
 ]

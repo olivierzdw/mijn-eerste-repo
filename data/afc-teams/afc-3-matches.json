@@ -82,5 +82,26 @@
     "thuisLogo": "",
     "uit": "AFC 3",
     "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "zo 18 april 16:00",
+    "thuis": "AFC 3",
+    "thuisLogo": "images/afc.png",
+    "uit": "VVA/Spartaan, 2",
+    "uitLogo": ""
+  },
+  {
+    "datum": "zo 9 mei 16:00",
+    "thuis": "AFC 3",
+    "thuisLogo": "images/afc.png",
+    "uit": "SCPB'22 2",
+    "uitLogo": ""
+  },
+  {
+    "datum": "zo 23 mei 16:00",
+    "thuis": "AFC 3",
+    "thuisLogo": "images/afc.png",
+    "uit": "DWS afc 2",
+    "uitLogo": "images/afc.png"
   }
 ]

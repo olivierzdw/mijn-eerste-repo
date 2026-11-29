@@ -1,12 +1,5 @@
 [
   {
-    "datum": "zo 28 november 10:30",
-    "thuis": "TOG 2",
-    "thuisLogo": "",
-    "uit": "AFC 9",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "za 5 december 12:30",
     "thuis": "WV-HEDW 9",
     "thuisLogo": "",
@@ -74,6 +67,20 @@
     "thuis": "AFC 9",
     "thuisLogo": "images/afc.png",
     "uit": "Meer De sv. 8",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 8 mei 15:00",
+    "thuis": "AFC 9",
+    "thuisLogo": "images/afc.png",
+    "uit": "TOG 2",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 22 mei 15:00",
+    "thuis": "AFC 9",
+    "thuisLogo": "images/afc.png",
+    "uit": "WV-HEDW 9",
     "uitLogo": ""
   }
 ]
