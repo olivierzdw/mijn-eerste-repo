@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "TABA afc 2",
+    "logo": "images/afc.png",
+    "gespeeld": 4,
+    "gewonnen": 4,
+    "gelijk": 0,
+    "verloren": 0,
+    "voor": 19,
+    "tegen": 7,
+    "doelsaldo": 12,
+    "punten": 12
+  },
+  {
+    "positie": 4,
     "club": "Rivierwijkers 2",
     "logo": "",
     "gespeeld": 8,
@@ -37,19 +50,6 @@
     "tegen": 35,
     "doelsaldo": -12,
     "punten": 11
-  },
-  {
-    "positie": 4,
-    "club": "TABA afc 2",
-    "logo": "images/afc.png",
-    "gespeeld": 3,
-    "gewonnen": 3,
-    "gelijk": 0,
-    "verloren": 0,
-    "voor": 13,
-    "tegen": 4,
-    "doelsaldo": 9,
-    "punten": 9
   },
   {
     "positie": 5,
@@ -68,13 +68,13 @@
     "positie": 6,
     "club": "PVCV 2",
     "logo": "",
-    "gespeeld": 6,
+    "gespeeld": 7,
     "gewonnen": 2,
     "gelijk": 1,
-    "verloren": 3,
-    "voor": 17,
-    "tegen": 16,
-    "doelsaldo": 1,
+    "verloren": 4,
+    "voor": 20,
+    "tegen": 22,
+    "doelsaldo": -2,
     "punten": 7
   },
   {

@@ -13,7 +13,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "827358",
     "heeftStand": true,
-    "aantalMatches": 14
+    "aantalMatches": 15
   },
   {
     "slug": "afc-2",
@@ -53,7 +53,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "827333",
     "heeftStand": true,
-    "aantalMatches": 14
+    "aantalMatches": 15
   },
   {
     "slug": "afc-7-2",
@@ -61,7 +61,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "827335",
     "heeftStand": true,
-    "aantalMatches": 14
+    "aantalMatches": 15
   },
   {
     "slug": "afc-8",
@@ -69,7 +69,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "827341",
     "heeftStand": true,
-    "aantalMatches": 13
+    "aantalMatches": 14
   },
   {
     "slug": "afc",
@@ -109,7 +109,7 @@
     "soort": "Senioren zondag",
     "pouleId": "827969",
     "heeftStand": true,
-    "aantalMatches": 13
+    "aantalMatches": 14
   },
   {
     "slug": "afc-6",
@@ -133,7 +133,7 @@
     "soort": "Senioren zondag",
     "pouleId": "827344",
     "heeftStand": true,
-    "aantalMatches": 12
+    "aantalMatches": 13
   },
   {
     "slug": "afc-o21",
@@ -144,26 +144,18 @@
     "aantalMatches": 2
   },
   {
-    "slug": "afc-mo10-1",
-    "naam": "AFC MO10-1",
-    "soort": "Meisjes",
-    "pouleId": null,
-    "heeftStand": false,
-    "aantalMatches": 2
+    "slug": "afc-vr1",
+    "naam": "AFC VR1",
+    "soort": "Vrouwen",
+    "pouleId": "826375",
+    "heeftStand": true,
+    "aantalMatches": 12
   },
   {
     "slug": "afc-mo11-1",
     "naam": "AFC MO11-1",
     "soort": "Meisjes",
     "pouleId": "843765",
-    "heeftStand": true,
-    "aantalMatches": 1
-  },
-  {
-    "slug": "afc-mo11-2",
-    "naam": "AFC MO11-2",
-    "soort": "Meisjes",
-    "pouleId": "843810",
     "heeftStand": true,
     "aantalMatches": 1
   },
@@ -176,14 +168,6 @@
     "aantalMatches": 1
   },
   {
-    "slug": "afc-mo13-1",
-    "naam": "AFC MO13-1",
-    "soort": "Meisjes",
-    "pouleId": "844978",
-    "heeftStand": true,
-    "aantalMatches": 2
-  },
-  {
     "slug": "afc-mo15-1",
     "naam": "AFC MO15-1",
     "soort": "Meisjes",
@@ -192,28 +176,12 @@
     "aantalMatches": 2
   },
   {
-    "slug": "afc-mo15-2",
-    "naam": "AFC MO15-2",
-    "soort": "Meisjes",
-    "pouleId": "836886",
-    "heeftStand": true,
-    "aantalMatches": 3
-  },
-  {
-    "slug": "afc-mo17-1",
-    "naam": "AFC MO17-1",
-    "soort": "Meisjes",
-    "pouleId": "844972",
-    "heeftStand": true,
-    "aantalMatches": 13
-  },
-  {
     "slug": "afc-351",
     "naam": "AFC 35+1",
     "soort": "Veteranen",
     "pouleId": "826661",
     "heeftStand": true,
-    "aantalMatches": 15
+    "aantalMatches": 16
   },
   {
     "slug": "afc-451",
@@ -221,7 +189,7 @@
     "soort": "Veteranen",
     "pouleId": "826673",
     "heeftStand": true,
-    "aantalMatches": 16
+    "aantalMatches": 17
   },
   {
     "slug": "afc-452",

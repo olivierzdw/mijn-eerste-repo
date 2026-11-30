@@ -1,12 +1,5 @@
 [
   {
-    "datum": "zo 29 november 11:00",
-    "thuis": "HVCH VR1",
-    "thuisLogo": "",
-    "uit": "AFC VR1",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "zo 6 december 13:30",
     "thuis": "AFC VR1",
     "thuisLogo": "images/afc.png",
@@ -65,6 +58,27 @@
   {
     "datum": "zo 11 april 12:00",
     "thuis": "Alverna VR1",
+    "thuisLogo": "",
+    "uit": "AFC VR1",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "zo 18 april 13:30",
+    "thuis": "AFC VR1",
+    "thuisLogo": "images/afc.png",
+    "uit": "SJO/SVO HaDee VR1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "zo 9 mei 13:30",
+    "thuis": "AFC VR1",
+    "thuisLogo": "images/afc.png",
+    "uit": "HVCH VR1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "ma 17 mei 11:30",
+    "thuis": "VVS 46 VR1",
     "thuisLogo": "",
     "uit": "AFC VR1",
     "uitLogo": "images/afc.png"

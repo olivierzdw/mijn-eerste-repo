@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "OJC Rosmalen VR1",
+    "logo": "",
+    "gespeeld": 7,
+    "gewonnen": 6,
+    "gelijk": 0,
+    "verloren": 1,
+    "voor": 37,
+    "tegen": 12,
+    "doelsaldo": 25,
+    "punten": 18
+  },
+  {
+    "positie": 2,
     "club": "AFC VR1",
     "logo": "images/afc.png",
     "gespeeld": 7,
@@ -13,7 +26,7 @@
     "punten": 17
   },
   {
-    "positie": 2,
+    "positie": 3,
     "club": "VVS 46 VR1",
     "logo": "",
     "gespeeld": 7,
@@ -24,19 +37,6 @@
     "tegen": 14,
     "doelsaldo": 6,
     "punten": 16
-  },
-  {
-    "positie": 3,
-    "club": "OJC Rosmalen VR1",
-    "logo": "",
-    "gespeeld": 6,
-    "gewonnen": 5,
-    "gelijk": 0,
-    "verloren": 1,
-    "voor": 27,
-    "tegen": 11,
-    "doelsaldo": 16,
-    "punten": 15
   },
   {
     "positie": 4,
@@ -53,6 +53,19 @@
   },
   {
     "positie": 5,
+    "club": "NSVV FC Kunde VR1",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 3,
+    "gelijk": 1,
+    "verloren": 5,
+    "voor": 13,
+    "tegen": 31,
+    "doelsaldo": -18,
+    "punten": 10
+  },
+  {
+    "positie": 6,
     "club": "HVCH VR1",
     "logo": "",
     "gespeeld": 7,
@@ -65,7 +78,7 @@
     "punten": 9
   },
   {
-    "positie": 6,
+    "positie": 7,
     "club": "Victoria Boys VR1",
     "logo": "",
     "gespeeld": 7,
@@ -78,7 +91,7 @@
     "punten": 9
   },
   {
-    "positie": 7,
+    "positie": 8,
     "club": "Prinses Irene VR1",
     "logo": "",
     "gespeeld": 7,
@@ -89,19 +102,6 @@
     "tegen": 11,
     "doelsaldo": 1,
     "punten": 8
-  },
-  {
-    "positie": 8,
-    "club": "NSVV FC Kunde VR1",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 2,
-    "gelijk": 1,
-    "verloren": 5,
-    "voor": 10,
-    "tegen": 29,
-    "doelsaldo": -19,
-    "punten": 7
   },
   {
     "positie": 9,
@@ -120,26 +120,26 @@
     "positie": 10,
     "club": "SJO/SVO HaDee VR1",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 1,
     "gelijk": 1,
-    "verloren": 5,
-    "voor": 7,
-    "tegen": 15,
-    "doelsaldo": -8,
+    "verloren": 6,
+    "voor": 8,
+    "tegen": 25,
+    "doelsaldo": -17,
     "punten": 4
   },
   {
     "positie": 11,
     "club": "Varsseveld VR1",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 0,
     "gelijk": 3,
-    "verloren": 4,
-    "voor": 3,
-    "tegen": 14,
-    "doelsaldo": -11,
+    "verloren": 5,
+    "voor": 5,
+    "tegen": 17,
+    "doelsaldo": -12,
     "punten": 3
   }
 ]
