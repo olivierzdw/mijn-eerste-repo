@@ -14,6 +14,19 @@
   },
   {
     "positie": 2,
+    "club": "FC Twente '65",
+    "logo": "https://crests.football-data.org/666.png",
+    "gespeeld": 14,
+    "punten": 30,
+    "gewonnen": 9,
+    "gelijk": 3,
+    "verloren": 2,
+    "doelsaldo": 20,
+    "voor": 33,
+    "tegen": 13
+  },
+  {
+    "positie": 3,
     "club": "Ajax",
     "logo": "https://crests.football-data.org/678.png",
     "gespeeld": 14,
@@ -24,19 +37,6 @@
     "doelsaldo": 20,
     "voor": 36,
     "tegen": 16
-  },
-  {
-    "positie": 3,
-    "club": "FC Twente '65",
-    "logo": "https://crests.football-data.org/666.png",
-    "gespeeld": 13,
-    "punten": 27,
-    "gewonnen": 8,
-    "gelijk": 3,
-    "verloren": 2,
-    "doelsaldo": 19,
-    "voor": 32,
-    "tegen": 13
   },
   {
     "positie": 4,
@@ -172,14 +172,14 @@
     "positie": 14,
     "club": "NEC",
     "logo": "https://crests.football-data.org/1915.png",
-    "gespeeld": 13,
+    "gespeeld": 14,
     "punten": 14,
     "gewonnen": 3,
     "gelijk": 5,
-    "verloren": 5,
-    "doelsaldo": -4,
+    "verloren": 6,
+    "doelsaldo": -5,
     "voor": 21,
-    "tegen": 25
+    "tegen": 26
   },
   {
     "positie": 15,
