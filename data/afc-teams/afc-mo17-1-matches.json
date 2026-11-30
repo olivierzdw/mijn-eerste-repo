@@ -1,12 +1,5 @@
 [
   {
-    "datum": "za 28 november 10:15",
-    "thuis": "Asperen MO17-1",
-    "thuisLogo": "",
-    "uit": "AFC MO17-1",
-    "uitLogo": "images/afc.png"
-  },
-  {
     "datum": "za 5 december 12:00",
     "thuis": "AFC MO17-1",
     "thuisLogo": "images/afc.png",
@@ -81,6 +74,20 @@
     "thuis": "AFC MO17-1",
     "thuisLogo": "images/afc.png",
     "uit": "Zuidoost United MO17-1",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 8 mei 13:00",
+    "thuis": "UVV MO17-1",
+    "thuisLogo": "",
+    "uit": "AFC MO17-1",
+    "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 22 mei 12:15",
+    "thuis": "AFC MO17-1",
+    "thuisLogo": "images/afc.png",
+    "uit": "FC Lisse MO17-1",
     "uitLogo": ""
   }
 ]
