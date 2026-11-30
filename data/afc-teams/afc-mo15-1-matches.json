@@ -7,10 +7,17 @@
     "uitLogo": "images/afc.png"
   },
   {
-    "datum": "za 12 december 10:00",
+    "datum": "za 12 december 10:15",
     "thuis": "AFC MO15-1",
     "thuisLogo": "images/afc.png",
     "uit": "DWS afc O14-1",
     "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 16 januari 13:00",
+    "thuis": "AFC MO15-1",
+    "thuisLogo": "images/afc.png",
+    "uit": "VVA/Spartaan O14-1",
+    "uitLogo": ""
   }
 ]

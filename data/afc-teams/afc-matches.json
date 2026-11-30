@@ -49,6 +49,13 @@
     "uitLogo": ""
   },
   {
+    "datum": "za 6 februari 15:00",
+    "thuis": "Kozakken Boys",
+    "thuisLogo": "",
+    "uit": "AFC",
+    "uitLogo": "images/afc.png"
+  },
+  {
     "datum": "za 13 februari 14:30",
     "thuis": "HHC Hardenberg",
     "thuisLogo": "",
@@ -131,12 +138,5 @@
     "thuisLogo": "",
     "uit": "AFC",
     "uitLogo": "images/afc.png"
-  },
-  {
-    "datum": "za 22 mei 15:30",
-    "thuis": "AFC",
-    "thuisLogo": "images/afc.png",
-    "uit": "IJsselmeervogels",
-    "uitLogo": ""
   }
 ]
