@@ -21,7 +21,7 @@
     "uitLogo": "images/afc.png"
   },
   {
-    "datum": "za 9 januari 15:00",
+    "datum": "za 9 januari 14:00",
     "thuis": "Kloetinge",
     "thuisLogo": "",
     "uit": "AFC",
@@ -138,5 +138,12 @@
     "thuisLogo": "",
     "uit": "AFC",
     "uitLogo": "images/afc.png"
+  },
+  {
+    "datum": "za 22 mei 15:30",
+    "thuis": "AFC",
+    "thuisLogo": "images/afc.png",
+    "uit": "IJsselmeervogels",
+    "uitLogo": ""
   }
 ]

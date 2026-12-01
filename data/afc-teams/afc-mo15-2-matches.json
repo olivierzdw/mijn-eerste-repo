@@ -14,10 +14,17 @@
     "uitLogo": "images/afc.png"
   },
   {
-    "datum": "za 12 december 10:00",
+    "datum": "za 12 december 08:30",
     "thuis": "AFC MO15-2",
     "thuisLogo": "images/afc.png",
     "uit": "TOS-Actief MO15-2",
+    "uitLogo": ""
+  },
+  {
+    "datum": "za 19 december 12:15",
+    "thuis": "AFC MO15-2",
+    "thuisLogo": "images/afc.png",
+    "uit": "WV-HEDW MO15-1",
     "uitLogo": ""
   }
 ]
