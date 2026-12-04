@@ -93,6 +93,19 @@
     },
     {
       "positie": 8,
+      "club": "Tottenham Hotspur FC",
+      "logo": "https://crests.football-data.org/73.png",
+      "gespeeld": 13,
+      "punten": 19,
+      "gewonnen": 5,
+      "gelijk": 4,
+      "verloren": 4,
+      "doelsaldo": 3,
+      "voor": 15,
+      "tegen": 12
+    },
+    {
+      "positie": 9,
       "club": "Chelsea FC",
       "logo": "https://crests.football-data.org/61.png",
       "gespeeld": 13,
@@ -105,7 +118,7 @@
       "tegen": 24
     },
     {
-      "positie": 9,
+      "positie": 10,
       "club": "Newcastle United FC",
       "logo": "https://crests.football-data.org/67.png",
       "gespeeld": 13,
@@ -118,7 +131,7 @@
       "tegen": 19
     },
     {
-      "positie": 10,
+      "positie": 11,
       "club": "Hull City AFC",
       "logo": "https://crests.football-data.org/322.png",
       "gespeeld": 13,
@@ -129,19 +142,6 @@
       "doelsaldo": 3,
       "voor": 17,
       "tegen": 14
-    },
-    {
-      "positie": 11,
-      "club": "Tottenham Hotspur FC",
-      "logo": "https://crests.football-data.org/73.png",
-      "gespeeld": 12,
-      "punten": 18,
-      "gewonnen": 5,
-      "gelijk": 3,
-      "verloren": 4,
-      "doelsaldo": 3,
-      "voor": 14,
-      "tegen": 11
     },
     {
       "positie": 12,
@@ -197,6 +197,19 @@
     },
     {
       "positie": 16,
+      "club": "Fulham FC",
+      "logo": "https://crests.football-data.org/63.png",
+      "gespeeld": 13,
+      "punten": 12,
+      "gewonnen": 2,
+      "gelijk": 6,
+      "verloren": 5,
+      "doelsaldo": -3,
+      "voor": 13,
+      "tegen": 16
+    },
+    {
+      "positie": 17,
       "club": "Ipswich Town FC",
       "logo": "https://crests.football-data.org/349.png",
       "gespeeld": 13,
@@ -207,19 +220,6 @@
       "doelsaldo": -9,
       "voor": 17,
       "tegen": 26
-    },
-    {
-      "positie": 17,
-      "club": "Fulham FC",
-      "logo": "https://crests.football-data.org/63.png",
-      "gespeeld": 12,
-      "punten": 11,
-      "gewonnen": 2,
-      "gelijk": 5,
-      "verloren": 5,
-      "doelsaldo": -3,
-      "voor": 12,
-      "tegen": 15
     },
     {
       "positie": 18,
@@ -1914,8 +1914,8 @@
     },
     {
       "positie": 15,
-      "club": "Grêmio FBPA",
-      "logo": "https://crests.football-data.org/1767.png",
+      "club": "Mirassol FC",
+      "logo": "https://crests.football-data.org/4364.png",
       "gespeeld": 38,
       "punten": 44,
       "gewonnen": 11,
@@ -1926,9 +1926,9 @@
       "tegen": 50
     },
     {
-      "positie": 15,
-      "club": "Mirassol FC",
-      "logo": "https://crests.football-data.org/4364.png",
+      "positie": 16,
+      "club": "Grêmio FBPA",
+      "logo": "https://crests.football-data.org/1767.png",
       "gespeeld": 38,
       "punten": 44,
       "gewonnen": 11,

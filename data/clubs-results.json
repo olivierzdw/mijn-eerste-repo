@@ -1836,6 +1836,17 @@
       "uitLogo": "https://crests.football-data.org/73.png",
       "thuisScore": 0,
       "uitScore": 2
+    },
+    {
+      "id": 560662,
+      "datum": "do 3 december",
+      "datumIso": "2026-12-03",
+      "thuis": "Tottenham Hotspur FC",
+      "thuisLogo": "https://crests.football-data.org/73.png",
+      "uit": "Fulham FC",
+      "uitLogo": "https://crests.football-data.org/63.png",
+      "thuisScore": 1,
+      "uitScore": 1
     }
   ],
   "65": [
@@ -3005,6 +3016,17 @@
       "uitLogo": "https://crests.football-data.org/bournemouth.png",
       "thuisScore": 1,
       "uitScore": 2
+    },
+    {
+      "id": 560662,
+      "datum": "do 3 december",
+      "datumIso": "2026-12-03",
+      "thuis": "Tottenham Hotspur FC",
+      "thuisLogo": "https://crests.football-data.org/73.png",
+      "uit": "Fulham FC",
+      "uitLogo": "https://crests.football-data.org/63.png",
+      "thuisScore": 1,
+      "uitScore": 1
     }
   ],
   "61": [
@@ -4912,6 +4934,17 @@
       "uitScore": 3
     },
     {
+      "id": 564857,
+      "datum": "wo 2 december",
+      "datumIso": "2026-12-02",
+      "thuis": "FC Barcelona",
+      "thuisLogo": "https://crests.football-data.org/81.png",
+      "uit": "Club Atlético de Madrid",
+      "uitLogo": "https://crests.football-data.org/78.png",
+      "thuisScore": 2,
+      "uitScore": 1
+    },
+    {
       "id": 575331,
       "datum": "wo 9 september",
       "datumIso": "2026-09-09",
@@ -5487,6 +5520,17 @@
       "uit": "Sevilla FC",
       "uitLogo": "https://crests.football-data.org/559.png",
       "thuisScore": 2,
+      "uitScore": 4
+    },
+    {
+      "id": 564855,
+      "datum": "wo 2 december",
+      "datumIso": "2026-12-02",
+      "thuis": "Real Sociedad de Fútbol",
+      "thuisLogo": "https://crests.football-data.org/92.png",
+      "uit": "Real Madrid CF",
+      "uitLogo": "https://crests.football-data.org/86.png",
+      "thuisScore": 0,
       "uitScore": 4
     }
   ],
@@ -6103,6 +6147,17 @@
       "uitScore": 2
     },
     {
+      "id": 564855,
+      "datum": "wo 2 december",
+      "datumIso": "2026-12-02",
+      "thuis": "Real Sociedad de Fútbol",
+      "thuisLogo": "https://crests.football-data.org/92.png",
+      "uit": "Real Madrid CF",
+      "uitLogo": "https://crests.football-data.org/86.png",
+      "thuisScore": 0,
+      "uitScore": 4
+    },
+    {
       "id": 575325,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -6312,6 +6367,17 @@
       "uitLogo": "https://crests.football-data.org/81.png",
       "thuisScore": 1,
       "uitScore": 5
+    },
+    {
+      "id": 564857,
+      "datum": "wo 2 december",
+      "datumIso": "2026-12-02",
+      "thuis": "FC Barcelona",
+      "thuisLogo": "https://crests.football-data.org/81.png",
+      "uit": "Club Atlético de Madrid",
+      "uitLogo": "https://crests.football-data.org/78.png",
+      "thuisScore": 2,
+      "uitScore": 1
     },
     {
       "id": 575329,
