@@ -136,6 +136,14 @@
     "aantalMatches": 12
   },
   {
+    "slug": "afc-vr1",
+    "naam": "AFC VR1",
+    "soort": "Vrouwen",
+    "pouleId": "826375",
+    "heeftStand": true,
+    "aantalMatches": 13
+  },
+  {
     "slug": "afc-mo17-1",
     "naam": "AFC MO17-1",
     "soort": "Meisjes",
