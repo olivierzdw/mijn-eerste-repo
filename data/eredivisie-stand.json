@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "Groningen",
+    "logo": "https://crests.football-data.org/677.png",
+    "gespeeld": 15,
+    "punten": 17,
+    "gewonnen": 4,
+    "gelijk": 5,
+    "verloren": 6,
+    "doelsaldo": -1,
+    "voor": 32,
+    "tegen": 33
+  },
+  {
+    "positie": 10,
     "club": "Go Ahead Eagles",
     "logo": "https://crests.football-data.org/718.png",
     "gespeeld": 14,
@@ -117,7 +130,7 @@
     "tegen": 32
   },
   {
-    "positie": 10,
+    "positie": 11,
     "club": "SBV Excelsior",
     "logo": "https://crests.football-data.org/670.png",
     "gespeeld": 14,
@@ -128,19 +141,6 @@
     "doelsaldo": -11,
     "voor": 20,
     "tegen": 31
-  },
-  {
-    "positie": 11,
-    "club": "Groningen",
-    "logo": "https://crests.football-data.org/677.png",
-    "gespeeld": 14,
-    "punten": 16,
-    "gewonnen": 4,
-    "gelijk": 4,
-    "verloren": 6,
-    "doelsaldo": -1,
-    "voor": 31,
-    "tegen": 32
   },
   {
     "positie": 12,
@@ -198,14 +198,14 @@
     "positie": 16,
     "club": "Telstar 1963",
     "logo": "https://crests.football-data.org/1912.png",
-    "gespeeld": 14,
-    "punten": 10,
+    "gespeeld": 15,
+    "punten": 11,
     "gewonnen": 2,
-    "gelijk": 4,
+    "gelijk": 5,
     "verloren": 8,
     "doelsaldo": -10,
-    "voor": 19,
-    "tegen": 29
+    "voor": 20,
+    "tegen": 30
   },
   {
     "positie": 17,
