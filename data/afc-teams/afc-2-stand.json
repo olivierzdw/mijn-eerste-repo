@@ -3,14 +3,14 @@
     "positie": 1,
     "club": "Waterwijk asc 2",
     "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 7,
+    "gespeeld": 9,
+    "gewonnen": 8,
     "gelijk": 1,
     "verloren": 0,
-    "voor": 32,
-    "tegen": 4,
-    "doelsaldo": 28,
-    "punten": 22
+    "voor": 37,
+    "tegen": 5,
+    "doelsaldo": 32,
+    "punten": 25
   },
   {
     "positie": 2,
@@ -29,14 +29,14 @@
     "positie": 3,
     "club": "FC Weesp 2",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 4,
-    "gelijk": 0,
+    "gelijk": 1,
     "verloren": 3,
-    "voor": 22,
-    "tegen": 14,
+    "voor": 23,
+    "tegen": 15,
     "doelsaldo": 8,
-    "punten": 12
+    "punten": 13
   },
   {
     "positie": 4,
@@ -66,19 +66,6 @@
   },
   {
     "positie": 6,
-    "club": "Swift 4",
-    "logo": "",
-    "gespeeld": 6,
-    "gewonnen": 4,
-    "gelijk": 1,
-    "verloren": 1,
-    "voor": 16,
-    "tegen": 10,
-    "doelsaldo": 6,
-    "punten": 10
-  },
-  {
-    "positie": 7,
     "club": "DTA Fortius asv 2",
     "logo": "images/fortius.png",
     "gespeeld": 7,
@@ -91,17 +78,30 @@
     "punten": 10
   },
   {
+    "positie": 7,
+    "club": "Swift 4",
+    "logo": "",
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "gelijk": 1,
+    "verloren": 2,
+    "voor": 17,
+    "tegen": 15,
+    "doelsaldo": 2,
+    "punten": 10
+  },
+  {
     "positie": 8,
     "club": "ASV Arsenal 2",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 2,
-    "gelijk": 2,
+    "gelijk": 3,
     "verloren": 3,
-    "voor": 23,
-    "tegen": 22,
+    "voor": 24,
+    "tegen": 23,
     "doelsaldo": 1,
-    "punten": 8
+    "punten": 9
   },
   {
     "positie": 9,
