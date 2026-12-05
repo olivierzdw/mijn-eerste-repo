@@ -66,6 +66,19 @@
   },
   {
     "positie": 6,
+    "club": "DRC MO11-1",
+    "logo": "",
+    "gespeeld": 6,
+    "gewonnen": 1,
+    "gelijk": 2,
+    "verloren": 3,
+    "voor": 17,
+    "tegen": 20,
+    "doelsaldo": -3,
+    "punten": 5
+  },
+  {
+    "positie": 7,
     "club": "Buitenboys sc. MO11-2",
     "logo": "",
     "gespeeld": 5,
@@ -78,29 +91,16 @@
     "punten": 3
   },
   {
-    "positie": 7,
-    "club": "DRC MO11-1",
-    "logo": "",
-    "gespeeld": 5,
-    "gewonnen": 0,
-    "gelijk": 2,
-    "verloren": 3,
-    "voor": 15,
-    "tegen": 19,
-    "doelsaldo": -4,
-    "punten": 2
-  },
-  {
     "positie": 8,
     "club": "Ouderkerk sv. MO11-1",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 0,
     "gelijk": 1,
-    "verloren": 4,
-    "voor": 15,
-    "tegen": 19,
-    "doelsaldo": -4,
+    "verloren": 5,
+    "voor": 16,
+    "tegen": 21,
+    "doelsaldo": -5,
     "punten": 1
   }
 ]
