@@ -136,12 +136,12 @@
     "aantalMatches": 13
   },
   {
-    "slug": "afc-mo11-2",
-    "naam": "AFC MO11-2",
+    "slug": "afc-mo10-1",
+    "naam": "AFC MO10-1",
     "soort": "Meisjes",
-    "pouleId": "843810",
-    "heeftStand": true,
-    "aantalMatches": 1
+    "pouleId": null,
+    "heeftStand": false,
+    "aantalMatches": 2
   },
   {
     "slug": "afc-351",
