@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "Buitenveldert sc. 5",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 6,
+    "gelijk": 0,
+    "verloren": 2,
+    "voor": 26,
+    "tegen": 17,
+    "doelsaldo": 9,
+    "punten": 18
+  },
+  {
+    "positie": 4,
     "club": "TABA afc 4",
     "logo": "images/afc.png",
     "gespeeld": 9,
@@ -39,20 +52,20 @@
     "punten": 17
   },
   {
-    "positie": 4,
-    "club": "Buitenveldert sc. 5",
+    "positie": 5,
+    "club": "JOS Watergraafsmeer 5",
     "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 5,
-    "gelijk": 0,
+    "gespeeld": 9,
+    "gewonnen": 4,
+    "gelijk": 3,
     "verloren": 2,
-    "voor": 24,
-    "tegen": 16,
+    "voor": 26,
+    "tegen": 18,
     "doelsaldo": 8,
     "punten": 15
   },
   {
-    "positie": 5,
+    "positie": 6,
     "club": "Wartburgia asv 8",
     "logo": "",
     "gespeeld": 7,
@@ -62,19 +75,6 @@
     "voor": 20,
     "tegen": 20,
     "doelsaldo": 0,
-    "punten": 12
-  },
-  {
-    "positie": 6,
-    "club": "JOS Watergraafsmeer 5",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 3,
-    "gelijk": 3,
-    "verloren": 2,
-    "voor": 21,
-    "tegen": 17,
-    "doelsaldo": 4,
     "punten": 12
   },
   {
@@ -107,13 +107,13 @@
     "positie": 9,
     "club": "TOG 2",
     "logo": "",
-    "gespeeld": 6,
+    "gespeeld": 7,
     "gewonnen": 1,
     "gelijk": 2,
-    "verloren": 3,
-    "voor": 13,
-    "tegen": 19,
-    "doelsaldo": -6,
+    "verloren": 4,
+    "voor": 14,
+    "tegen": 21,
+    "doelsaldo": -7,
     "punten": 5
   },
   {
@@ -133,13 +133,13 @@
     "positie": 11,
     "club": "RAP sv. 3",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 0,
     "gelijk": 1,
-    "verloren": 6,
-    "voor": 9,
-    "tegen": 37,
-    "doelsaldo": -28,
+    "verloren": 7,
+    "voor": 10,
+    "tegen": 42,
+    "doelsaldo": -32,
     "punten": 1
   }
 ]

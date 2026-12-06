@@ -66,6 +66,19 @@
   },
   {
     "positie": 6,
+    "club": "FC Weesp 1",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 5,
+    "gelijk": 0,
+    "verloren": 4,
+    "voor": 22,
+    "tegen": 13,
+    "doelsaldo": 9,
+    "punten": 15
+  },
+  {
+    "positie": 7,
     "club": "AMVJ 1",
     "logo": "",
     "gespeeld": 9,
@@ -76,19 +89,6 @@
     "tegen": 16,
     "doelsaldo": 1,
     "punten": 15
-  },
-  {
-    "positie": 7,
-    "club": "FC Weesp 1",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 4,
-    "gelijk": 0,
-    "verloren": 4,
-    "voor": 17,
-    "tegen": 13,
-    "doelsaldo": 4,
-    "punten": 12
   },
   {
     "positie": 8,
@@ -159,13 +159,13 @@
     "positie": 13,
     "club": "TOS-Actief 1",
     "logo": "",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 0,
     "gelijk": 1,
-    "verloren": 7,
+    "verloren": 8,
     "voor": 4,
-    "tegen": 26,
-    "doelsaldo": -22,
+    "tegen": 31,
+    "doelsaldo": -27,
     "punten": 1
   }
 ]

@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "CTO '70 vv 45+3",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 9,
+    "gelijk": 1,
+    "verloren": 0,
+    "voor": 61,
+    "tegen": 13,
+    "doelsaldo": 48,
+    "punten": 28
+  },
+  {
+    "positie": 2,
     "club": "AFC Ajax 45+1",
     "logo": "images/afc.png",
     "gespeeld": 9,
@@ -10,19 +23,6 @@
     "voor": 62,
     "tegen": 17,
     "doelsaldo": 45,
-    "punten": 25
-  },
-  {
-    "positie": 2,
-    "club": "CTO '70 vv 45+3",
-    "logo": "",
-    "gespeeld": 9,
-    "gewonnen": 8,
-    "gelijk": 1,
-    "verloren": 0,
-    "voor": 51,
-    "tegen": 13,
-    "doelsaldo": 38,
     "punten": 25
   },
   {
@@ -120,13 +120,13 @@
     "positie": 10,
     "club": "Buitenveldert sc. 45+1",
     "logo": "",
-    "gespeeld": 6,
+    "gespeeld": 7,
     "gewonnen": 3,
     "gelijk": 0,
-    "verloren": 3,
+    "verloren": 4,
     "voor": 14,
-    "tegen": 14,
-    "doelsaldo": 0,
+    "tegen": 24,
+    "doelsaldo": -10,
     "punten": 9
   },
   {

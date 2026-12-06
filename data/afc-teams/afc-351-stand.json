@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "ZSGOWMS 35+1",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 5,
+    "gelijk": 2,
+    "verloren": 1,
+    "voor": 20,
+    "tegen": 14,
+    "doelsaldo": 6,
+    "punten": 17
+  },
+  {
+    "positie": 4,
     "club": "VVA/Spartaan 35+1",
     "logo": "",
     "gespeeld": 8,
@@ -39,7 +52,7 @@
     "punten": 16
   },
   {
-    "positie": 4,
+    "positie": 5,
     "club": "Meteoor De sv. 35+1",
     "logo": "",
     "gespeeld": 7,
@@ -49,19 +62,6 @@
     "voor": 35,
     "tegen": 15,
     "doelsaldo": 20,
-    "punten": 14
-  },
-  {
-    "positie": 5,
-    "club": "ZSGOWMS 35+1",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 4,
-    "gelijk": 2,
-    "verloren": 1,
-    "voor": 18,
-    "tegen": 13,
-    "doelsaldo": 5,
     "punten": 14
   },
   {
@@ -120,13 +120,13 @@
     "positie": 10,
     "club": "AGB 35+1",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 0,
     "gelijk": 0,
-    "verloren": 5,
-    "voor": 7,
-    "tegen": 22,
-    "doelsaldo": -15,
+    "verloren": 6,
+    "voor": 8,
+    "tegen": 24,
+    "doelsaldo": -16,
     "punten": 0
   },
   {
