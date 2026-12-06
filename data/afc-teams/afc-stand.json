@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "Barendrecht",
+    "logo": "",
+    "gespeeld": 16,
+    "gewonnen": 7,
+    "gelijk": 2,
+    "verloren": 7,
+    "voor": 28,
+    "tegen": 27,
+    "doelsaldo": 1,
+    "punten": 23
+  },
+  {
+    "positie": 10,
     "club": "Jong Almere City FC",
     "logo": "",
     "gespeeld": 16,
@@ -115,19 +128,6 @@
     "tegen": 33,
     "doelsaldo": 3,
     "punten": 22
-  },
-  {
-    "positie": 10,
-    "club": "Barendrecht",
-    "logo": "",
-    "gespeeld": 15,
-    "gewonnen": 6,
-    "gelijk": 2,
-    "verloren": 7,
-    "voor": 25,
-    "tegen": 26,
-    "doelsaldo": -1,
-    "punten": 20
   },
   {
     "positie": 11,
@@ -224,13 +224,13 @@
     "positie": 18,
     "club": "ROHDA Raalte",
     "logo": "",
-    "gespeeld": 15,
+    "gespeeld": 16,
     "gewonnen": 0,
     "gelijk": 3,
-    "verloren": 12,
-    "voor": 13,
-    "tegen": 43,
-    "doelsaldo": -30,
+    "verloren": 13,
+    "voor": 14,
+    "tegen": 46,
+    "doelsaldo": -32,
     "punten": 3
   }
 ]

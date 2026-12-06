@@ -21,7 +21,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "826379",
     "heeftStand": true,
-    "aantalMatches": 13
+    "aantalMatches": 12
   },
   {
     "slug": "afc-3-2",
@@ -29,7 +29,7 @@
     "soort": "Senioren zaterdag",
     "pouleId": "826382",
     "heeftStand": true,
-    "aantalMatches": 14
+    "aantalMatches": 13
   },
   {
     "slug": "afc-4",
@@ -136,10 +136,10 @@
     "aantalMatches": 12
   },
   {
-    "slug": "afc-mo12-1",
-    "naam": "AFC MO12-1",
+    "slug": "afc-mo11-2",
+    "naam": "AFC MO11-2",
     "soort": "Meisjes",
-    "pouleId": "843476",
+    "pouleId": "843810",
     "heeftStand": true,
     "aantalMatches": 0
   },
@@ -149,7 +149,7 @@
     "soort": "Veteranen",
     "pouleId": "826661",
     "heeftStand": true,
-    "aantalMatches": 16
+    "aantalMatches": 15
   },
   {
     "slug": "afc-451",
