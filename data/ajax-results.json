@@ -138,5 +138,15 @@
     "uitLogo": "https://crests.football-data.org/678.png",
     "thuisScore": 1,
     "uitScore": 1
+  },
+  {
+    "id": 558811,
+    "datum": "zo 6 december",
+    "thuis": "Ajax",
+    "thuisLogo": "https://crests.football-data.org/678.png",
+    "uit": "FC Utrecht",
+    "uitLogo": "https://crests.football-data.org/676.png",
+    "thuisScore": 4,
+    "uitScore": 0
   }
 ]
