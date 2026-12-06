@@ -55,13 +55,13 @@
     "positie": 5,
     "club": "TOS-Actief 2",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 3,
     "gelijk": 3,
-    "verloren": 1,
-    "voor": 23,
-    "tegen": 15,
-    "doelsaldo": 8,
+    "verloren": 2,
+    "voor": 26,
+    "tegen": 20,
+    "doelsaldo": 6,
     "punten": 12
   },
   {
@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "HBOK 3",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 2,
+    "gelijk": 2,
+    "verloren": 4,
+    "voor": 21,
+    "tegen": 24,
+    "doelsaldo": -3,
+    "punten": 8
+  },
+  {
+    "positie": 10,
     "club": "AFC 4",
     "logo": "images/afc.png",
     "gespeeld": 9,
@@ -117,7 +130,7 @@
     "punten": 6
   },
   {
-    "positie": 10,
+    "positie": 11,
     "club": "Real Sranang sv. 2",
     "logo": "",
     "gespeeld": 9,
@@ -128,18 +141,5 @@
     "tegen": 39,
     "doelsaldo": -11,
     "punten": 6
-  },
-  {
-    "positie": 11,
-    "club": "HBOK 3",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 1,
-    "gelijk": 2,
-    "verloren": 4,
-    "voor": 16,
-    "tegen": 21,
-    "doelsaldo": -5,
-    "punten": 5
   }
 ]

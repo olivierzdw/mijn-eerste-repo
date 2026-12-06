@@ -53,6 +53,19 @@
   },
   {
     "positie": 5,
+    "club": "AGB 45+3",
+    "logo": "",
+    "gespeeld": 7,
+    "gewonnen": 4,
+    "gelijk": 0,
+    "verloren": 3,
+    "voor": 30,
+    "tegen": 28,
+    "doelsaldo": 2,
+    "punten": 12
+  },
+  {
+    "positie": 6,
     "club": "Real Sranang sv. 45+1",
     "logo": "",
     "gespeeld": 8,
@@ -65,7 +78,7 @@
     "punten": 12
   },
   {
-    "positie": 6,
+    "positie": 7,
     "club": "AMVJ 45+1",
     "logo": "",
     "gespeeld": 8,
@@ -76,19 +89,6 @@
     "tegen": 32,
     "doelsaldo": -5,
     "punten": 12
-  },
-  {
-    "positie": 7,
-    "club": "ASV Arsenal 45+2",
-    "logo": "",
-    "gespeeld": 9,
-    "gewonnen": 3,
-    "gelijk": 1,
-    "verloren": 5,
-    "voor": 19,
-    "tegen": 28,
-    "doelsaldo": -9,
-    "punten": 10
   },
   {
     "positie": 8,
@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "ASV Arsenal 45+2",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 3,
+    "gelijk": 1,
+    "verloren": 6,
+    "voor": 21,
+    "tegen": 33,
+    "doelsaldo": -12,
+    "punten": 10
+  },
+  {
+    "positie": 10,
     "club": "Buitenveldert sc. 45+1",
     "logo": "",
     "gespeeld": 6,
@@ -114,19 +127,6 @@
     "voor": 14,
     "tegen": 14,
     "doelsaldo": 0,
-    "punten": 9
-  },
-  {
-    "positie": 10,
-    "club": "AGB 45+3",
-    "logo": "",
-    "gespeeld": 6,
-    "gewonnen": 3,
-    "gelijk": 0,
-    "verloren": 3,
-    "voor": 25,
-    "tegen": 26,
-    "doelsaldo": -1,
     "punten": 9
   },
   {
