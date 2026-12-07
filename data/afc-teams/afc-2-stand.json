@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "DTA Fortius asv 2",
+    "logo": "images/fortius.png",
+    "gespeeld": 8,
+    "gewonnen": 4,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 28,
+    "tegen": 19,
+    "doelsaldo": 9,
+    "punten": 13
+  },
+  {
+    "positie": 4,
     "club": "FC Weesp 2",
     "logo": "",
     "gespeeld": 8,
@@ -39,20 +52,20 @@
     "punten": 13
   },
   {
-    "positie": 4,
+    "positie": 5,
     "club": "DVVA csv. 3",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 4,
     "gelijk": 0,
-    "verloren": 3,
-    "voor": 12,
-    "tegen": 21,
-    "doelsaldo": -9,
+    "verloren": 4,
+    "voor": 14,
+    "tegen": 25,
+    "doelsaldo": -11,
     "punten": 12
   },
   {
-    "positie": 5,
+    "positie": 6,
     "club": "Buitenboys sc. 2",
     "logo": "",
     "gespeeld": 8,
@@ -63,19 +76,6 @@
     "tegen": 21,
     "doelsaldo": 1,
     "punten": 11
-  },
-  {
-    "positie": 6,
-    "club": "DTA Fortius asv 2",
-    "logo": "images/fortius.png",
-    "gespeeld": 7,
-    "gewonnen": 3,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 24,
-    "tegen": 17,
-    "doelsaldo": 7,
-    "punten": 10
   },
   {
     "positie": 7,

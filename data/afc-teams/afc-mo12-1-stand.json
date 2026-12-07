@@ -66,19 +66,32 @@
   },
   {
     "positie": 6,
-    "club": "RODA '23 Rksv O12-5",
+    "club": "VVA/Spartaan O12-3",
     "logo": "",
     "gespeeld": 5,
     "gewonnen": 1,
-    "gelijk": 0,
-    "verloren": 4,
-    "voor": 16,
-    "tegen": 23,
-    "doelsaldo": -7,
-    "punten": 3
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 22,
+    "tegen": 21,
+    "doelsaldo": 1,
+    "punten": 4
   },
   {
     "positie": 7,
+    "club": "RODA '23 Rksv O12-5",
+    "logo": "",
+    "gespeeld": 6,
+    "gewonnen": 1,
+    "gelijk": 0,
+    "verloren": 5,
+    "voor": 20,
+    "tegen": 34,
+    "doelsaldo": -14,
+    "punten": 3
+  },
+  {
+    "positie": 8,
     "club": "HBC MO12-1",
     "logo": "",
     "gespeeld": 6,
@@ -89,18 +102,5 @@
     "tegen": 40,
     "doelsaldo": -28,
     "punten": 3
-  },
-  {
-    "positie": 8,
-    "club": "VVA/Spartaan O12-3",
-    "logo": "",
-    "gespeeld": 4,
-    "gewonnen": 0,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 11,
-    "tegen": 17,
-    "doelsaldo": -6,
-    "punten": 1
   }
 ]

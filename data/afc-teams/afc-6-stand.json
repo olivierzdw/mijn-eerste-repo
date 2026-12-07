@@ -27,19 +27,32 @@
   },
   {
     "positie": 3,
-    "club": "SDOB 2",
+    "club": "SDZ 7",
     "logo": "",
     "gespeeld": 9,
     "gewonnen": 5,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 42,
-    "tegen": 30,
-    "doelsaldo": 12,
-    "punten": 16
+    "gelijk": 2,
+    "verloren": 2,
+    "voor": 34,
+    "tegen": 24,
+    "doelsaldo": 10,
+    "punten": 17
   },
   {
     "positie": 4,
+    "club": "SDOB 2",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 5,
+    "gelijk": 1,
+    "verloren": 4,
+    "voor": 43,
+    "tegen": 33,
+    "doelsaldo": 10,
+    "punten": 16
+  },
+  {
+    "positie": 5,
     "club": "HYS 3",
     "logo": "",
     "gespeeld": 7,
@@ -52,7 +65,7 @@
     "punten": 15
   },
   {
-    "positie": 5,
+    "positie": 6,
     "club": "SCPB'22 3",
     "logo": "",
     "gespeeld": 8,
@@ -63,19 +76,6 @@
     "tegen": 20,
     "doelsaldo": 9,
     "punten": 15
-  },
-  {
-    "positie": 6,
-    "club": "SDZ 7",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 4,
-    "gelijk": 2,
-    "verloren": 2,
-    "voor": 28,
-    "tegen": 22,
-    "doelsaldo": 6,
-    "punten": 14
   },
   {
     "positie": 7,
@@ -94,13 +94,13 @@
     "positie": 8,
     "club": "AFC 6",
     "logo": "images/afc.png",
-    "gespeeld": 6,
+    "gespeeld": 7,
     "gewonnen": 3,
     "gelijk": 1,
-    "verloren": 2,
-    "voor": 14,
-    "tegen": 18,
-    "doelsaldo": -4,
+    "verloren": 3,
+    "voor": 16,
+    "tegen": 24,
+    "doelsaldo": -8,
     "punten": 10
   },
   {
@@ -146,13 +146,13 @@
     "positie": 12,
     "club": "VVA/Spartaan, 4",
     "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 0,
+    "gespeeld": 9,
+    "gewonnen": 1,
     "gelijk": 0,
     "verloren": 8,
-    "voor": 20,
-    "tegen": 44,
-    "doelsaldo": -24,
-    "punten": 0
+    "voor": 23,
+    "tegen": 45,
+    "doelsaldo": -22,
+    "punten": 3
   }
 ]
