@@ -4,14 +4,14 @@
       "positie": 1,
       "club": "Arsenal FC",
       "logo": "https://crests.football-data.org/57.png",
-      "gespeeld": 13,
-      "punten": 30,
+      "gespeeld": 14,
+      "punten": 31,
       "gewonnen": 9,
-      "gelijk": 3,
+      "gelijk": 4,
       "verloren": 1,
       "doelsaldo": 10,
-      "voor": 20,
-      "tegen": 10
+      "voor": 21,
+      "tegen": 11
     },
     {
       "positie": 2,
@@ -121,30 +121,17 @@
       "positie": 10,
       "club": "Tottenham Hotspur FC",
       "logo": "https://crests.football-data.org/73.png",
-      "gespeeld": 13,
-      "punten": 19,
+      "gespeeld": 14,
+      "punten": 20,
       "gewonnen": 5,
-      "gelijk": 4,
+      "gelijk": 5,
       "verloren": 4,
       "doelsaldo": 3,
-      "voor": 15,
-      "tegen": 12
+      "voor": 16,
+      "tegen": 13
     },
     {
       "positie": 11,
-      "club": "Newcastle United FC",
-      "logo": "https://crests.football-data.org/67.png",
-      "gespeeld": 13,
-      "punten": 19,
-      "gewonnen": 5,
-      "gelijk": 4,
-      "verloren": 4,
-      "doelsaldo": -1,
-      "voor": 18,
-      "tegen": 19
-    },
-    {
-      "positie": 12,
       "club": "Aston Villa FC",
       "logo": "https://crests.football-data.org/58.png",
       "gespeeld": 14,
@@ -157,17 +144,30 @@
       "tegen": 23
     },
     {
+      "positie": 12,
+      "club": "Newcastle United FC",
+      "logo": "https://crests.football-data.org/67.png",
+      "gespeeld": 14,
+      "punten": 19,
+      "gewonnen": 5,
+      "gelijk": 4,
+      "verloren": 5,
+      "doelsaldo": -2,
+      "voor": 18,
+      "tegen": 20
+    },
+    {
       "positie": 13,
       "club": "Everton FC",
       "logo": "https://crests.football-data.org/62.png",
-      "gespeeld": 13,
-      "punten": 17,
+      "gespeeld": 14,
+      "punten": 18,
       "gewonnen": 4,
-      "gelijk": 5,
+      "gelijk": 6,
       "verloren": 4,
       "doelsaldo": -3,
-      "voor": 14,
-      "tegen": 17
+      "voor": 16,
+      "tegen": 19
     },
     {
       "positie": 14,
@@ -199,14 +199,14 @@
       "positie": 16,
       "club": "Fulham FC",
       "logo": "https://crests.football-data.org/63.png",
-      "gespeeld": 13,
-      "punten": 12,
+      "gespeeld": 14,
+      "punten": 13,
       "gewonnen": 2,
-      "gelijk": 6,
+      "gelijk": 7,
       "verloren": 5,
       "doelsaldo": -3,
-      "voor": 13,
-      "tegen": 16
+      "voor": 15,
+      "tegen": 18
     },
     {
       "positie": 17,
@@ -223,6 +223,19 @@
     },
     {
       "positie": 18,
+      "club": "Sunderland AFC",
+      "logo": "https://crests.football-data.org/71.png",
+      "gespeeld": 14,
+      "punten": 12,
+      "gewonnen": 3,
+      "gelijk": 3,
+      "verloren": 8,
+      "doelsaldo": -11,
+      "voor": 10,
+      "tegen": 21
+    },
+    {
+      "positie": 19,
       "club": "Manchester United FC",
       "logo": "https://crests.football-data.org/66.png",
       "gespeeld": 14,
@@ -233,19 +246,6 @@
       "doelsaldo": -12,
       "voor": 18,
       "tegen": 30
-    },
-    {
-      "positie": 19,
-      "club": "Sunderland AFC",
-      "logo": "https://crests.football-data.org/71.png",
-      "gespeeld": 13,
-      "punten": 9,
-      "gewonnen": 2,
-      "gelijk": 3,
-      "verloren": 8,
-      "doelsaldo": -12,
-      "voor": 9,
-      "tegen": 21
     },
     {
       "positie": 20,
@@ -279,40 +279,40 @@
       "positie": 2,
       "club": "Real Madrid CF",
       "logo": "https://crests.football-data.org/86.png",
-      "gespeeld": 15,
-      "punten": 36,
+      "gespeeld": 16,
+      "punten": 37,
       "gewonnen": 12,
-      "gelijk": 0,
+      "gelijk": 1,
       "verloren": 3,
       "doelsaldo": 25,
-      "voor": 38,
-      "tegen": 13
+      "voor": 39,
+      "tegen": 14
     },
     {
       "positie": 3,
       "club": "Club Atlético de Madrid",
       "logo": "https://crests.football-data.org/78.png",
-      "gespeeld": 15,
+      "gespeeld": 16,
       "punten": 34,
       "gewonnen": 11,
       "gelijk": 1,
-      "verloren": 3,
-      "doelsaldo": 16,
-      "voor": 30,
-      "tegen": 14
+      "verloren": 4,
+      "doelsaldo": 15,
+      "voor": 35,
+      "tegen": 20
     },
     {
       "positie": 4,
       "club": "Real Betis Balompié",
       "logo": "https://crests.football-data.org/90.png",
-      "gespeeld": 14,
-      "punten": 27,
-      "gewonnen": 8,
+      "gespeeld": 15,
+      "punten": 30,
+      "gewonnen": 9,
       "gelijk": 3,
       "verloren": 3,
-      "doelsaldo": 4,
-      "voor": 21,
-      "tegen": 17
+      "doelsaldo": 5,
+      "voor": 27,
+      "tegen": 22
     },
     {
       "positie": 5,
@@ -355,6 +355,19 @@
     },
     {
       "positie": 8,
+      "club": "Athletic Club",
+      "logo": "https://crests.football-data.org/77.png",
+      "gespeeld": 14,
+      "punten": 20,
+      "gewonnen": 5,
+      "gelijk": 5,
+      "verloren": 4,
+      "doelsaldo": 4,
+      "voor": 20,
+      "tegen": 16
+    },
+    {
+      "positie": 9,
       "club": "Deportivo Alavés",
       "logo": "https://crests.football-data.org/263.png",
       "gespeeld": 15,
@@ -367,7 +380,7 @@
       "tegen": 21
     },
     {
-      "positie": 9,
+      "positie": 10,
       "club": "Real Racing Club de Santander",
       "logo": "https://crests.football-data.org/5335.png",
       "gespeeld": 15,
@@ -380,20 +393,20 @@
       "tegen": 35
     },
     {
-      "positie": 10,
-      "club": "Athletic Club",
-      "logo": "https://crests.football-data.org/77.png",
-      "gespeeld": 13,
+      "positie": 11,
+      "club": "CA Osasuna",
+      "logo": "https://crests.football-data.org/79.png",
+      "gespeeld": 15,
       "punten": 19,
       "gewonnen": 5,
       "gelijk": 4,
-      "verloren": 4,
-      "doelsaldo": 4,
-      "voor": 19,
-      "tegen": 15
+      "verloren": 6,
+      "doelsaldo": -8,
+      "voor": 16,
+      "tegen": 24
     },
     {
-      "positie": 11,
+      "positie": 12,
       "club": "RC Deportivo La Coruña",
       "logo": "https://crests.football-data.org/560.png",
       "gespeeld": 15,
@@ -406,7 +419,7 @@
       "tegen": 23
     },
     {
-      "positie": 12,
+      "positie": 13,
       "club": "Rayo Vallecano de Madrid",
       "logo": "https://crests.football-data.org/87.png",
       "gespeeld": 14,
@@ -419,7 +432,7 @@
       "tegen": 23
     },
     {
-      "positie": 13,
+      "positie": 14,
       "club": "RCD Espanyol de Barcelona",
       "logo": "https://crests.football-data.org/80.png",
       "gespeeld": 15,
@@ -432,20 +445,20 @@
       "tegen": 16
     },
     {
-      "positie": 14,
-      "club": "CA Osasuna",
-      "logo": "https://crests.football-data.org/79.png",
-      "gespeeld": 14,
+      "positie": 15,
+      "club": "Valencia CF",
+      "logo": "https://crests.football-data.org/95.png",
+      "gespeeld": 15,
       "punten": 16,
       "gewonnen": 4,
       "gelijk": 4,
-      "verloren": 6,
-      "doelsaldo": -10,
-      "voor": 14,
-      "tegen": 24
+      "verloren": 7,
+      "doelsaldo": -8,
+      "voor": 13,
+      "tegen": 21
     },
     {
-      "positie": 15,
+      "positie": 16,
       "club": "RC Celta de Vigo",
       "logo": "https://crests.football-data.org/558.png",
       "gespeeld": 15,
@@ -458,30 +471,17 @@
       "tegen": 18
     },
     {
-      "positie": 16,
-      "club": "Valencia CF",
-      "logo": "https://crests.football-data.org/95.png",
-      "gespeeld": 14,
-      "punten": 13,
-      "gewonnen": 3,
-      "gelijk": 4,
-      "verloren": 7,
-      "doelsaldo": -11,
-      "voor": 10,
-      "tegen": 21
-    },
-    {
       "positie": 17,
       "club": "Getafe CF",
       "logo": "https://crests.football-data.org/82.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 13,
       "gewonnen": 3,
       "gelijk": 4,
-      "verloren": 7,
-      "doelsaldo": -13,
+      "verloren": 8,
+      "doelsaldo": -16,
       "voor": 8,
-      "tegen": 21
+      "tegen": 24
     },
     {
       "positie": 18,
@@ -500,14 +500,14 @@
       "positie": 19,
       "club": "Elche CF",
       "logo": "https://crests.football-data.org/285.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 11,
       "gewonnen": 2,
       "gelijk": 5,
-      "verloren": 7,
-      "doelsaldo": -7,
+      "verloren": 8,
+      "doelsaldo": -9,
       "voor": 17,
-      "tegen": 24
+      "tegen": 26
     },
     {
       "positie": 20,
@@ -526,6 +526,19 @@
   "BL1": [
     {
       "positie": 1,
+      "club": "Borussia Dortmund",
+      "logo": "https://crests.football-data.org/4.png",
+      "gespeeld": 12,
+      "punten": 27,
+      "gewonnen": 8,
+      "gelijk": 3,
+      "verloren": 1,
+      "doelsaldo": 10,
+      "voor": 19,
+      "tegen": 9
+    },
+    {
+      "positie": 2,
       "club": "FC Bayern München",
       "logo": "https://crests.football-data.org/5.png",
       "gespeeld": 12,
@@ -538,7 +551,7 @@
       "tegen": 10
     },
     {
-      "positie": 2,
+      "positie": 3,
       "club": "Bayer 04 Leverkusen",
       "logo": "https://crests.football-data.org/3.png",
       "gespeeld": 12,
@@ -551,7 +564,7 @@
       "tegen": 19
     },
     {
-      "positie": 3,
+      "positie": 4,
       "club": "SC Freiburg",
       "logo": "https://crests.football-data.org/17.png",
       "gespeeld": 12,
@@ -562,19 +575,6 @@
       "doelsaldo": 11,
       "voor": 24,
       "tegen": 13
-    },
-    {
-      "positie": 4,
-      "club": "Borussia Dortmund",
-      "logo": "https://crests.football-data.org/4.png",
-      "gespeeld": 11,
-      "punten": 24,
-      "gewonnen": 7,
-      "gelijk": 3,
-      "verloren": 1,
-      "doelsaldo": 9,
-      "voor": 18,
-      "tegen": 9
     },
     {
       "positie": 5,
@@ -643,6 +643,19 @@
     },
     {
       "positie": 10,
+      "club": "SV 07 Elversberg",
+      "logo": "https://crests.football-data.org/719.png",
+      "gespeeld": 12,
+      "punten": 16,
+      "gewonnen": 5,
+      "gelijk": 1,
+      "verloren": 6,
+      "doelsaldo": -4,
+      "voor": 22,
+      "tegen": 26
+    },
+    {
+      "positie": 11,
       "club": "Hamburger SV",
       "logo": "https://crests.football-data.org/7.png",
       "gespeeld": 12,
@@ -655,20 +668,20 @@
       "tegen": 25
     },
     {
-      "positie": 11,
+      "positie": 12,
       "club": "VfB Stuttgart",
       "logo": "https://crests.football-data.org/10.png",
-      "gespeeld": 11,
+      "gespeeld": 12,
       "punten": 14,
       "gewonnen": 4,
       "gelijk": 2,
-      "verloren": 5,
-      "doelsaldo": 0,
-      "voor": 17,
-      "tegen": 17
+      "verloren": 6,
+      "doelsaldo": -3,
+      "voor": 19,
+      "tegen": 22
     },
     {
-      "positie": 12,
+      "positie": 13,
       "club": "1. FC Köln",
       "logo": "https://crests.football-data.org/1.png",
       "gespeeld": 12,
@@ -681,7 +694,7 @@
       "tegen": 17
     },
     {
-      "positie": 12,
+      "positie": 13,
       "club": "SC Paderborn 07",
       "logo": "https://crests.football-data.org/29.png",
       "gespeeld": 12,
@@ -694,7 +707,7 @@
       "tegen": 17
     },
     {
-      "positie": 14,
+      "positie": 15,
       "club": "TSG 1899 Hoffenheim",
       "logo": "https://crests.football-data.org/2.png",
       "gespeeld": 12,
@@ -707,30 +720,17 @@
       "tegen": 23
     },
     {
-      "positie": 15,
-      "club": "SV 07 Elversberg",
-      "logo": "https://crests.football-data.org/719.png",
-      "gespeeld": 11,
-      "punten": 13,
-      "gewonnen": 4,
-      "gelijk": 1,
-      "verloren": 6,
-      "doelsaldo": -7,
-      "voor": 17,
-      "tegen": 24
-    },
-    {
       "positie": 16,
       "club": "FC Schalke 04",
       "logo": "https://crests.football-data.org/6.png",
-      "gespeeld": 11,
+      "gespeeld": 12,
       "punten": 7,
       "gewonnen": 1,
       "gelijk": 4,
-      "verloren": 6,
-      "doelsaldo": -13,
+      "verloren": 7,
+      "doelsaldo": -14,
       "voor": 6,
-      "tegen": 19
+      "tegen": 20
     },
     {
       "positie": 17,
@@ -764,14 +764,14 @@
       "positie": 1,
       "club": "SS Lazio",
       "logo": "https://crests.football-data.org/110.png",
-      "gespeeld": 13,
-      "punten": 35,
+      "gespeeld": 14,
+      "punten": 36,
       "gewonnen": 11,
-      "gelijk": 2,
+      "gelijk": 3,
       "verloren": 0,
       "doelsaldo": 20,
-      "voor": 30,
-      "tegen": 10
+      "voor": 32,
+      "tegen": 12
     },
     {
       "positie": 2,
@@ -803,13 +803,13 @@
       "positie": 4,
       "club": "AC Milan",
       "logo": "https://crests.football-data.org/98.png",
-      "gespeeld": 13,
-      "punten": 30,
-      "gewonnen": 9,
+      "gespeeld": 14,
+      "punten": 33,
+      "gewonnen": 10,
       "gelijk": 3,
       "verloren": 1,
-      "doelsaldo": 15,
-      "voor": 29,
+      "doelsaldo": 16,
+      "voor": 30,
       "tegen": 14
     },
     {
@@ -840,6 +840,19 @@
     },
     {
       "positie": 7,
+      "club": "Juventus FC",
+      "logo": "https://crests.football-data.org/109.png",
+      "gespeeld": 14,
+      "punten": 24,
+      "gewonnen": 7,
+      "gelijk": 3,
+      "verloren": 4,
+      "doelsaldo": 8,
+      "voor": 23,
+      "tegen": 15
+    },
+    {
+      "positie": 8,
       "club": "Bologna FC 1909",
       "logo": "https://crests.football-data.org/103.png",
       "gespeeld": 14,
@@ -849,19 +862,6 @@
       "verloren": 4,
       "doelsaldo": 3,
       "voor": 18,
-      "tegen": 15
-    },
-    {
-      "positie": 8,
-      "club": "Juventus FC",
-      "logo": "https://crests.football-data.org/109.png",
-      "gespeeld": 13,
-      "punten": 21,
-      "gewonnen": 6,
-      "gelijk": 3,
-      "verloren": 4,
-      "doelsaldo": 4,
-      "voor": 19,
       "tegen": 15
     },
     {
@@ -881,14 +881,14 @@
       "positie": 10,
       "club": "Atalanta BC",
       "logo": "https://crests.football-data.org/102.png",
-      "gespeeld": 13,
-      "punten": 18,
+      "gespeeld": 14,
+      "punten": 19,
       "gewonnen": 5,
-      "gelijk": 3,
+      "gelijk": 4,
       "verloren": 5,
       "doelsaldo": -2,
-      "voor": 23,
-      "tegen": 25
+      "voor": 25,
+      "tegen": 27
     },
     {
       "positie": 11,
@@ -900,8 +900,8 @@
       "gelijk": 2,
       "verloren": 7,
       "doelsaldo": -7,
-      "voor": 14,
-      "tegen": 21
+      "voor": 15,
+      "tegen": 22
     },
     {
       "positie": 12,
@@ -926,8 +926,8 @@
       "gelijk": 3,
       "verloren": 7,
       "doelsaldo": -4,
-      "voor": 17,
-      "tegen": 21
+      "voor": 18,
+      "tegen": 22
     },
     {
       "positie": 14,
@@ -970,19 +970,6 @@
     },
     {
       "positie": 17,
-      "club": "Udinese Calcio",
-      "logo": "https://crests.football-data.org/115.png",
-      "gespeeld": 13,
-      "punten": 9,
-      "gewonnen": 2,
-      "gelijk": 3,
-      "verloren": 8,
-      "doelsaldo": -12,
-      "voor": 14,
-      "tegen": 26
-    },
-    {
-      "positie": 18,
       "club": "US Sassuolo Calcio",
       "logo": "https://crests.football-data.org/471.png",
       "gespeeld": 13,
@@ -995,17 +982,30 @@
       "tegen": 31
     },
     {
+      "positie": 18,
+      "club": "Udinese Calcio",
+      "logo": "https://crests.football-data.org/115.png",
+      "gespeeld": 14,
+      "punten": 9,
+      "gewonnen": 2,
+      "gelijk": 3,
+      "verloren": 9,
+      "doelsaldo": -16,
+      "voor": 14,
+      "tegen": 30
+    },
+    {
       "positie": 19,
       "club": "Parma Calcio 1913",
       "logo": "https://crests.football-data.org/112.png",
-      "gespeeld": 13,
+      "gespeeld": 14,
       "punten": 8,
       "gewonnen": 2,
       "gelijk": 2,
-      "verloren": 9,
-      "doelsaldo": -15,
+      "verloren": 10,
+      "doelsaldo": -16,
       "voor": 10,
-      "tegen": 25
+      "tegen": 26
     },
     {
       "positie": 20,
@@ -1037,6 +1037,19 @@
     },
     {
       "positie": 2,
+      "club": "Olympique de Marseille",
+      "logo": "https://crests.football-data.org/516.png",
+      "gespeeld": 13,
+      "punten": 24,
+      "gewonnen": 8,
+      "gelijk": 0,
+      "verloren": 5,
+      "doelsaldo": 10,
+      "voor": 27,
+      "tegen": 17
+    },
+    {
+      "positie": 3,
       "club": "Paris FC",
       "logo": "https://crests.football-data.org/1045.png",
       "gespeeld": 13,
@@ -1049,7 +1062,20 @@
       "tegen": 11
     },
     {
-      "positie": 3,
+      "positie": 4,
+      "club": "Olympique Lyonnais",
+      "logo": "https://crests.football-data.org/523.png",
+      "gespeeld": 13,
+      "punten": 23,
+      "gewonnen": 7,
+      "gelijk": 2,
+      "verloren": 4,
+      "doelsaldo": 6,
+      "voor": 19,
+      "tegen": 13
+    },
+    {
+      "positie": 5,
       "club": "AS Monaco FC",
       "logo": "https://crests.football-data.org/548.png",
       "gespeeld": 13,
@@ -1062,7 +1088,7 @@
       "tegen": 14
     },
     {
-      "positie": 4,
+      "positie": 6,
       "club": "Lille OSC",
       "logo": "https://crests.football-data.org/521.png",
       "gespeeld": 13,
@@ -1075,59 +1101,46 @@
       "tegen": 11
     },
     {
-      "positie": 5,
-      "club": "Olympique de Marseille",
-      "logo": "https://crests.football-data.org/516.png",
-      "gespeeld": 12,
-      "punten": 21,
-      "gewonnen": 7,
-      "gelijk": 0,
-      "verloren": 5,
-      "doelsaldo": 9,
-      "voor": 26,
-      "tegen": 17
-    },
-    {
-      "positie": 6,
+      "positie": 7,
       "club": "Stade Brestois 29",
       "logo": "https://crests.football-data.org/512.png",
-      "gespeeld": 12,
+      "gespeeld": 13,
       "punten": 21,
       "gewonnen": 6,
       "gelijk": 3,
-      "verloren": 3,
-      "doelsaldo": 8,
-      "voor": 20,
-      "tegen": 12
-    },
-    {
-      "positie": 7,
-      "club": "OGC Nice",
-      "logo": "https://crests.football-data.org/522.png",
-      "gespeeld": 12,
-      "punten": 20,
-      "gewonnen": 6,
-      "gelijk": 2,
       "verloren": 4,
-      "doelsaldo": 5,
-      "voor": 21,
+      "doelsaldo": 7,
+      "voor": 23,
       "tegen": 16
     },
     {
       "positie": 8,
-      "club": "Olympique Lyonnais",
-      "logo": "https://crests.football-data.org/523.png",
-      "gespeeld": 12,
+      "club": "OGC Nice",
+      "logo": "https://crests.football-data.org/522.png",
+      "gespeeld": 13,
       "punten": 20,
       "gewonnen": 6,
       "gelijk": 2,
-      "verloren": 4,
-      "doelsaldo": 5,
-      "voor": 17,
-      "tegen": 12
+      "verloren": 5,
+      "doelsaldo": 4,
+      "voor": 21,
+      "tegen": 17
     },
     {
       "positie": 9,
+      "club": "Stade Rennais FC 1901",
+      "logo": "https://crests.football-data.org/529.png",
+      "gespeeld": 13,
+      "punten": 20,
+      "gewonnen": 6,
+      "gelijk": 2,
+      "verloren": 5,
+      "doelsaldo": 0,
+      "voor": 28,
+      "tegen": 28
+    },
+    {
+      "positie": 10,
       "club": "FC Lorient",
       "logo": "https://crests.football-data.org/525.png",
       "gespeeld": 13,
@@ -1140,7 +1153,7 @@
       "tegen": 11
     },
     {
-      "positie": 10,
+      "positie": 11,
       "club": "Racing Club de Lens",
       "logo": "https://crests.football-data.org/546.png",
       "gespeeld": 13,
@@ -1153,7 +1166,7 @@
       "tegen": 19
     },
     {
-      "positie": 11,
+      "positie": 12,
       "club": "Toulouse FC",
       "logo": "https://crests.football-data.org/511.png",
       "gespeeld": 13,
@@ -1164,19 +1177,6 @@
       "doelsaldo": 0,
       "voor": 19,
       "tegen": 19
-    },
-    {
-      "positie": 12,
-      "club": "Stade Rennais FC 1901",
-      "logo": "https://crests.football-data.org/529.png",
-      "gespeeld": 12,
-      "punten": 17,
-      "gewonnen": 5,
-      "gelijk": 2,
-      "verloren": 5,
-      "doelsaldo": -1,
-      "voor": 24,
-      "tegen": 25
     },
     {
       "positie": 13,
@@ -1221,14 +1221,14 @@
       "positie": 16,
       "club": "ES Troyes AC",
       "logo": "https://crests.football-data.org/531.png",
-      "gespeeld": 12,
+      "gespeeld": 13,
       "punten": 11,
       "gewonnen": 3,
       "gelijk": 2,
-      "verloren": 7,
-      "doelsaldo": -11,
-      "voor": 11,
-      "tegen": 22
+      "verloren": 8,
+      "doelsaldo": -12,
+      "voor": 12,
+      "tegen": 24
     },
     {
       "positie": 17,
@@ -1273,32 +1273,45 @@
     },
     {
       "positie": 2,
-      "club": "FC Twente '65",
-      "logo": "https://crests.football-data.org/666.png",
-      "gespeeld": 14,
-      "punten": 30,
+      "club": "AFC Ajax",
+      "logo": "https://crests.football-data.org/678.png",
+      "gespeeld": 15,
+      "punten": 32,
       "gewonnen": 9,
-      "gelijk": 3,
-      "verloren": 2,
-      "doelsaldo": 20,
-      "voor": 33,
-      "tegen": 13
+      "gelijk": 5,
+      "verloren": 1,
+      "doelsaldo": 24,
+      "voor": 40,
+      "tegen": 16
     },
     {
       "positie": 3,
-      "club": "AFC Ajax",
-      "logo": "https://crests.football-data.org/678.png",
-      "gespeeld": 14,
-      "punten": 29,
-      "gewonnen": 8,
-      "gelijk": 5,
-      "verloren": 1,
-      "doelsaldo": 20,
-      "voor": 36,
+      "club": "FC Twente '65",
+      "logo": "https://crests.football-data.org/666.png",
+      "gespeeld": 15,
+      "punten": 30,
+      "gewonnen": 9,
+      "gelijk": 3,
+      "verloren": 3,
+      "doelsaldo": 19,
+      "voor": 35,
       "tegen": 16
     },
     {
       "positie": 4,
+      "club": "SC Heerenveen",
+      "logo": "https://crests.football-data.org/673.png",
+      "gespeeld": 15,
+      "punten": 30,
+      "gewonnen": 9,
+      "gelijk": 3,
+      "verloren": 3,
+      "doelsaldo": 12,
+      "voor": 31,
+      "tegen": 19
+    },
+    {
+      "positie": 5,
       "club": "AZ",
       "logo": "https://crests.football-data.org/682.png",
       "gespeeld": 15,
@@ -1309,19 +1322,6 @@
       "doelsaldo": 11,
       "voor": 31,
       "tegen": 20
-    },
-    {
-      "positie": 5,
-      "club": "SC Heerenveen",
-      "logo": "https://crests.football-data.org/673.png",
-      "gespeeld": 15,
-      "punten": 27,
-      "gewonnen": 8,
-      "gelijk": 3,
-      "verloren": 4,
-      "doelsaldo": 10,
-      "voor": 29,
-      "tegen": 19
     },
     {
       "positie": 6,
@@ -1351,19 +1351,32 @@
     },
     {
       "positie": 8,
-      "club": "SC Cambuur-Leeuwarden",
-      "logo": "https://crests.football-data.org/1909.png",
+      "club": "Go Ahead Eagles",
+      "logo": "https://crests.football-data.org/718.png",
       "gespeeld": 15,
-      "punten": 22,
-      "gewonnen": 6,
-      "gelijk": 4,
+      "punten": 20,
+      "gewonnen": 5,
+      "gelijk": 5,
       "verloren": 5,
-      "doelsaldo": 0,
-      "voor": 31,
-      "tegen": 31
+      "doelsaldo": -7,
+      "voor": 27,
+      "tegen": 34
     },
     {
       "positie": 9,
+      "club": "SC Cambuur-Leeuwarden",
+      "logo": "https://crests.football-data.org/1909.png",
+      "gespeeld": 15,
+      "punten": 19,
+      "gewonnen": 5,
+      "gelijk": 4,
+      "verloren": 6,
+      "doelsaldo": -2,
+      "voor": 31,
+      "tegen": 33
+    },
+    {
+      "positie": 10,
       "club": "FC Groningen",
       "logo": "https://crests.football-data.org/677.png",
       "gespeeld": 15,
@@ -1376,7 +1389,7 @@
       "tegen": 33
     },
     {
-      "positie": 10,
+      "positie": 11,
       "club": "NEC",
       "logo": "https://crests.football-data.org/1915.png",
       "gespeeld": 15,
@@ -1387,19 +1400,6 @@
       "doelsaldo": -2,
       "voor": 24,
       "tegen": 26
-    },
-    {
-      "positie": 11,
-      "club": "Go Ahead Eagles",
-      "logo": "https://crests.football-data.org/718.png",
-      "gespeeld": 14,
-      "punten": 17,
-      "gewonnen": 4,
-      "gelijk": 5,
-      "verloren": 5,
-      "doelsaldo": -8,
-      "voor": 24,
-      "tegen": 32
     },
     {
       "positie": 12,
@@ -1431,14 +1431,14 @@
       "positie": 14,
       "club": "FC Utrecht",
       "logo": "https://crests.football-data.org/676.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 15,
       "gewonnen": 4,
       "gelijk": 3,
-      "verloren": 7,
-      "doelsaldo": -13,
+      "verloren": 8,
+      "doelsaldo": -17,
       "voor": 27,
-      "tegen": 40
+      "tegen": 44
     },
     {
       "positie": 15,
@@ -1548,19 +1548,6 @@
     },
     {
       "positie": 5,
-      "club": "Gil Vicente FC",
-      "logo": "https://crests.football-data.org/5533.png",
-      "gespeeld": 12,
-      "punten": 21,
-      "gewonnen": 6,
-      "gelijk": 3,
-      "verloren": 3,
-      "doelsaldo": 5,
-      "voor": 14,
-      "tegen": 9
-    },
-    {
-      "positie": 6,
       "club": "FC Arouca",
       "logo": "https://crests.football-data.org/712.png",
       "gespeeld": 13,
@@ -1571,6 +1558,19 @@
       "doelsaldo": 4,
       "voor": 15,
       "tegen": 11
+    },
+    {
+      "positie": 6,
+      "club": "Gil Vicente FC",
+      "logo": "https://crests.football-data.org/5533.png",
+      "gespeeld": 13,
+      "punten": 21,
+      "gewonnen": 6,
+      "gelijk": 3,
+      "verloren": 4,
+      "doelsaldo": 4,
+      "voor": 14,
+      "tegen": 10
     },
     {
       "positie": 7,
@@ -1589,17 +1589,30 @@
       "positie": 8,
       "club": "Académico de Viseu FC",
       "logo": "https://crests.football-data.org/5527.png",
-      "gespeeld": 12,
+      "gespeeld": 13,
       "punten": 20,
       "gewonnen": 6,
       "gelijk": 2,
-      "verloren": 4,
-      "doelsaldo": 1,
-      "voor": 16,
-      "tegen": 15
+      "verloren": 5,
+      "doelsaldo": -1,
+      "voor": 17,
+      "tegen": 18
     },
     {
       "positie": 9,
+      "club": "FC Famalicão",
+      "logo": "https://crests.football-data.org/5531.png",
+      "gespeeld": 13,
+      "punten": 16,
+      "gewonnen": 4,
+      "gelijk": 4,
+      "verloren": 5,
+      "doelsaldo": -1,
+      "voor": 18,
+      "tegen": 19
+    },
+    {
+      "positie": 10,
       "club": "FC Alverca",
       "logo": "https://crests.football-data.org/7822.png",
       "gespeeld": 12,
@@ -1612,7 +1625,20 @@
       "tegen": 16
     },
     {
-      "positie": 10,
+      "positie": 11,
+      "club": "CF Estrela da Amadora",
+      "logo": "https://crests.football-data.org/9136.png",
+      "gespeeld": 13,
+      "punten": 14,
+      "gewonnen": 3,
+      "gelijk": 5,
+      "verloren": 5,
+      "doelsaldo": -4,
+      "voor": 19,
+      "tegen": 23
+    },
+    {
+      "positie": 12,
       "club": "Moreirense FC",
       "logo": "https://crests.football-data.org/583.png",
       "gespeeld": 12,
@@ -1625,20 +1651,7 @@
       "tegen": 20
     },
     {
-      "positie": 11,
-      "club": "FC Famalicão",
-      "logo": "https://crests.football-data.org/5531.png",
-      "gespeeld": 12,
-      "punten": 13,
-      "gewonnen": 3,
-      "gelijk": 4,
-      "verloren": 5,
-      "doelsaldo": -3,
-      "voor": 15,
-      "tegen": 18
-    },
-    {
-      "positie": 12,
+      "positie": 13,
       "club": "CD Nacional",
       "logo": "https://crests.football-data.org/5529.png",
       "gespeeld": 13,
@@ -1651,26 +1664,13 @@
       "tegen": 24
     },
     {
-      "positie": 13,
-      "club": "CF Estrela da Amadora",
-      "logo": "https://crests.football-data.org/9136.png",
-      "gespeeld": 12,
-      "punten": 11,
-      "gewonnen": 2,
-      "gelijk": 5,
-      "verloren": 5,
-      "doelsaldo": -5,
-      "voor": 18,
-      "tegen": 23
-    },
-    {
       "positie": 14,
       "club": "Vitória SC",
       "logo": "https://crests.football-data.org/5543.png",
-      "gespeeld": 12,
-      "punten": 10,
+      "gespeeld": 13,
+      "punten": 11,
       "gewonnen": 2,
-      "gelijk": 4,
+      "gelijk": 5,
       "verloren": 6,
       "doelsaldo": -1,
       "voor": 12,
@@ -1680,17 +1680,30 @@
       "positie": 15,
       "club": "Casa Pia AC",
       "logo": "https://crests.football-data.org/6618.png",
-      "gespeeld": 12,
-      "punten": 9,
+      "gespeeld": 13,
+      "punten": 10,
       "gewonnen": 2,
-      "gelijk": 3,
+      "gelijk": 4,
       "verloren": 7,
       "doelsaldo": -14,
-      "voor": 7,
-      "tegen": 21
+      "voor": 9,
+      "tegen": 23
     },
     {
       "positie": 16,
+      "club": "Rio Ave FC",
+      "logo": "https://crests.football-data.org/496.png",
+      "gespeeld": 13,
+      "punten": 9,
+      "gewonnen": 2,
+      "gelijk": 3,
+      "verloren": 8,
+      "doelsaldo": -15,
+      "voor": 11,
+      "tegen": 26
+    },
+    {
+      "positie": 17,
       "club": "CS Marítimo",
       "logo": "https://crests.football-data.org/5575.png",
       "gespeeld": 12,
@@ -1703,26 +1716,13 @@
       "tegen": 26
     },
     {
-      "positie": 17,
-      "club": "Rio Ave FC",
-      "logo": "https://crests.football-data.org/496.png",
-      "gespeeld": 12,
-      "punten": 8,
-      "gewonnen": 2,
-      "gelijk": 2,
-      "verloren": 8,
-      "doelsaldo": -15,
-      "voor": 9,
-      "tegen": 24
-    },
-    {
       "positie": 18,
       "club": "GD Estoril Praia",
       "logo": "https://crests.football-data.org/582.png",
-      "gespeeld": 11,
-      "punten": 2,
+      "gespeeld": 12,
+      "punten": 3,
       "gewonnen": 0,
-      "gelijk": 2,
+      "gelijk": 3,
       "verloren": 9,
       "doelsaldo": -17,
       "voor": 6,
@@ -2269,27 +2269,27 @@
       "positie": 22,
       "club": "Burnley FC",
       "logo": "https://crests.football-data.org/328.png",
-      "gespeeld": 18,
-      "punten": 14,
+      "gespeeld": 19,
+      "punten": 15,
       "gewonnen": 2,
-      "gelijk": 8,
+      "gelijk": 9,
       "verloren": 8,
       "doelsaldo": -10,
-      "voor": 25,
-      "tegen": 35
+      "voor": 26,
+      "tegen": 36
     },
     {
       "positie": 23,
       "club": "Preston North End FC",
       "logo": "https://crests.football-data.org/1081.png",
-      "gespeeld": 18,
-      "punten": 13,
+      "gespeeld": 19,
+      "punten": 14,
       "gewonnen": 3,
-      "gelijk": 4,
+      "gelijk": 5,
       "verloren": 11,
       "doelsaldo": -13,
-      "voor": 19,
-      "tegen": 32
+      "voor": 20,
+      "tegen": 33
     },
     {
       "positie": 24,
