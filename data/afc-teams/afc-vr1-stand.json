@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "AFC VR1",
+    "logo": "images/afc.png",
+    "gespeeld": 8,
+    "gewonnen": 6,
+    "gelijk": 2,
+    "verloren": 0,
+    "voor": 23,
+    "tegen": 6,
+    "doelsaldo": 17,
+    "punten": 20
+  },
+  {
+    "positie": 2,
     "club": "OJC Rosmalen VR1",
     "logo": "",
     "gespeeld": 8,
@@ -13,29 +26,16 @@
     "punten": 19
   },
   {
-    "positie": 2,
-    "club": "AFC VR1",
-    "logo": "images/afc.png",
-    "gespeeld": 7,
-    "gewonnen": 5,
-    "gelijk": 2,
-    "verloren": 0,
-    "voor": 20,
-    "tegen": 6,
-    "doelsaldo": 14,
-    "punten": 17
-  },
-  {
     "positie": 3,
     "club": "VVS 46 VR1",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 5,
     "gelijk": 1,
-    "verloren": 1,
+    "verloren": 2,
     "voor": 20,
-    "tegen": 14,
-    "doelsaldo": 6,
+    "tegen": 17,
+    "doelsaldo": 3,
     "punten": 16
   },
   {
