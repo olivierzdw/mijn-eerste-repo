@@ -318,14 +318,14 @@
       "positie": 5,
       "club": "Sevilla FC",
       "logo": "https://crests.football-data.org/559.png",
-      "gespeeld": 14,
-      "punten": 22,
-      "gewonnen": 6,
+      "gespeeld": 15,
+      "punten": 25,
+      "gewonnen": 7,
       "gelijk": 4,
       "verloren": 4,
-      "doelsaldo": 0,
-      "voor": 22,
-      "tegen": 22
+      "doelsaldo": 5,
+      "voor": 28,
+      "tegen": 23
     },
     {
       "positie": 6,
@@ -513,14 +513,14 @@
       "positie": 20,
       "club": "Málaga CF",
       "logo": "https://crests.football-data.org/84.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 5,
       "gewonnen": 0,
       "gelijk": 5,
-      "verloren": 9,
-      "doelsaldo": -16,
-      "voor": 12,
-      "tegen": 28
+      "verloren": 10,
+      "doelsaldo": -21,
+      "voor": 13,
+      "tegen": 34
     }
   ],
   "BL1": [
@@ -907,14 +907,14 @@
       "positie": 12,
       "club": "Cagliari Calcio",
       "logo": "https://crests.football-data.org/104.png",
-      "gespeeld": 13,
+      "gespeeld": 14,
       "punten": 16,
       "gewonnen": 5,
       "gelijk": 1,
-      "verloren": 7,
-      "doelsaldo": -8,
-      "voor": 10,
-      "tegen": 18
+      "verloren": 8,
+      "doelsaldo": -10,
+      "voor": 11,
+      "tegen": 21
     },
     {
       "positie": 13,
@@ -959,30 +959,43 @@
       "positie": 16,
       "club": "ACF Fiorentina",
       "logo": "https://crests.football-data.org/99.png",
-      "gespeeld": 13,
-      "punten": 9,
-      "gewonnen": 2,
+      "gespeeld": 14,
+      "punten": 12,
+      "gewonnen": 3,
       "gelijk": 3,
       "verloren": 8,
-      "doelsaldo": -12,
-      "voor": 17,
-      "tegen": 29
+      "doelsaldo": -10,
+      "voor": 20,
+      "tegen": 30
     },
     {
       "positie": 17,
-      "club": "US Sassuolo Calcio",
-      "logo": "https://crests.football-data.org/471.png",
-      "gespeeld": 13,
-      "punten": 9,
-      "gewonnen": 2,
-      "gelijk": 3,
-      "verloren": 8,
-      "doelsaldo": -15,
-      "voor": 16,
-      "tegen": 31
+      "club": "Venezia FC",
+      "logo": "https://crests.football-data.org/454.png",
+      "gespeeld": 14,
+      "punten": 10,
+      "gewonnen": 3,
+      "gelijk": 1,
+      "verloren": 10,
+      "doelsaldo": -16,
+      "voor": 10,
+      "tegen": 26
     },
     {
       "positie": 18,
+      "club": "US Sassuolo Calcio",
+      "logo": "https://crests.football-data.org/471.png",
+      "gespeeld": 14,
+      "punten": 9,
+      "gewonnen": 2,
+      "gelijk": 3,
+      "verloren": 9,
+      "doelsaldo": -16,
+      "voor": 17,
+      "tegen": 33
+    },
+    {
+      "positie": 19,
       "club": "Udinese Calcio",
       "logo": "https://crests.football-data.org/115.png",
       "gespeeld": 14,
@@ -995,7 +1008,7 @@
       "tegen": 30
     },
     {
-      "positie": 19,
+      "positie": 20,
       "club": "Parma Calcio 1913",
       "logo": "https://crests.football-data.org/112.png",
       "gespeeld": 14,
@@ -1006,19 +1019,6 @@
       "doelsaldo": -16,
       "voor": 10,
       "tegen": 26
-    },
-    {
-      "positie": 20,
-      "club": "Venezia FC",
-      "logo": "https://crests.football-data.org/454.png",
-      "gespeeld": 13,
-      "punten": 7,
-      "gewonnen": 2,
-      "gelijk": 1,
-      "verloren": 10,
-      "doelsaldo": -17,
-      "voor": 8,
-      "tegen": 25
     }
   ],
   "FL1": [
@@ -1600,6 +1600,19 @@
     },
     {
       "positie": 9,
+      "club": "FC Alverca",
+      "logo": "https://crests.football-data.org/7822.png",
+      "gespeeld": 13,
+      "punten": 18,
+      "gewonnen": 5,
+      "gelijk": 3,
+      "verloren": 5,
+      "doelsaldo": 2,
+      "voor": 20,
+      "tegen": 18
+    },
+    {
+      "positie": 10,
       "club": "FC Famalicão",
       "logo": "https://crests.football-data.org/5531.png",
       "gespeeld": 13,
@@ -1610,19 +1623,6 @@
       "doelsaldo": -1,
       "voor": 18,
       "tegen": 19
-    },
-    {
-      "positie": 10,
-      "club": "FC Alverca",
-      "logo": "https://crests.football-data.org/7822.png",
-      "gespeeld": 12,
-      "punten": 15,
-      "gewonnen": 4,
-      "gelijk": 3,
-      "verloren": 5,
-      "doelsaldo": 0,
-      "voor": 16,
-      "tegen": 16
     },
     {
       "positie": 11,
@@ -1641,14 +1641,14 @@
       "positie": 12,
       "club": "Moreirense FC",
       "logo": "https://crests.football-data.org/583.png",
-      "gespeeld": 12,
+      "gespeeld": 13,
       "punten": 14,
       "gewonnen": 4,
       "gelijk": 2,
-      "verloren": 6,
-      "doelsaldo": -7,
-      "voor": 13,
-      "tegen": 20
+      "verloren": 7,
+      "doelsaldo": -9,
+      "voor": 15,
+      "tegen": 24
     },
     {
       "positie": 13,

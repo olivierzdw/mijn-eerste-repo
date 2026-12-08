@@ -3882,6 +3882,17 @@
       "uitLogo": "https://crests.football-data.org/559.png",
       "thuisScore": 2,
       "uitScore": 4
+    },
+    {
+      "id": 564769,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "Sevilla FC",
+      "thuisLogo": "https://crests.football-data.org/559.png",
+      "uit": "Málaga CF",
+      "uitLogo": "https://crests.football-data.org/84.png",
+      "thuisScore": 6,
+      "uitScore": 1
     }
   ],
   "87": [
@@ -5484,6 +5495,17 @@
       "uitLogo": "https://crests.football-data.org/77.png",
       "thuisScore": 3,
       "uitScore": 4
+    },
+    {
+      "id": 564769,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "Sevilla FC",
+      "thuisLogo": "https://crests.football-data.org/559.png",
+      "uit": "Málaga CF",
+      "uitLogo": "https://crests.football-data.org/84.png",
+      "thuisScore": 6,
+      "uitScore": 1
     }
   ],
   "90": [
@@ -11041,6 +11063,17 @@
       "uitLogo": "https://crests.football-data.org/98.png",
       "thuisScore": 0,
       "uitScore": 1
+    },
+    {
+      "id": 558503,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "ACF Fiorentina",
+      "thuisLogo": "https://crests.football-data.org/99.png",
+      "uit": "Cagliari Calcio",
+      "uitLogo": "https://crests.football-data.org/104.png",
+      "thuisScore": 3,
+      "uitScore": 1
     }
   ],
   "470": [
@@ -11498,6 +11531,17 @@
       "uitLogo": "https://crests.football-data.org/103.png",
       "thuisScore": 0,
       "uitScore": 0
+    },
+    {
+      "id": 558506,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "Venezia FC",
+      "thuisLogo": "https://crests.football-data.org/454.png",
+      "uit": "US Sassuolo Calcio",
+      "uitLogo": "https://crests.football-data.org/471.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "5890": [
@@ -11955,6 +11999,17 @@
       "uitLogo": "https://crests.football-data.org/113.png",
       "thuisScore": 0,
       "uitScore": 0
+    },
+    {
+      "id": 558506,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "Venezia FC",
+      "thuisLogo": "https://crests.football-data.org/454.png",
+      "uit": "US Sassuolo Calcio",
+      "uitLogo": "https://crests.football-data.org/471.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "586": [
@@ -12935,6 +12990,17 @@
       "uitLogo": "https://crests.football-data.org/99.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 558503,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "ACF Fiorentina",
+      "thuisLogo": "https://crests.football-data.org/99.png",
+      "uit": "Cagliari Calcio",
+      "uitLogo": "https://crests.football-data.org/104.png",
+      "thuisScore": 3,
+      "uitScore": 1
     }
   ],
   "516": [
@@ -20331,6 +20397,17 @@
       "uitLogo": "https://crests.football-data.org/7822.png",
       "thuisScore": 1,
       "uitScore": 2
+    },
+    {
+      "id": 567367,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "FC Alverca",
+      "thuisLogo": "https://crests.football-data.org/7822.png",
+      "uit": "Moreirense FC",
+      "uitLogo": "https://crests.football-data.org/583.png",
+      "thuisScore": 4,
+      "uitScore": 2
     }
   ],
   "583": [
@@ -20464,6 +20541,17 @@
       "uit": "CD Santa Clara",
       "uitLogo": "https://crests.football-data.org/5530.png",
       "thuisScore": 0,
+      "uitScore": 2
+    },
+    {
+      "id": 567367,
+      "datum": "ma 7 december",
+      "datumIso": "2026-12-07",
+      "thuis": "FC Alverca",
+      "thuisLogo": "https://crests.football-data.org/7822.png",
+      "uit": "Moreirense FC",
+      "uitLogo": "https://crests.football-data.org/583.png",
+      "thuisScore": 4,
       "uitScore": 2
     }
   ],
