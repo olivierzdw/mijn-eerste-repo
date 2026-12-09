@@ -79,6 +79,19 @@
   },
   {
     "positie": 7,
+    "club": "AFC 6",
+    "logo": "images/afc.png",
+    "gespeeld": 8,
+    "gewonnen": 4,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 19,
+    "tegen": 25,
+    "doelsaldo": -6,
+    "punten": 13
+  },
+  {
+    "positie": 8,
     "club": "Hercules Zaandam sc 3",
     "logo": "",
     "gespeeld": 9,
@@ -91,29 +104,16 @@
     "punten": 12
   },
   {
-    "positie": 8,
-    "club": "AFC 6",
-    "logo": "images/afc.png",
-    "gespeeld": 7,
-    "gewonnen": 3,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 16,
-    "tegen": 24,
-    "doelsaldo": -8,
-    "punten": 10
-  },
-  {
     "positie": 9,
     "club": "Nieuw West United SV 2",
     "logo": "",
-    "gespeeld": 9,
+    "gespeeld": 10,
     "gewonnen": 3,
     "gelijk": 1,
-    "verloren": 5,
-    "voor": 25,
-    "tegen": 31,
-    "doelsaldo": -6,
+    "verloren": 6,
+    "voor": 26,
+    "tegen": 34,
+    "doelsaldo": -8,
     "punten": 9
   },
   {
