@@ -329,6 +329,19 @@
     },
     {
       "positie": 6,
+      "club": "Athletic Club",
+      "logo": "https://crests.football-data.org/77.png",
+      "gespeeld": 15,
+      "punten": 23,
+      "gewonnen": 6,
+      "gelijk": 5,
+      "verloren": 4,
+      "doelsaldo": 9,
+      "voor": 25,
+      "tegen": 16
+    },
+    {
+      "positie": 7,
       "club": "Real Sociedad de Fútbol",
       "logo": "https://crests.football-data.org/92.png",
       "gespeeld": 16,
@@ -341,7 +354,7 @@
       "tegen": 34
     },
     {
-      "positie": 7,
+      "positie": 8,
       "club": "Villarreal CF",
       "logo": "https://crests.football-data.org/94.png",
       "gespeeld": 15,
@@ -352,19 +365,6 @@
       "doelsaldo": 4,
       "voor": 24,
       "tegen": 20
-    },
-    {
-      "positie": 8,
-      "club": "Athletic Club",
-      "logo": "https://crests.football-data.org/77.png",
-      "gespeeld": 14,
-      "punten": 20,
-      "gewonnen": 5,
-      "gelijk": 5,
-      "verloren": 4,
-      "doelsaldo": 4,
-      "voor": 20,
-      "tegen": 16
     },
     {
       "positie": 9,
@@ -422,14 +422,14 @@
       "positie": 13,
       "club": "Rayo Vallecano de Madrid",
       "logo": "https://crests.football-data.org/87.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 18,
       "gewonnen": 5,
       "gelijk": 3,
-      "verloren": 6,
-      "doelsaldo": -5,
+      "verloren": 7,
+      "doelsaldo": -10,
       "voor": 18,
-      "tegen": 23
+      "tegen": 28
     },
     {
       "positie": 14,
@@ -2035,14 +2035,14 @@
       "positie": 4,
       "club": "Stoke City FC",
       "logo": "https://crests.football-data.org/70.png",
-      "gespeeld": 19,
+      "gespeeld": 20,
       "punten": 38,
       "gewonnen": 12,
       "gelijk": 2,
-      "verloren": 5,
-      "doelsaldo": 8,
+      "verloren": 6,
+      "doelsaldo": 6,
       "voor": 28,
-      "tegen": 20
+      "tegen": 22
     },
     {
       "positie": 5,
@@ -2074,14 +2074,14 @@
       "positie": 7,
       "club": "Southampton FC",
       "logo": "https://crests.football-data.org/340.png",
-      "gespeeld": 19,
-      "punten": 31,
+      "gespeeld": 20,
+      "punten": 32,
       "gewonnen": 10,
-      "gelijk": 5,
+      "gelijk": 6,
       "verloren": 4,
       "doelsaldo": 15,
-      "voor": 35,
-      "tegen": 20
+      "voor": 36,
+      "tegen": 21
     },
     {
       "positie": 8,
@@ -2124,6 +2124,19 @@
     },
     {
       "positie": 11,
+      "club": "Portsmouth FC",
+      "logo": "https://crests.football-data.org/325.png",
+      "gespeeld": 20,
+      "punten": 29,
+      "gewonnen": 8,
+      "gelijk": 5,
+      "verloren": 7,
+      "doelsaldo": 1,
+      "voor": 23,
+      "tegen": 22
+    },
+    {
+      "positie": 12,
       "club": "Blackburn Rovers FC",
       "logo": "https://crests.football-data.org/59.png",
       "gespeeld": 20,
@@ -2136,7 +2149,7 @@
       "tegen": 30
     },
     {
-      "positie": 12,
+      "positie": 13,
       "club": "West Ham United FC",
       "logo": "https://crests.football-data.org/563.png",
       "gespeeld": 20,
@@ -2149,7 +2162,7 @@
       "tegen": 28
     },
     {
-      "positie": 13,
+      "positie": 14,
       "club": "Norwich City FC",
       "logo": "https://crests.football-data.org/68.png",
       "gespeeld": 20,
@@ -2162,7 +2175,7 @@
       "tegen": 30
     },
     {
-      "positie": 14,
+      "positie": 15,
       "club": "Bolton Wanderers FC",
       "logo": "https://crests.football-data.org/60.png",
       "gespeeld": 20,
@@ -2173,19 +2186,6 @@
       "doelsaldo": -6,
       "voor": 31,
       "tegen": 37
-    },
-    {
-      "positie": 15,
-      "club": "Portsmouth FC",
-      "logo": "https://crests.football-data.org/325.png",
-      "gespeeld": 19,
-      "punten": 26,
-      "gewonnen": 7,
-      "gelijk": 5,
-      "verloren": 7,
-      "doelsaldo": 0,
-      "voor": 22,
-      "tegen": 22
     },
     {
       "positie": 16,
@@ -2228,19 +2228,32 @@
     },
     {
       "positie": 19,
-      "club": "Bristol City FC",
-      "logo": "https://crests.football-data.org/387.png",
-      "gespeeld": 19,
+      "club": "Lincoln City FC",
+      "logo": "https://crests.football-data.org/1126.png",
+      "gespeeld": 20,
       "punten": 19,
       "gewonnen": 5,
       "gelijk": 4,
-      "verloren": 10,
-      "doelsaldo": -13,
+      "verloren": 11,
+      "doelsaldo": -15,
       "voor": 19,
-      "tegen": 32
+      "tegen": 34
     },
     {
       "positie": 20,
+      "club": "Bristol City FC",
+      "logo": "https://crests.football-data.org/387.png",
+      "gespeeld": 20,
+      "punten": 19,
+      "gewonnen": 5,
+      "gelijk": 4,
+      "verloren": 11,
+      "doelsaldo": -16,
+      "voor": 19,
+      "tegen": 35
+    },
+    {
+      "positie": 21,
       "club": "Watford FC",
       "logo": "https://crests.football-data.org/346.png",
       "gespeeld": 20,
@@ -2253,56 +2266,43 @@
       "tegen": 33
     },
     {
-      "positie": 21,
-      "club": "Lincoln City FC",
-      "logo": "https://crests.football-data.org/1126.png",
-      "gespeeld": 19,
-      "punten": 16,
-      "gewonnen": 4,
-      "gelijk": 4,
-      "verloren": 11,
-      "doelsaldo": -17,
-      "voor": 17,
-      "tegen": 34
-    },
-    {
       "positie": 22,
       "club": "Burnley FC",
       "logo": "https://crests.football-data.org/328.png",
-      "gespeeld": 19,
-      "punten": 15,
+      "gespeeld": 20,
+      "punten": 16,
       "gewonnen": 2,
-      "gelijk": 9,
+      "gelijk": 10,
       "verloren": 8,
       "doelsaldo": -10,
-      "voor": 26,
-      "tegen": 36
+      "voor": 27,
+      "tegen": 37
     },
     {
       "positie": 23,
-      "club": "Preston North End FC",
-      "logo": "https://crests.football-data.org/1081.png",
-      "gespeeld": 19,
-      "punten": 14,
+      "club": "Derby County FC",
+      "logo": "https://crests.football-data.org/342.png",
+      "gespeeld": 20,
+      "punten": 15,
       "gewonnen": 3,
-      "gelijk": 5,
+      "gelijk": 6,
       "verloren": 11,
-      "doelsaldo": -13,
-      "voor": 20,
-      "tegen": 33
+      "doelsaldo": -18,
+      "voor": 18,
+      "tegen": 36
     },
     {
       "positie": 24,
-      "club": "Derby County FC",
-      "logo": "https://crests.football-data.org/342.png",
-      "gespeeld": 19,
-      "punten": 12,
-      "gewonnen": 2,
-      "gelijk": 6,
-      "verloren": 11,
-      "doelsaldo": -21,
-      "voor": 15,
-      "tegen": 36
+      "club": "Preston North End FC",
+      "logo": "https://crests.football-data.org/1081.png",
+      "gespeeld": 20,
+      "punten": 14,
+      "gewonnen": 3,
+      "gelijk": 5,
+      "verloren": 12,
+      "doelsaldo": -14,
+      "voor": 20,
+      "tegen": 34
     }
   ]
 }
