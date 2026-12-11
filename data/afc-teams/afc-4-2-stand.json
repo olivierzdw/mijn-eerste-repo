@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "DVVA csv. 4",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 6,
+    "gelijk": 1,
+    "verloren": 2,
+    "voor": 25,
+    "tegen": 16,
+    "doelsaldo": 9,
+    "punten": 19
+  },
+  {
+    "positie": 2,
     "club": "WV-HEDW 3",
     "logo": "",
     "gespeeld": 9,
@@ -11,19 +24,6 @@
     "tegen": 20,
     "doelsaldo": 6,
     "punten": 18
-  },
-  {
-    "positie": 2,
-    "club": "DVVA csv. 4",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 5,
-    "gelijk": 1,
-    "verloren": 2,
-    "voor": 22,
-    "tegen": 14,
-    "doelsaldo": 8,
-    "punten": 16
   },
   {
     "positie": 3,
@@ -107,13 +107,13 @@
     "positie": 9,
     "club": "HBOK 3",
     "logo": "",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 2,
     "gelijk": 2,
-    "verloren": 4,
-    "voor": 21,
-    "tegen": 24,
-    "doelsaldo": -3,
+    "verloren": 5,
+    "voor": 23,
+    "tegen": 27,
+    "doelsaldo": -4,
     "punten": 8
   },
   {

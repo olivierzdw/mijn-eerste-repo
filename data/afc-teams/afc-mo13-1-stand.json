@@ -29,14 +29,14 @@
     "positie": 3,
     "club": "IVV MO13-1",
     "logo": "",
-    "gespeeld": 5,
-    "gewonnen": 2,
+    "gespeeld": 6,
+    "gewonnen": 3,
     "gelijk": 2,
     "verloren": 1,
-    "voor": 14,
-    "tegen": 10,
-    "doelsaldo": 4,
-    "punten": 8
+    "voor": 16,
+    "tegen": 11,
+    "doelsaldo": 5,
+    "punten": 11
   },
   {
     "positie": 4,
@@ -66,19 +66,6 @@
   },
   {
     "positie": 6,
-    "club": "DCG Rksv MO13-1",
-    "logo": "",
-    "gespeeld": 4,
-    "gewonnen": 1,
-    "gelijk": 0,
-    "verloren": 3,
-    "voor": 4,
-    "tegen": 9,
-    "doelsaldo": -5,
-    "punten": 3
-  },
-  {
-    "positie": 7,
     "club": "BSM sv MO13-1 (9-tal)",
     "logo": "",
     "gespeeld": 4,
@@ -91,7 +78,7 @@
     "punten": 3
   },
   {
-    "positie": 8,
+    "positie": 7,
     "club": "SCPB'22 MO13-1",
     "logo": "",
     "gespeeld": 5,
@@ -101,6 +88,19 @@
     "voor": 3,
     "tegen": 8,
     "doelsaldo": -5,
+    "punten": 3
+  },
+  {
+    "positie": 8,
+    "club": "DCG Rksv MO13-1",
+    "logo": "",
+    "gespeeld": 5,
+    "gewonnen": 1,
+    "gelijk": 0,
+    "verloren": 4,
+    "voor": 5,
+    "tegen": 11,
+    "doelsaldo": -6,
     "punten": 3
   }
 ]
