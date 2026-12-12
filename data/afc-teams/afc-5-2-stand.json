@@ -1,6 +1,32 @@
 [
   {
     "positie": 1,
+    "club": "ASV Arsenal 6",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 6,
+    "gelijk": 3,
+    "verloren": 1,
+    "voor": 30,
+    "tegen": 11,
+    "doelsaldo": 19,
+    "punten": 21
+  },
+  {
+    "positie": 2,
+    "club": "WV-HEDW 6",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 6,
+    "gelijk": 2,
+    "verloren": 1,
+    "voor": 22,
+    "tegen": 14,
+    "doelsaldo": 8,
+    "punten": 20
+  },
+  {
+    "positie": 3,
     "club": "Buitenveldert sc. 2",
     "logo": "",
     "gespeeld": 7,
@@ -13,7 +39,7 @@
     "punten": 19
   },
   {
-    "positie": 2,
+    "positie": 4,
     "club": "Swift 6",
     "logo": "",
     "gespeeld": 9,
@@ -26,43 +52,17 @@
     "punten": 19
   },
   {
-    "positie": 3,
+    "positie": 5,
     "club": "JOS Watergraafsmeer 3",
     "logo": "",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 6,
     "gelijk": 0,
-    "verloren": 2,
+    "verloren": 3,
     "voor": 35,
-    "tegen": 19,
-    "doelsaldo": 16,
+    "tegen": 23,
+    "doelsaldo": 12,
     "punten": 18
-  },
-  {
-    "positie": 4,
-    "club": "ASV Arsenal 6",
-    "logo": "",
-    "gespeeld": 9,
-    "gewonnen": 5,
-    "gelijk": 3,
-    "verloren": 1,
-    "voor": 26,
-    "tegen": 11,
-    "doelsaldo": 15,
-    "punten": 18
-  },
-  {
-    "positie": 5,
-    "club": "WV-HEDW 6",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 5,
-    "gelijk": 2,
-    "verloren": 1,
-    "voor": 21,
-    "tegen": 14,
-    "doelsaldo": 7,
-    "punten": 17
   },
   {
     "positie": 6,
@@ -146,13 +146,13 @@
     "positie": 12,
     "club": "AFC 5",
     "logo": "images/afc.png",
-    "gespeeld": 9,
+    "gespeeld": 10,
     "gewonnen": 1,
     "gelijk": 3,
-    "verloren": 5,
+    "verloren": 6,
     "voor": 18,
-    "tegen": 36,
-    "doelsaldo": -18,
+    "tegen": 37,
+    "doelsaldo": -19,
     "punten": 6
   },
   {

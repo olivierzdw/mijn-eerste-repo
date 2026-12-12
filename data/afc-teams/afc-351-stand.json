@@ -107,27 +107,27 @@
     "positie": 9,
     "club": "AFC 35+1",
     "logo": "images/afc.png",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 0,
-    "gelijk": 0,
+    "gelijk": 1,
     "verloren": 5,
-    "voor": 6,
-    "tegen": 21,
+    "voor": 8,
+    "tegen": 23,
     "doelsaldo": -15,
-    "punten": 0
+    "punten": 1
   },
   {
     "positie": 10,
     "club": "AGB 35+1",
     "logo": "",
-    "gespeeld": 6,
+    "gespeeld": 7,
     "gewonnen": 0,
-    "gelijk": 0,
+    "gelijk": 1,
     "verloren": 6,
-    "voor": 8,
-    "tegen": 24,
+    "voor": 10,
+    "tegen": 26,
     "doelsaldo": -16,
-    "punten": 0
+    "punten": 1
   },
   {
     "positie": 11,

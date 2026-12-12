@@ -94,27 +94,27 @@
     "positie": 8,
     "club": "Jong Hercules 3",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 2,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 2,
-    "voor": 23,
-    "tegen": 17,
+    "voor": 26,
+    "tegen": 20,
     "doelsaldo": 6,
-    "punten": 7
+    "punten": 8
   },
   {
     "positie": 9,
     "club": "Sloterdijk avv. 2",
     "logo": "images/sloterdijk.png",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 2,
-    "gelijk": 0,
+    "gelijk": 1,
     "verloren": 3,
-    "voor": 8,
-    "tegen": 15,
+    "voor": 11,
+    "tegen": 18,
     "doelsaldo": -7,
-    "punten": 6
+    "punten": 7
   },
   {
     "positie": 10,

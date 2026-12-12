@@ -53,6 +53,19 @@
   },
   {
     "positie": 5,
+    "club": "TOS-Actief 2",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 3,
+    "gelijk": 4,
+    "verloren": 2,
+    "voor": 27,
+    "tegen": 21,
+    "doelsaldo": 6,
+    "punten": 13
+  },
+  {
+    "positie": 6,
     "club": "Monnickendam 2",
     "logo": "",
     "gespeeld": 9,
@@ -65,30 +78,17 @@
     "punten": 13
   },
   {
-    "positie": 6,
-    "club": "TOS-Actief 2",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 3,
-    "gelijk": 3,
-    "verloren": 2,
-    "voor": 26,
-    "tegen": 20,
-    "doelsaldo": 6,
-    "punten": 12
-  },
-  {
     "positie": 7,
     "club": "DTA Fortius asv 3",
     "logo": "images/fortius.png",
-    "gespeeld": 9,
+    "gespeeld": 10,
     "gewonnen": 3,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 5,
-    "voor": 18,
-    "tegen": 21,
+    "voor": 19,
+    "tegen": 22,
     "doelsaldo": -3,
-    "punten": 10
+    "punten": 11
   },
   {
     "positie": 8,
