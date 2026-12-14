@@ -14,6 +14,19 @@
   },
   {
     "positie": 2,
+    "club": "Ajax",
+    "logo": "https://crests.football-data.org/678.png",
+    "gespeeld": 16,
+    "punten": 35,
+    "gewonnen": 10,
+    "gelijk": 5,
+    "verloren": 1,
+    "doelsaldo": 25,
+    "voor": 42,
+    "tegen": 17
+  },
+  {
+    "positie": 3,
     "club": "Heerenveen",
     "logo": "https://crests.football-data.org/673.png",
     "gespeeld": 16,
@@ -24,19 +37,6 @@
     "doelsaldo": 15,
     "voor": 34,
     "tegen": 19
-  },
-  {
-    "positie": 3,
-    "club": "Ajax",
-    "logo": "https://crests.football-data.org/678.png",
-    "gespeeld": 15,
-    "punten": 32,
-    "gewonnen": 9,
-    "gelijk": 5,
-    "verloren": 1,
-    "doelsaldo": 24,
-    "voor": 40,
-    "tegen": 16
   },
   {
     "positie": 4,
@@ -53,29 +53,29 @@
   },
   {
     "positie": 5,
-    "club": "Feyenoord Rotterdam",
-    "logo": "https://crests.football-data.org/675.png",
-    "gespeeld": 16,
-    "punten": 27,
-    "gewonnen": 7,
-    "gelijk": 6,
-    "verloren": 3,
-    "doelsaldo": 17,
-    "voor": 39,
-    "tegen": 22
-  },
-  {
-    "positie": 6,
     "club": "AZ",
     "logo": "https://crests.football-data.org/682.png",
-    "gespeeld": 15,
+    "gespeeld": 16,
     "punten": 27,
     "gewonnen": 8,
     "gelijk": 3,
-    "verloren": 4,
-    "doelsaldo": 11,
+    "verloren": 5,
+    "doelsaldo": 10,
     "voor": 31,
-    "tegen": 20
+    "tegen": 21
+  },
+  {
+    "positie": 6,
+    "club": "Feyenoord Rotterdam",
+    "logo": "https://crests.football-data.org/675.png",
+    "gespeeld": 16,
+    "punten": 26,
+    "gewonnen": 7,
+    "gelijk": 5,
+    "verloren": 4,
+    "doelsaldo": 16,
+    "voor": 44,
+    "tegen": 28
   },
   {
     "positie": 7,
@@ -92,6 +92,32 @@
   },
   {
     "positie": 8,
+    "club": "Groningen",
+    "logo": "https://crests.football-data.org/677.png",
+    "gespeeld": 16,
+    "punten": 20,
+    "gewonnen": 5,
+    "gelijk": 5,
+    "verloren": 6,
+    "doelsaldo": 0,
+    "voor": 38,
+    "tegen": 38
+  },
+  {
+    "positie": 9,
+    "club": "NEC",
+    "logo": "https://crests.football-data.org/1915.png",
+    "gespeeld": 16,
+    "punten": 20,
+    "gewonnen": 5,
+    "gelijk": 5,
+    "verloren": 6,
+    "doelsaldo": -1,
+    "voor": 25,
+    "tegen": 26
+  },
+  {
+    "positie": 10,
     "club": "SBV Excelsior",
     "logo": "https://crests.football-data.org/670.png",
     "gespeeld": 15,
@@ -104,7 +130,7 @@
     "tegen": 31
   },
   {
-    "positie": 9,
+    "positie": 11,
     "club": "Go Ahead Eagles",
     "logo": "https://crests.football-data.org/718.png",
     "gespeeld": 16,
@@ -117,33 +143,20 @@
     "tegen": 37
   },
   {
-    "positie": 10,
+    "positie": 12,
     "club": "SC Cambuur-Leeuwarden",
     "logo": "https://crests.football-data.org/1909.png",
-    "gespeeld": 15,
+    "gespeeld": 16,
     "punten": 19,
     "gewonnen": 5,
     "gelijk": 4,
-    "verloren": 6,
-    "doelsaldo": -2,
-    "voor": 31,
-    "tegen": 33
-  },
-  {
-    "positie": 11,
-    "club": "Groningen",
-    "logo": "https://crests.football-data.org/677.png",
-    "gespeeld": 16,
-    "punten": 18,
-    "gewonnen": 4,
-    "gelijk": 6,
-    "verloren": 6,
-    "doelsaldo": -1,
+    "verloren": 7,
+    "doelsaldo": -3,
     "voor": 32,
-    "tegen": 33
+    "tegen": 35
   },
   {
-    "positie": 12,
+    "positie": 13,
     "club": "FC Utrecht",
     "logo": "https://crests.football-data.org/676.png",
     "gespeeld": 16,
@@ -154,19 +167,6 @@
     "doelsaldo": -16,
     "voor": 28,
     "tegen": 44
-  },
-  {
-    "positie": 13,
-    "club": "NEC",
-    "logo": "https://crests.football-data.org/1915.png",
-    "gespeeld": 15,
-    "punten": 17,
-    "gewonnen": 4,
-    "gelijk": 5,
-    "verloren": 6,
-    "doelsaldo": -2,
-    "voor": 24,
-    "tegen": 26
   },
   {
     "positie": 14,
