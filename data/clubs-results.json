@@ -711,6 +711,17 @@
       "uitScore": 1
     },
     {
+      "id": 560683,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Crystal Palace FC",
+      "thuisLogo": "https://crests.football-data.org/354.png",
+      "uit": "Manchester United FC",
+      "uitLogo": "https://crests.football-data.org/66.png",
+      "thuisScore": 2,
+      "uitScore": 1
+    },
+    {
       "id": 575338,
       "datum": "do 10 september",
       "datumIso": "2026-09-10",
@@ -1766,6 +1777,17 @@
       "uitLogo": "https://crests.football-data.org/354.png",
       "thuisScore": 3,
       "uitScore": 3
+    },
+    {
+      "id": 560683,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Crystal Palace FC",
+      "thuisLogo": "https://crests.football-data.org/354.png",
+      "uit": "Manchester United FC",
+      "uitLogo": "https://crests.football-data.org/66.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "402": [
@@ -3968,6 +3990,17 @@
       "uitLogo": "https://crests.football-data.org/95.png",
       "thuisScore": 0,
       "uitScore": 3
+    },
+    {
+      "id": 564786,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Real Sociedad de Fútbol",
+      "thuisLogo": "https://crests.football-data.org/92.png",
+      "uit": "Getafe CF",
+      "uitLogo": "https://crests.football-data.org/82.png",
+      "thuisScore": 2,
+      "uitScore": 0
     }
   ],
   "559": [
@@ -6302,6 +6335,17 @@
       "uitLogo": "https://crests.football-data.org/92.png",
       "thuisScore": 3,
       "uitScore": 1
+    },
+    {
+      "id": 564786,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Real Sociedad de Fútbol",
+      "thuisLogo": "https://crests.football-data.org/92.png",
+      "uit": "Getafe CF",
+      "uitLogo": "https://crests.football-data.org/82.png",
+      "thuisScore": 2,
+      "uitScore": 0
     }
   ],
   "77": [
@@ -7005,6 +7049,17 @@
       "uitScore": 1
     },
     {
+      "id": 564780,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Real Madrid CF",
+      "thuisLogo": "https://crests.football-data.org/86.png",
+      "uit": "CA Osasuna",
+      "uitLogo": "https://crests.football-data.org/79.png",
+      "thuisScore": 5,
+      "uitScore": 0
+    },
+    {
       "id": 575325,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -7490,6 +7545,17 @@
       "uit": "Elche CF",
       "uitLogo": "https://crests.football-data.org/285.png",
       "thuisScore": 2,
+      "uitScore": 0
+    },
+    {
+      "id": 564780,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Real Madrid CF",
+      "thuisLogo": "https://crests.football-data.org/86.png",
+      "uit": "CA Osasuna",
+      "uitLogo": "https://crests.football-data.org/79.png",
+      "thuisScore": 5,
       "uitScore": 0
     }
   ],
@@ -9128,6 +9194,17 @@
       "uitLogo": "https://crests.football-data.org/18.png",
       "thuisScore": 3,
       "uitScore": 1
+    },
+    {
+      "id": 565885,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "SV Werder Bremen",
+      "thuisLogo": "https://crests.football-data.org/12.png",
+      "uit": "Bayer 04 Leverkusen",
+      "uitLogo": "https://crests.football-data.org/3.png",
+      "thuisScore": 0,
+      "uitScore": 3
     }
   ],
   "1": [
@@ -10053,6 +10130,17 @@
       "uitLogo": "https://crests.football-data.org/12.png",
       "thuisScore": 2,
       "uitScore": 1
+    },
+    {
+      "id": 565885,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "SV Werder Bremen",
+      "thuisLogo": "https://crests.football-data.org/12.png",
+      "uit": "Bayer 04 Leverkusen",
+      "uitLogo": "https://crests.football-data.org/3.png",
+      "thuisScore": 0,
+      "uitScore": 3
     }
   ],
   "16": [
@@ -10499,6 +10587,17 @@
       "uitLogo": "https://crests.football-data.org/115.png",
       "thuisScore": 4,
       "uitScore": 0
+    },
+    {
+      "id": 558491,
+      "datum": "vr 11 december",
+      "datumIso": "2026-12-11",
+      "thuis": "Udinese Calcio",
+      "thuisLogo": "https://crests.football-data.org/115.png",
+      "uit": "Frosinone Calcio",
+      "uitLogo": "https://crests.football-data.org/470.png",
+      "thuisScore": 2,
+      "uitScore": 3
     }
   ],
   "7397": [
@@ -10655,6 +10754,17 @@
       "uitLogo": "https://crests.football-data.org/7397.png",
       "thuisScore": 2,
       "uitScore": 0
+    },
+    {
+      "id": 558490,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "Como 1907",
+      "thuisLogo": "https://crests.football-data.org/7397.png",
+      "uit": "Bologna FC 1909",
+      "uitLogo": "https://crests.football-data.org/103.png",
+      "thuisScore": 2,
+      "uitScore": 1
     },
     {
       "id": 575339,
@@ -11266,6 +11376,17 @@
       "uitLogo": "https://crests.football-data.org/586.png",
       "thuisScore": 2,
       "uitScore": 2
+    },
+    {
+      "id": 558497,
+      "datum": "ma 14 december",
+      "datumIso": "2026-12-14",
+      "thuis": "Atalanta BC",
+      "thuisLogo": "https://crests.football-data.org/102.png",
+      "uit": "Genoa CFC",
+      "uitLogo": "https://crests.football-data.org/107.png",
+      "thuisScore": 3,
+      "uitScore": 0
     }
   ],
   "113": [
@@ -11421,6 +11542,17 @@
       "uit": "US Lecce",
       "uitLogo": "https://crests.football-data.org/5890.png",
       "thuisScore": 0,
+      "uitScore": 1
+    },
+    {
+      "id": 558489,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "SSC Napoli",
+      "thuisLogo": "https://crests.football-data.org/113.png",
+      "uit": "AC Milan",
+      "uitLogo": "https://crests.football-data.org/98.png",
+      "thuisScore": 1,
       "uitScore": 1
     },
     {
@@ -11644,6 +11776,17 @@
       "uitLogo": "https://crests.football-data.org/112.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 558493,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Parma Calcio 1913",
+      "thuisLogo": "https://crests.football-data.org/112.png",
+      "uit": "ACF Fiorentina",
+      "uitLogo": "https://crests.football-data.org/99.png",
+      "thuisScore": 1,
+      "uitScore": 0
     }
   ],
   "104": [
@@ -11800,6 +11943,17 @@
       "uitLogo": "https://crests.football-data.org/104.png",
       "thuisScore": 3,
       "uitScore": 1
+    },
+    {
+      "id": 558494,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "Cagliari Calcio",
+      "thuisLogo": "https://crests.football-data.org/104.png",
+      "uit": "Venezia FC",
+      "uitLogo": "https://crests.football-data.org/454.png",
+      "thuisScore": 0,
+      "uitScore": 0
     }
   ],
   "470": [
@@ -11956,6 +12110,17 @@
       "uitLogo": "https://crests.football-data.org/108.png",
       "thuisScore": 4,
       "uitScore": 4
+    },
+    {
+      "id": 558491,
+      "datum": "vr 11 december",
+      "datumIso": "2026-12-11",
+      "thuis": "Udinese Calcio",
+      "thuisLogo": "https://crests.football-data.org/115.png",
+      "uit": "Frosinone Calcio",
+      "uitLogo": "https://crests.football-data.org/470.png",
+      "thuisScore": 2,
+      "uitScore": 3
     }
   ],
   "109": [
@@ -12268,6 +12433,17 @@
       "uitLogo": "https://crests.football-data.org/471.png",
       "thuisScore": 2,
       "uitScore": 1
+    },
+    {
+      "id": 558494,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "Cagliari Calcio",
+      "thuisLogo": "https://crests.football-data.org/104.png",
+      "uit": "Venezia FC",
+      "uitLogo": "https://crests.football-data.org/454.png",
+      "thuisScore": 0,
+      "uitScore": 0
     }
   ],
   "5890": [
@@ -12422,6 +12598,17 @@
       "thuisLogo": "https://crests.football-data.org/113.png",
       "uit": "US Lecce",
       "uitLogo": "https://crests.football-data.org/5890.png",
+      "thuisScore": 0,
+      "uitScore": 1
+    },
+    {
+      "id": 558492,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "US Lecce",
+      "thuisLogo": "https://crests.football-data.org/5890.png",
+      "uit": "US Sassuolo Calcio",
+      "uitLogo": "https://crests.football-data.org/471.png",
       "thuisScore": 0,
       "uitScore": 1
     }
@@ -12580,6 +12767,17 @@
       "uitLogo": "https://crests.football-data.org/102.png",
       "thuisScore": 2,
       "uitScore": 2
+    },
+    {
+      "id": 558497,
+      "datum": "ma 14 december",
+      "datumIso": "2026-12-14",
+      "thuis": "Atalanta BC",
+      "thuisLogo": "https://crests.football-data.org/102.png",
+      "uit": "Genoa CFC",
+      "uitLogo": "https://crests.football-data.org/107.png",
+      "thuisScore": 3,
+      "uitScore": 0
     }
   ],
   "471": [
@@ -12735,6 +12933,17 @@
       "uit": "US Sassuolo Calcio",
       "uitLogo": "https://crests.football-data.org/471.png",
       "thuisScore": 2,
+      "uitScore": 1
+    },
+    {
+      "id": 558492,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "US Lecce",
+      "thuisLogo": "https://crests.football-data.org/5890.png",
+      "uit": "US Sassuolo Calcio",
+      "uitLogo": "https://crests.football-data.org/471.png",
+      "thuisScore": 0,
       "uitScore": 1
     }
   ],
@@ -13059,6 +13268,17 @@
       "uitLogo": "https://crests.football-data.org/112.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 558489,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "SSC Napoli",
+      "thuisLogo": "https://crests.football-data.org/113.png",
+      "uit": "AC Milan",
+      "uitLogo": "https://crests.football-data.org/98.png",
+      "thuisScore": 1,
+      "uitScore": 1
     }
   ],
   "103": [
@@ -13215,6 +13435,17 @@
       "uitLogo": "https://crests.football-data.org/100.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 558490,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "Como 1907",
+      "thuisLogo": "https://crests.football-data.org/7397.png",
+      "uit": "Bologna FC 1909",
+      "uitLogo": "https://crests.football-data.org/103.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "110": [
@@ -13771,6 +14002,17 @@
       "uitLogo": "https://crests.football-data.org/104.png",
       "thuisScore": 3,
       "uitScore": 1
+    },
+    {
+      "id": 558493,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Parma Calcio 1913",
+      "thuisLogo": "https://crests.football-data.org/112.png",
+      "uit": "ACF Fiorentina",
+      "uitLogo": "https://crests.football-data.org/99.png",
+      "thuisScore": 1,
+      "uitScore": 0
     }
   ],
   "516": [
@@ -13916,6 +14158,17 @@
       "uitLogo": "https://crests.football-data.org/522.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 559594,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Olympique Lyonnais",
+      "thuisLogo": "https://crests.football-data.org/523.png",
+      "uit": "Olympique de Marseille",
+      "uitLogo": "https://crests.football-data.org/516.png",
+      "thuisScore": 1,
+      "uitScore": 2
     }
   ],
   "576": [
@@ -15687,6 +15940,17 @@
       "uitLogo": "https://crests.football-data.org/523.png",
       "thuisScore": 1,
       "uitScore": 2
+    },
+    {
+      "id": 559594,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Olympique Lyonnais",
+      "thuisLogo": "https://crests.football-data.org/523.png",
+      "uit": "Olympique de Marseille",
+      "uitLogo": "https://crests.football-data.org/516.png",
+      "thuisScore": 1,
+      "uitScore": 2
     }
   ],
   "532": [
@@ -16922,6 +17186,17 @@
       "uitLogo": "https://crests.football-data.org/1909.png",
       "thuisScore": 2,
       "uitScore": 1
+    },
+    {
+      "id": 558801,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "AFC Ajax",
+      "thuisLogo": "https://crests.football-data.org/678.png",
+      "uit": "SC Cambuur-Leeuwarden",
+      "uitLogo": "https://crests.football-data.org/1909.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "670": [
@@ -17078,6 +17353,17 @@
       "uitLogo": "https://crests.football-data.org/1912.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 558802,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "PEC Zwolle",
+      "thuisLogo": "https://crests.football-data.org/684.png",
+      "uit": "SBV Excelsior",
+      "uitLogo": "https://crests.football-data.org/670.png",
+      "thuisScore": 0,
+      "uitScore": 2
     }
   ],
   "1915": [
@@ -17601,6 +17887,17 @@
       "uitLogo": "https://crests.football-data.org/666.png",
       "thuisScore": 3,
       "uitScore": 2
+    },
+    {
+      "id": 558809,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "SC Heerenveen",
+      "thuisLogo": "https://crests.football-data.org/673.png",
+      "uit": "Go Ahead Eagles",
+      "uitLogo": "https://crests.football-data.org/718.png",
+      "thuisScore": 3,
+      "uitScore": 0
     }
   ],
   "672": [
@@ -18189,6 +18486,17 @@
       "uit": "PEC Zwolle",
       "uitLogo": "https://crests.football-data.org/684.png",
       "thuisScore": 0,
+      "uitScore": 0
+    },
+    {
+      "id": 558804,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "FC Utrecht",
+      "thuisLogo": "https://crests.football-data.org/676.png",
+      "uit": "Fortuna Sittard",
+      "uitLogo": "https://crests.football-data.org/1920.png",
+      "thuisScore": 1,
       "uitScore": 0
     }
   ],
@@ -19291,6 +19599,17 @@
       "uitLogo": "https://crests.football-data.org/676.png",
       "thuisScore": 4,
       "uitScore": 0
+    },
+    {
+      "id": 558804,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "FC Utrecht",
+      "thuisLogo": "https://crests.football-data.org/676.png",
+      "uit": "Fortuna Sittard",
+      "uitLogo": "https://crests.football-data.org/1920.png",
+      "thuisScore": 1,
+      "uitScore": 0
     }
   ],
   "684": [
@@ -19458,6 +19777,17 @@
       "uitLogo": "https://crests.football-data.org/684.png",
       "thuisScore": 0,
       "uitScore": 0
+    },
+    {
+      "id": 558802,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "PEC Zwolle",
+      "thuisLogo": "https://crests.football-data.org/684.png",
+      "uit": "SBV Excelsior",
+      "uitLogo": "https://crests.football-data.org/670.png",
+      "thuisScore": 0,
+      "uitScore": 2
     }
   ],
   "678": [
@@ -19625,6 +19955,17 @@
       "uitLogo": "https://crests.football-data.org/676.png",
       "thuisScore": 4,
       "uitScore": 0
+    },
+    {
+      "id": 558801,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "AFC Ajax",
+      "thuisLogo": "https://crests.football-data.org/678.png",
+      "uit": "SC Cambuur-Leeuwarden",
+      "uitLogo": "https://crests.football-data.org/1909.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "673": [
@@ -19792,6 +20133,17 @@
       "uitLogo": "https://crests.football-data.org/1909.png",
       "thuisScore": 2,
       "uitScore": 1
+    },
+    {
+      "id": 558809,
+      "datum": "za 12 december",
+      "datumIso": "2026-12-12",
+      "thuis": "SC Heerenveen",
+      "thuisLogo": "https://crests.football-data.org/673.png",
+      "uit": "Go Ahead Eagles",
+      "uitLogo": "https://crests.football-data.org/718.png",
+      "thuisScore": 3,
+      "uitScore": 0
     }
   ],
   "666": [
@@ -20706,6 +21058,17 @@
       "uitLogo": "https://crests.football-data.org/5543.png",
       "thuisScore": 0,
       "uitScore": 0
+    },
+    {
+      "id": 567378,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Vitória SC",
+      "thuisLogo": "https://crests.football-data.org/5543.png",
+      "uit": "FC Alverca",
+      "uitLogo": "https://crests.football-data.org/7822.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "712": [
@@ -21007,6 +21370,17 @@
       "uitLogo": "https://crests.football-data.org/5533.png",
       "thuisScore": 1,
       "uitScore": 0
+    },
+    {
+      "id": 567382,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "FC Porto",
+      "thuisLogo": "https://crests.football-data.org/503.png",
+      "uit": "CF Estrela da Amadora",
+      "uitLogo": "https://crests.football-data.org/9136.png",
+      "thuisScore": 3,
+      "uitScore": 2
     }
   ],
   "498": [
@@ -21376,6 +21750,17 @@
       "uitScore": 2
     },
     {
+      "id": 567382,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "FC Porto",
+      "thuisLogo": "https://crests.football-data.org/503.png",
+      "uit": "CF Estrela da Amadora",
+      "uitLogo": "https://crests.football-data.org/9136.png",
+      "thuisScore": 3,
+      "uitScore": 2
+    },
+    {
       "id": 575326,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -21585,6 +21970,17 @@
       "uitLogo": "https://crests.football-data.org/583.png",
       "thuisScore": 4,
       "uitScore": 2
+    },
+    {
+      "id": 567378,
+      "datum": "zo 13 december",
+      "datumIso": "2026-12-13",
+      "thuis": "Vitória SC",
+      "thuisLogo": "https://crests.football-data.org/5543.png",
+      "uit": "FC Alverca",
+      "uitLogo": "https://crests.football-data.org/7822.png",
+      "thuisScore": 2,
+      "uitScore": 1
     }
   ],
   "583": [
