@@ -1,6 +1,19 @@
 [
   {
     "positie": 1,
+    "club": "ASV Arsenal 4",
+    "logo": "",
+    "gespeeld": 7,
+    "gewonnen": 6,
+    "gelijk": 1,
+    "verloren": 0,
+    "voor": 35,
+    "tegen": 17,
+    "doelsaldo": 18,
+    "punten": 19
+  },
+  {
+    "positie": 2,
     "club": "Swift 7",
     "logo": "",
     "gespeeld": 9,
@@ -13,33 +26,7 @@
     "punten": 19
   },
   {
-    "positie": 2,
-    "club": "ASV Arsenal 4",
-    "logo": "",
-    "gespeeld": 6,
-    "gewonnen": 5,
-    "gelijk": 1,
-    "verloren": 0,
-    "voor": 26,
-    "tegen": 12,
-    "doelsaldo": 14,
-    "punten": 16
-  },
-  {
     "positie": 3,
-    "club": "Sporting Martinus 3",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 4,
-    "gelijk": 3,
-    "verloren": 1,
-    "voor": 29,
-    "tegen": 18,
-    "doelsaldo": 11,
-    "punten": 15
-  },
-  {
-    "positie": 4,
     "club": "SV Rood-Wit Zaanstad 3",
     "logo": "",
     "gespeeld": 8,
@@ -52,7 +39,33 @@
     "punten": 15
   },
   {
+    "positie": 4,
+    "club": "Sporting Martinus 3",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 4,
+    "gelijk": 3,
+    "verloren": 2,
+    "voor": 29,
+    "tegen": 19,
+    "doelsaldo": 10,
+    "punten": 15
+  },
+  {
     "positie": 5,
+    "club": "KDO sv 2",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 5,
+    "gelijk": 0,
+    "verloren": 3,
+    "voor": 24,
+    "tegen": 16,
+    "doelsaldo": 8,
+    "punten": 14
+  },
+  {
+    "positie": 6,
     "club": "DWS afc 3",
     "logo": "images/afc.png",
     "gespeeld": 9,
@@ -63,19 +76,6 @@
     "tegen": 33,
     "doelsaldo": -3,
     "punten": 13
-  },
-  {
-    "positie": 6,
-    "club": "KDO sv 2",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 4,
-    "gelijk": 0,
-    "verloren": 3,
-    "voor": 23,
-    "tegen": 16,
-    "doelsaldo": 7,
-    "punten": 11
   },
   {
     "positie": 7,
@@ -133,13 +133,13 @@
     "positie": 11,
     "club": "Atletico Club Amsterdam 2",
     "logo": "",
-    "gespeeld": 9,
+    "gespeeld": 10,
     "gewonnen": 1,
     "gelijk": 1,
-    "verloren": 7,
-    "voor": 20,
-    "tegen": 47,
-    "doelsaldo": -27,
+    "verloren": 8,
+    "voor": 25,
+    "tegen": 56,
+    "doelsaldo": -31,
     "punten": 4
   }
 ]

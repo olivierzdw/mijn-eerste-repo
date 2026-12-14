@@ -94,13 +94,13 @@
     "positie": 8,
     "club": "TABA afc 45+2",
     "logo": "images/afc.png",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 4,
     "gelijk": 1,
-    "verloren": 3,
-    "voor": 23,
-    "tegen": 23,
-    "doelsaldo": 0,
+    "verloren": 4,
+    "voor": 24,
+    "tegen": 25,
+    "doelsaldo": -1,
     "punten": 13
   },
   {
@@ -144,6 +144,19 @@
   },
   {
     "positie": 12,
+    "club": "Wartburgia asv 45+1",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 2,
+    "gelijk": 0,
+    "verloren": 7,
+    "voor": 22,
+    "tegen": 47,
+    "doelsaldo": -25,
+    "punten": 6
+  },
+  {
+    "positie": 13,
     "club": "CTO '70 vv 45+2",
     "logo": "",
     "gespeeld": 10,
@@ -154,19 +167,6 @@
     "tegen": 55,
     "doelsaldo": -26,
     "punten": 6
-  },
-  {
-    "positie": 13,
-    "club": "Wartburgia asv 45+1",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 1,
-    "gelijk": 0,
-    "verloren": 7,
-    "voor": 20,
-    "tegen": 46,
-    "doelsaldo": -26,
-    "punten": 3
   },
   {
     "positie": 14,

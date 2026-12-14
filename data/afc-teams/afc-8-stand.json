@@ -3,14 +3,14 @@
     "positie": 1,
     "club": "Buitenveldert sc. 4",
     "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 5,
+    "gespeeld": 8,
+    "gewonnen": 6,
     "gelijk": 0,
     "verloren": 2,
-    "voor": 22,
-    "tegen": 14,
-    "doelsaldo": 8,
-    "punten": 15
+    "voor": 26,
+    "tegen": 15,
+    "doelsaldo": 11,
+    "punten": 18
   },
   {
     "positie": 2,
@@ -40,6 +40,19 @@
   },
   {
     "positie": 4,
+    "club": "VVA/Spartaan 2",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 4,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 21,
+    "tegen": 21,
+    "doelsaldo": 0,
+    "punten": 13
+  },
+  {
+    "positie": 5,
     "club": "Volendam (rkav) 4",
     "logo": "",
     "gespeeld": 9,
@@ -52,7 +65,7 @@
     "punten": 12
   },
   {
-    "positie": 5,
+    "positie": 6,
     "club": "AGB 2",
     "logo": "",
     "gespeeld": 8,
@@ -65,7 +78,7 @@
     "punten": 11
   },
   {
-    "positie": 6,
+    "positie": 7,
     "club": "Wartburgia asv 7",
     "logo": "",
     "gespeeld": 8,
@@ -78,29 +91,16 @@
     "punten": 11
   },
   {
-    "positie": 7,
-    "club": "VVA/Spartaan 2",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 3,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 17,
-    "tegen": 18,
-    "doelsaldo": -1,
-    "punten": 10
-  },
-  {
     "positie": 8,
     "club": "OSV 2",
     "logo": "",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 3,
     "gelijk": 1,
-    "verloren": 4,
-    "voor": 18,
-    "tegen": 24,
-    "doelsaldo": -6,
+    "verloren": 5,
+    "voor": 21,
+    "tegen": 28,
+    "doelsaldo": -7,
     "punten": 10
   },
   {
@@ -120,13 +120,13 @@
     "positie": 10,
     "club": "DVVA csv. 7",
     "logo": "",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 2,
     "gelijk": 2,
-    "verloren": 3,
-    "voor": 15,
-    "tegen": 18,
-    "doelsaldo": -3,
+    "verloren": 4,
+    "voor": 16,
+    "tegen": 22,
+    "doelsaldo": -6,
     "punten": 8
   },
   {
