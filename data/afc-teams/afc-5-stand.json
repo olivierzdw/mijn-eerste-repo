@@ -14,19 +14,6 @@
   },
   {
     "positie": 2,
-    "club": "FIT avv 2",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 6,
-    "gelijk": 0,
-    "verloren": 2,
-    "voor": 28,
-    "tegen": 15,
-    "doelsaldo": 13,
-    "punten": 18
-  },
-  {
-    "positie": 3,
     "club": "CTO '70 vv 2",
     "logo": "",
     "gespeeld": 9,
@@ -39,7 +26,33 @@
     "punten": 18
   },
   {
+    "positie": 3,
+    "club": "FIT avv 2",
+    "logo": "",
+    "gespeeld": 9,
+    "gewonnen": 6,
+    "gelijk": 0,
+    "verloren": 3,
+    "voor": 29,
+    "tegen": 17,
+    "doelsaldo": 12,
+    "punten": 18
+  },
+  {
     "positie": 4,
+    "club": "DTA Fortius asv 2",
+    "logo": "images/fortius.png",
+    "gespeeld": 10,
+    "gewonnen": 5,
+    "gelijk": 1,
+    "verloren": 4,
+    "voor": 24,
+    "tegen": 32,
+    "doelsaldo": -8,
+    "punten": 16
+  },
+  {
+    "positie": 5,
     "club": "Swift 8",
     "logo": "",
     "gespeeld": 8,
@@ -52,7 +65,20 @@
     "punten": 15
   },
   {
-    "positie": 5,
+    "positie": 6,
+    "club": "TABA afc 3",
+    "logo": "images/afc.png",
+    "gespeeld": 10,
+    "gewonnen": 4,
+    "gelijk": 2,
+    "verloren": 4,
+    "voor": 26,
+    "tegen": 22,
+    "doelsaldo": 4,
+    "punten": 14
+  },
+  {
+    "positie": 7,
     "club": "AFC 5",
     "logo": "images/afc.png",
     "gespeeld": 9,
@@ -65,20 +91,7 @@
     "punten": 13
   },
   {
-    "positie": 6,
-    "club": "DTA Fortius asv 2",
-    "logo": "images/fortius.png",
-    "gespeeld": 9,
-    "gewonnen": 4,
-    "gelijk": 1,
-    "verloren": 4,
-    "voor": 20,
-    "tegen": 29,
-    "doelsaldo": -9,
-    "punten": 13
-  },
-  {
-    "positie": 7,
+    "positie": 8,
     "club": "Swift 11",
     "logo": "",
     "gespeeld": 8,
@@ -89,19 +102,6 @@
     "tegen": 20,
     "doelsaldo": 2,
     "punten": 12
-  },
-  {
-    "positie": 8,
-    "club": "TABA afc 3",
-    "logo": "images/afc.png",
-    "gespeeld": 9,
-    "gewonnen": 3,
-    "gelijk": 2,
-    "verloren": 4,
-    "voor": 24,
-    "tegen": 21,
-    "doelsaldo": 3,
-    "punten": 11
   },
   {
     "positie": 9,
@@ -120,13 +120,13 @@
     "positie": 10,
     "club": "Zeeburgia avv 2",
     "logo": "",
-    "gespeeld": 9,
+    "gespeeld": 10,
     "gewonnen": 2,
     "gelijk": 1,
-    "verloren": 6,
-    "voor": 20,
-    "tegen": 33,
-    "doelsaldo": -13,
+    "verloren": 7,
+    "voor": 23,
+    "tegen": 37,
+    "doelsaldo": -14,
     "punten": 7
   },
   {

@@ -27,6 +27,19 @@
   },
   {
     "positie": 3,
+    "club": "KDO sv 2",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 5,
+    "gelijk": 0,
+    "verloren": 3,
+    "voor": 24,
+    "tegen": 16,
+    "doelsaldo": 8,
+    "punten": 15
+  },
+  {
+    "positie": 4,
     "club": "SV Rood-Wit Zaanstad 3",
     "logo": "",
     "gespeeld": 8,
@@ -39,7 +52,7 @@
     "punten": 15
   },
   {
-    "positie": 4,
+    "positie": 5,
     "club": "Sporting Martinus 3",
     "logo": "",
     "gespeeld": 9,
@@ -50,19 +63,6 @@
     "tegen": 19,
     "doelsaldo": 10,
     "punten": 15
-  },
-  {
-    "positie": 5,
-    "club": "KDO sv 2",
-    "logo": "",
-    "gespeeld": 8,
-    "gewonnen": 5,
-    "gelijk": 0,
-    "verloren": 3,
-    "voor": 24,
-    "tegen": 16,
-    "doelsaldo": 8,
-    "punten": 14
   },
   {
     "positie": 6,
