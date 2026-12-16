@@ -4968,6 +4968,17 @@
       "uitLogo": "https://crests.football-data.org/80.png",
       "thuisScore": 2,
       "uitScore": 2
+    },
+    {
+      "id": 564778,
+      "datum": "ma 14 december",
+      "datumIso": "2026-12-14",
+      "thuis": "RCD Espanyol de Barcelona",
+      "thuisLogo": "https://crests.football-data.org/80.png",
+      "uit": "RC Celta de Vigo",
+      "uitLogo": "https://crests.football-data.org/558.png",
+      "thuisScore": 1,
+      "uitScore": 1
     }
   ],
   "88": [
@@ -6890,6 +6901,17 @@
       "uit": "RC Celta de Vigo",
       "uitLogo": "https://crests.football-data.org/558.png",
       "thuisScore": 4,
+      "uitScore": 1
+    },
+    {
+      "id": 564778,
+      "datum": "ma 14 december",
+      "datumIso": "2026-12-14",
+      "thuis": "RCD Espanyol de Barcelona",
+      "thuisLogo": "https://crests.football-data.org/80.png",
+      "uit": "RC Celta de Vigo",
+      "uitLogo": "https://crests.football-data.org/558.png",
+      "thuisScore": 1,
       "uitScore": 1
     }
   ],
