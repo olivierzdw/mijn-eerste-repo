@@ -81,14 +81,14 @@
     "positie": 7,
     "club": "Buitenboys sc. 2",
     "logo": "",
-    "gespeeld": 8,
+    "gespeeld": 9,
     "gewonnen": 3,
-    "gelijk": 2,
+    "gelijk": 3,
     "verloren": 3,
-    "voor": 22,
-    "tegen": 21,
+    "voor": 24,
+    "tegen": 23,
     "doelsaldo": 1,
-    "punten": 11
+    "punten": 12
   },
   {
     "positie": 8,
@@ -118,6 +118,19 @@
   },
   {
     "positie": 10,
+    "club": "Zuidoost United 2",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 1,
+    "gelijk": 1,
+    "verloren": 6,
+    "voor": 17,
+    "tegen": 31,
+    "doelsaldo": -14,
+    "punten": 4
+  },
+  {
+    "positie": 11,
     "club": "CTO '70 vv 2",
     "logo": "",
     "gespeeld": 9,
@@ -128,18 +141,5 @@
     "tegen": 38,
     "doelsaldo": -24,
     "punten": 4
-  },
-  {
-    "positie": 11,
-    "club": "Zuidoost United 2",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 1,
-    "gelijk": 0,
-    "verloren": 6,
-    "voor": 15,
-    "tegen": 29,
-    "doelsaldo": -14,
-    "punten": 3
   }
 ]
