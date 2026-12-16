@@ -68,13 +68,13 @@
     "positie": 6,
     "club": "FC Weesp 1",
     "logo": "",
-    "gespeeld": 10,
+    "gespeeld": 11,
     "gewonnen": 6,
     "gelijk": 0,
-    "verloren": 4,
-    "voor": 25,
-    "tegen": 14,
-    "doelsaldo": 11,
+    "verloren": 5,
+    "voor": 27,
+    "tegen": 17,
+    "doelsaldo": 10,
     "punten": 18
   },
   {
@@ -94,17 +94,30 @@
     "positie": 8,
     "club": "Altius 1",
     "logo": "",
-    "gespeeld": 10,
-    "gewonnen": 2,
+    "gespeeld": 11,
+    "gewonnen": 3,
     "gelijk": 4,
     "verloren": 4,
-    "voor": 20,
-    "tegen": 29,
-    "doelsaldo": -9,
-    "punten": 10
+    "voor": 23,
+    "tegen": 31,
+    "doelsaldo": -8,
+    "punten": 13
   },
   {
     "positie": 9,
+    "club": "GeuzenMiddenmeer 1",
+    "logo": "",
+    "gespeeld": 12,
+    "gewonnen": 2,
+    "gelijk": 4,
+    "verloren": 6,
+    "voor": 20,
+    "tegen": 35,
+    "doelsaldo": -15,
+    "punten": 10
+  },
+  {
+    "positie": 10,
     "club": "Almere FC 1",
     "logo": "",
     "gespeeld": 10,
@@ -117,7 +130,7 @@
     "punten": 9
   },
   {
-    "positie": 10,
+    "positie": 11,
     "club": "Nederhorst vv 1",
     "logo": "",
     "gespeeld": 10,
@@ -127,19 +140,6 @@
     "voor": 15,
     "tegen": 23,
     "doelsaldo": -8,
-    "punten": 9
-  },
-  {
-    "positie": 11,
-    "club": "GeuzenMiddenmeer 1",
-    "logo": "",
-    "gespeeld": 11,
-    "gewonnen": 2,
-    "gelijk": 3,
-    "verloren": 6,
-    "voor": 20,
-    "tegen": 35,
-    "doelsaldo": -15,
     "punten": 9
   },
   {
@@ -159,13 +159,13 @@
     "positie": 13,
     "club": "TOS-Actief 1",
     "logo": "",
-    "gespeeld": 10,
+    "gespeeld": 11,
     "gewonnen": 0,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 9,
     "voor": 6,
     "tegen": 35,
     "doelsaldo": -29,
-    "punten": 1
+    "punten": 2
   }
 ]
