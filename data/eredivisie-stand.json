@@ -183,6 +183,19 @@
   },
   {
     "positie": 15,
+    "club": "Telstar 1963",
+    "logo": "https://crests.football-data.org/1912.png",
+    "gespeeld": 17,
+    "punten": 14,
+    "gewonnen": 3,
+    "gelijk": 5,
+    "verloren": 9,
+    "doelsaldo": -11,
+    "voor": 23,
+    "tegen": 34
+  },
+  {
+    "positie": 16,
     "club": "Sparta",
     "logo": "https://crests.football-data.org/6806.png",
     "gespeeld": 15,
@@ -193,19 +206,6 @@
     "doelsaldo": -15,
     "voor": 24,
     "tegen": 39
-  },
-  {
-    "positie": 16,
-    "club": "Telstar 1963",
-    "logo": "https://crests.football-data.org/1912.png",
-    "gespeeld": 16,
-    "punten": 11,
-    "gewonnen": 2,
-    "gelijk": 5,
-    "verloren": 9,
-    "doelsaldo": -13,
-    "voor": 21,
-    "tegen": 34
   },
   {
     "positie": 17,
@@ -224,13 +224,13 @@
     "positie": 18,
     "club": "Willem II Tilburg",
     "logo": "https://crests.football-data.org/672.png",
-    "gespeeld": 16,
+    "gespeeld": 17,
     "punten": 8,
     "gewonnen": 1,
     "gelijk": 5,
-    "verloren": 10,
-    "doelsaldo": -29,
+    "verloren": 11,
+    "doelsaldo": -31,
     "voor": 14,
-    "tegen": 43
+    "tegen": 45
   }
 ]
