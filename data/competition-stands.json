@@ -539,6 +539,19 @@
     },
     {
       "positie": 2,
+      "club": "FC Bayern München",
+      "logo": "https://crests.football-data.org/5.png",
+      "gespeeld": 14,
+      "punten": 29,
+      "gewonnen": 8,
+      "gelijk": 5,
+      "verloren": 1,
+      "doelsaldo": 21,
+      "voor": 34,
+      "tegen": 13
+    },
+    {
+      "positie": 3,
       "club": "Bayer 04 Leverkusen",
       "logo": "https://crests.football-data.org/3.png",
       "gespeeld": 13,
@@ -551,7 +564,7 @@
       "tegen": 19
     },
     {
-      "positie": 3,
+      "positie": 4,
       "club": "SC Freiburg",
       "logo": "https://crests.football-data.org/17.png",
       "gespeeld": 13,
@@ -562,19 +575,6 @@
       "doelsaldo": 14,
       "voor": 28,
       "tegen": 14
-    },
-    {
-      "positie": 4,
-      "club": "FC Bayern München",
-      "logo": "https://crests.football-data.org/5.png",
-      "gespeeld": 13,
-      "punten": 26,
-      "gewonnen": 7,
-      "gelijk": 5,
-      "verloren": 1,
-      "doelsaldo": 19,
-      "voor": 32,
-      "tegen": 13
     },
     {
       "positie": 5,
@@ -606,14 +606,14 @@
       "positie": 7,
       "club": "SV Werder Bremen",
       "logo": "https://crests.football-data.org/12.png",
-      "gespeeld": 13,
+      "gespeeld": 14,
       "punten": 19,
       "gewonnen": 5,
       "gelijk": 4,
-      "verloren": 4,
-      "doelsaldo": 2,
+      "verloren": 5,
+      "doelsaldo": 0,
       "voor": 25,
-      "tegen": 23
+      "tegen": 25
     },
     {
       "positie": 8,
@@ -764,27 +764,27 @@
       "positie": 1,
       "club": "SS Lazio",
       "logo": "https://crests.football-data.org/110.png",
-      "gespeeld": 15,
-      "punten": 39,
-      "gewonnen": 12,
+      "gespeeld": 16,
+      "punten": 42,
+      "gewonnen": 13,
       "gelijk": 3,
       "verloren": 0,
-      "doelsaldo": 21,
-      "voor": 34,
-      "tegen": 13
+      "doelsaldo": 25,
+      "voor": 40,
+      "tegen": 15
     },
     {
       "positie": 2,
       "club": "FC Internazionale Milano",
       "logo": "https://crests.football-data.org/108.png",
-      "gespeeld": 15,
-      "punten": 34,
-      "gewonnen": 10,
+      "gespeeld": 16,
+      "punten": 37,
+      "gewonnen": 11,
       "gelijk": 4,
       "verloren": 1,
-      "doelsaldo": 19,
-      "voor": 43,
-      "tegen": 24
+      "doelsaldo": 23,
+      "voor": 48,
+      "tegen": 25
     },
     {
       "positie": 3,
@@ -829,14 +829,14 @@
       "positie": 6,
       "club": "Frosinone Calcio",
       "logo": "https://crests.football-data.org/470.png",
-      "gespeeld": 15,
+      "gespeeld": 16,
       "punten": 27,
       "gewonnen": 8,
       "gelijk": 3,
-      "verloren": 4,
-      "doelsaldo": 9,
-      "voor": 35,
-      "tegen": 26
+      "verloren": 5,
+      "doelsaldo": 5,
+      "voor": 37,
+      "tegen": 32
     },
     {
       "positie": 7,
@@ -946,14 +946,14 @@
       "positie": 15,
       "club": "US Lecce",
       "logo": "https://crests.football-data.org/5890.png",
-      "gespeeld": 15,
+      "gespeeld": 16,
       "punten": 13,
       "gewonnen": 4,
       "gelijk": 1,
-      "verloren": 10,
-      "doelsaldo": -14,
-      "voor": 14,
-      "tegen": 28
+      "verloren": 11,
+      "doelsaldo": -18,
+      "voor": 15,
+      "tegen": 33
     },
     {
       "positie": 16,
@@ -1181,7 +1181,7 @@
     {
       "positie": 13,
       "club": "Le Mans FC",
-      "logo": "https://crests.football-data.org/535.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
       "gespeeld": 14,
       "punten": 15,
       "gewonnen": 3,
@@ -1442,6 +1442,19 @@
     },
     {
       "positie": 15,
+      "club": "Telstar 1963",
+      "logo": "https://crests.football-data.org/1912.png",
+      "gespeeld": 17,
+      "punten": 14,
+      "gewonnen": 3,
+      "gelijk": 5,
+      "verloren": 9,
+      "doelsaldo": -11,
+      "voor": 23,
+      "tegen": 34
+    },
+    {
+      "positie": 16,
       "club": "Sparta Rotterdam",
       "logo": "https://crests.football-data.org/6806.png",
       "gespeeld": 15,
@@ -1452,19 +1465,6 @@
       "doelsaldo": -15,
       "voor": 24,
       "tegen": 39
-    },
-    {
-      "positie": 16,
-      "club": "Telstar 1963",
-      "logo": "https://crests.football-data.org/1912.png",
-      "gespeeld": 16,
-      "punten": 11,
-      "gewonnen": 2,
-      "gelijk": 5,
-      "verloren": 9,
-      "doelsaldo": -13,
-      "voor": 21,
-      "tegen": 34
     },
     {
       "positie": 17,
@@ -1483,14 +1483,14 @@
       "positie": 18,
       "club": "Willem II Tilburg",
       "logo": "https://crests.football-data.org/672.png",
-      "gespeeld": 16,
+      "gespeeld": 17,
       "punten": 8,
       "gewonnen": 1,
       "gelijk": 5,
-      "verloren": 10,
-      "doelsaldo": -29,
+      "verloren": 11,
+      "doelsaldo": -31,
       "voor": 14,
-      "tegen": 43
+      "tegen": 45
     }
   ],
   "PPL": [
@@ -2020,6 +2020,19 @@
     },
     {
       "positie": 3,
+      "club": "West Bromwich Albion FC",
+      "logo": "https://crests.football-data.org/74.png",
+      "gespeeld": 22,
+      "punten": 42,
+      "gewonnen": 12,
+      "gelijk": 6,
+      "verloren": 4,
+      "doelsaldo": 14,
+      "voor": 34,
+      "tegen": 20
+    },
+    {
+      "positie": 4,
       "club": "Stoke City FC",
       "logo": "https://crests.football-data.org/70.png",
       "gespeeld": 21,
@@ -2030,19 +2043,6 @@
       "doelsaldo": 7,
       "voor": 29,
       "tegen": 22
-    },
-    {
-      "positie": 4,
-      "club": "West Bromwich Albion FC",
-      "logo": "https://crests.football-data.org/74.png",
-      "gespeeld": 21,
-      "punten": 39,
-      "gewonnen": 11,
-      "gelijk": 6,
-      "verloren": 4,
-      "doelsaldo": 12,
-      "voor": 32,
-      "tegen": 20
     },
     {
       "positie": 5,
@@ -2087,14 +2087,14 @@
       "positie": 8,
       "club": "Sheffield United FC",
       "logo": "https://crests.football-data.org/356.png",
-      "gespeeld": 21,
+      "gespeeld": 22,
       "punten": 32,
       "gewonnen": 8,
       "gelijk": 8,
-      "verloren": 5,
-      "doelsaldo": 9,
+      "verloren": 6,
+      "doelsaldo": 7,
       "voor": 33,
-      "tegen": 24
+      "tegen": 26
     },
     {
       "positie": 9,
