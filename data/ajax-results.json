@@ -158,5 +158,15 @@
     "uitLogo": "https://crests.football-data.org/1909.png",
     "thuisScore": 2,
     "uitScore": 1
+  },
+  {
+    "id": 558796,
+    "datum": "zo 20 december",
+    "thuis": "Go Ahead Eagles",
+    "thuisLogo": "https://crests.football-data.org/718.png",
+    "uit": "Ajax",
+    "uitLogo": "https://crests.football-data.org/678.png",
+    "thuisScore": 0,
+    "uitScore": 0
   }
 ]
