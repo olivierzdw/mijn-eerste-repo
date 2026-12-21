@@ -3,14 +3,14 @@
     "positie": 1,
     "club": "AFC Ajax 35+1",
     "logo": "images/afc.png",
-    "gespeeld": 7,
+    "gespeeld": 8,
     "gewonnen": 6,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 0,
-    "voor": 62,
-    "tegen": 11,
+    "voor": 63,
+    "tegen": 12,
     "doelsaldo": 51,
-    "punten": 19
+    "punten": 20
   },
   {
     "positie": 2,
@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "AGB 35+1",
+    "logo": "",
+    "gespeeld": 8,
+    "gewonnen": 0,
+    "gelijk": 2,
+    "verloren": 6,
+    "voor": 11,
+    "tegen": 27,
+    "doelsaldo": -16,
+    "punten": 2
+  },
+  {
+    "positie": 10,
     "club": "AFC 35+1",
     "logo": "images/afc.png",
     "gespeeld": 6,
@@ -114,19 +127,6 @@
     "voor": 8,
     "tegen": 23,
     "doelsaldo": -15,
-    "punten": 1
-  },
-  {
-    "positie": 10,
-    "club": "AGB 35+1",
-    "logo": "",
-    "gespeeld": 7,
-    "gewonnen": 0,
-    "gelijk": 1,
-    "verloren": 6,
-    "voor": 10,
-    "tegen": 26,
-    "doelsaldo": -16,
     "punten": 1
   },
   {

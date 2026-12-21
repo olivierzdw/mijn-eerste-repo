@@ -29,14 +29,14 @@
     "positie": 3,
     "club": "AH'78 1",
     "logo": "",
-    "gespeeld": 10,
+    "gespeeld": 11,
     "gewonnen": 7,
-    "gelijk": 1,
+    "gelijk": 2,
     "verloren": 2,
-    "voor": 25,
-    "tegen": 8,
+    "voor": 26,
+    "tegen": 9,
     "doelsaldo": 17,
-    "punten": 22
+    "punten": 23
   },
   {
     "positie": 4,
@@ -105,6 +105,19 @@
   },
   {
     "positie": 9,
+    "club": "Almere FC 1",
+    "logo": "",
+    "gespeeld": 11,
+    "gewonnen": 1,
+    "gelijk": 7,
+    "verloren": 3,
+    "voor": 24,
+    "tegen": 27,
+    "doelsaldo": -3,
+    "punten": 10
+  },
+  {
+    "positie": 10,
     "club": "GeuzenMiddenmeer 1",
     "logo": "",
     "gespeeld": 12,
@@ -115,19 +128,6 @@
     "tegen": 35,
     "doelsaldo": -15,
     "punten": 10
-  },
-  {
-    "positie": 10,
-    "club": "Almere FC 1",
-    "logo": "",
-    "gespeeld": 10,
-    "gewonnen": 1,
-    "gelijk": 6,
-    "verloren": 3,
-    "voor": 23,
-    "tegen": 26,
-    "doelsaldo": -3,
-    "punten": 9
   },
   {
     "positie": 11,

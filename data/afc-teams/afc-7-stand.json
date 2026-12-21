@@ -53,6 +53,19 @@
   },
   {
     "positie": 5,
+    "club": "Meer De sv. 6",
+    "logo": "",
+    "gespeeld": 10,
+    "gewonnen": 6,
+    "gelijk": 1,
+    "verloren": 3,
+    "voor": 37,
+    "tegen": 14,
+    "doelsaldo": 23,
+    "punten": 19
+  },
+  {
+    "positie": 6,
     "club": "Sloterdijk avv. 4",
     "logo": "images/sloterdijk.png",
     "gespeeld": 9,
@@ -63,19 +76,6 @@
     "tegen": 25,
     "doelsaldo": 15,
     "punten": 17
-  },
-  {
-    "positie": 6,
-    "club": "Meer De sv. 6",
-    "logo": "",
-    "gespeeld": 9,
-    "gewonnen": 5,
-    "gelijk": 1,
-    "verloren": 3,
-    "voor": 28,
-    "tegen": 14,
-    "doelsaldo": 14,
-    "punten": 16
   },
   {
     "positie": 7,
@@ -172,13 +172,13 @@
     "positie": 14,
     "club": "Zeeburgia avv 9",
     "logo": "",
-    "gespeeld": 5,
+    "gespeeld": 6,
     "gewonnen": 0,
     "gelijk": 0,
-    "verloren": 5,
+    "verloren": 6,
     "voor": 1,
-    "tegen": 34,
-    "doelsaldo": -33,
+    "tegen": 43,
+    "doelsaldo": -42,
     "punten": 0
   }
 ]
