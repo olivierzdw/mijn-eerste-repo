@@ -3034,6 +3034,17 @@
       "uitScore": 6
     },
     {
+      "id": 560701,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Chelsea FC",
+      "thuisLogo": "https://crests.football-data.org/61.png",
+      "uit": "Aston Villa FC",
+      "uitLogo": "https://crests.football-data.org/58.png",
+      "thuisScore": 0,
+      "uitScore": 2
+    },
+    {
       "id": 575323,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -3865,6 +3876,17 @@
       "uitLogo": "https://crests.football-data.org/61.png",
       "thuisScore": 3,
       "uitScore": 3
+    },
+    {
+      "id": 560701,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Chelsea FC",
+      "thuisLogo": "https://crests.football-data.org/61.png",
+      "uit": "Aston Villa FC",
+      "uitLogo": "https://crests.football-data.org/58.png",
+      "thuisScore": 0,
+      "uitScore": 2
     }
   ],
   "263": [
@@ -6456,6 +6478,17 @@
       "uitScore": 1
     },
     {
+      "id": 564788,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Athletic Club",
+      "thuisLogo": "https://crests.football-data.org/77.png",
+      "uit": "Real Betis Balompié",
+      "uitLogo": "https://crests.football-data.org/90.png",
+      "thuisScore": 2,
+      "uitScore": 1
+    },
+    {
       "id": 575328,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -6897,6 +6930,17 @@
       "uit": "Athletic Club",
       "uitLogo": "https://crests.football-data.org/77.png",
       "thuisScore": 1,
+      "uitScore": 1
+    },
+    {
+      "id": 564788,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Athletic Club",
+      "thuisLogo": "https://crests.football-data.org/77.png",
+      "uit": "Real Betis Balompié",
+      "uitLogo": "https://crests.football-data.org/90.png",
+      "thuisScore": 2,
       "uitScore": 1
     }
   ],
@@ -21690,6 +21734,17 @@
       "uitLogo": "https://crests.football-data.org/5531.png",
       "thuisScore": 2,
       "uitScore": 2
+    },
+    {
+      "id": 567387,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "FC Famalicão",
+      "thuisLogo": "https://crests.football-data.org/5531.png",
+      "uit": "FC Porto",
+      "uitLogo": "https://crests.football-data.org/503.png",
+      "thuisScore": 3,
+      "uitScore": 4
     }
   ],
   "5575": [
@@ -22894,6 +22949,17 @@
       "uitScore": 2
     },
     {
+      "id": 567387,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "FC Famalicão",
+      "thuisLogo": "https://crests.football-data.org/5531.png",
+      "uit": "FC Porto",
+      "uitLogo": "https://crests.football-data.org/503.png",
+      "thuisScore": 3,
+      "uitScore": 4
+    },
+    {
       "id": 575326,
       "datum": "di 8 september",
       "datumIso": "2026-09-08",
@@ -23771,6 +23837,17 @@
       "uitLogo": "https://crests.football-data.org/496.png",
       "thuisScore": 1,
       "uitScore": 2
+    },
+    {
+      "id": 567383,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Rio Ave FC",
+      "thuisLogo": "https://crests.football-data.org/496.png",
+      "uit": "Sport Lisboa e Benfica",
+      "uitLogo": "https://crests.football-data.org/1903.png",
+      "thuisScore": 2,
+      "uitScore": 5
     }
   ],
   "1903": [
@@ -23927,6 +24004,17 @@
       "uitLogo": "https://crests.football-data.org/5613.png",
       "thuisScore": 3,
       "uitScore": 2
+    },
+    {
+      "id": 567383,
+      "datum": "ma 21 december",
+      "datumIso": "2026-12-21",
+      "thuis": "Rio Ave FC",
+      "thuisLogo": "https://crests.football-data.org/496.png",
+      "uit": "Sport Lisboa e Benfica",
+      "uitLogo": "https://crests.football-data.org/1903.png",
+      "thuisScore": 2,
+      "uitScore": 5
     }
   ],
   "5527": [
