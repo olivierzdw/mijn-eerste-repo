@@ -21578,6 +21578,17 @@
       "uitLogo": "https://crests.football-data.org/5530.png",
       "thuisScore": 2,
       "uitScore": 0
+    },
+    {
+      "id": 567385,
+      "datum": "di 22 december",
+      "datumIso": "2026-12-22",
+      "thuis": "Sporting Clube de Portugal",
+      "thuisLogo": "https://crests.football-data.org/498.png",
+      "uit": "GD Estoril Praia",
+      "uitLogo": "https://crests.football-data.org/582.png",
+      "thuisScore": 3,
+      "uitScore": 1
     }
   ],
   "5531": [
@@ -22727,6 +22738,17 @@
       "uitScore": 4
     },
     {
+      "id": 567385,
+      "datum": "di 22 december",
+      "datumIso": "2026-12-22",
+      "thuis": "Sporting Clube de Portugal",
+      "thuisLogo": "https://crests.football-data.org/498.png",
+      "uit": "GD Estoril Praia",
+      "uitLogo": "https://crests.football-data.org/582.png",
+      "thuisScore": 3,
+      "uitScore": 1
+    },
+    {
       "id": 575334,
       "datum": "wo 9 september",
       "datumIso": "2026-09-09",
@@ -23514,6 +23536,17 @@
       "uitLogo": "https://crests.football-data.org/5613.png",
       "thuisScore": 3,
       "uitScore": 2
+    },
+    {
+      "id": 567384,
+      "datum": "di 22 december",
+      "datumIso": "2026-12-22",
+      "thuis": "Sporting Clube de Braga",
+      "thuisLogo": "https://crests.football-data.org/5613.png",
+      "uit": "Académico de Viseu FC",
+      "uitLogo": "https://crests.football-data.org/5527.png",
+      "thuisScore": 3,
+      "uitScore": 2
     }
   ],
   "5533": [
@@ -24171,6 +24204,17 @@
       "uitLogo": "https://crests.football-data.org/712.png",
       "thuisScore": 1,
       "uitScore": 1
+    },
+    {
+      "id": 567384,
+      "datum": "di 22 december",
+      "datumIso": "2026-12-22",
+      "thuis": "Sporting Clube de Braga",
+      "thuisLogo": "https://crests.football-data.org/5613.png",
+      "uit": "Académico de Viseu FC",
+      "uitLogo": "https://crests.football-data.org/5527.png",
+      "thuisScore": 3,
+      "uitScore": 2
     }
   ],
   "5530": [

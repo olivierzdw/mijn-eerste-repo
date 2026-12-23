@@ -1181,7 +1181,7 @@
     {
       "positie": 13,
       "club": "Le Mans FC",
-      "logo": "https://crests.football-data.org/535.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
       "gespeeld": 14,
       "punten": 15,
       "gewonnen": 3,
@@ -1524,14 +1524,14 @@
       "positie": 3,
       "club": "Sporting Clube de Portugal",
       "logo": "https://crests.football-data.org/498.png",
-      "gespeeld": 14,
-      "punten": 30,
-      "gewonnen": 9,
+      "gespeeld": 15,
+      "punten": 33,
+      "gewonnen": 10,
       "gelijk": 3,
       "verloren": 2,
-      "doelsaldo": 16,
-      "voor": 31,
-      "tegen": 15
+      "doelsaldo": 18,
+      "voor": 34,
+      "tegen": 16
     },
     {
       "positie": 4,
@@ -1548,6 +1548,19 @@
     },
     {
       "positie": 5,
+      "club": "Sporting Clube de Braga",
+      "logo": "https://crests.football-data.org/5613.png",
+      "gespeeld": 15,
+      "punten": 24,
+      "gewonnen": 7,
+      "gelijk": 3,
+      "verloren": 5,
+      "doelsaldo": 3,
+      "voor": 22,
+      "tegen": 19
+    },
+    {
+      "positie": 6,
       "club": "Gil Vicente FC",
       "logo": "https://crests.football-data.org/5533.png",
       "gespeeld": 15,
@@ -1560,7 +1573,7 @@
       "tegen": 14
     },
     {
-      "positie": 6,
+      "positie": 7,
       "club": "FC Arouca",
       "logo": "https://crests.football-data.org/712.png",
       "gespeeld": 15,
@@ -1573,30 +1586,17 @@
       "tegen": 13
     },
     {
-      "positie": 7,
-      "club": "Sporting Clube de Braga",
-      "logo": "https://crests.football-data.org/5613.png",
-      "gespeeld": 14,
-      "punten": 21,
-      "gewonnen": 6,
-      "gelijk": 3,
-      "verloren": 5,
-      "doelsaldo": 2,
-      "voor": 19,
-      "tegen": 17
-    },
-    {
       "positie": 8,
       "club": "Académico de Viseu FC",
       "logo": "https://crests.football-data.org/5527.png",
-      "gespeeld": 14,
+      "gespeeld": 15,
       "punten": 21,
       "gewonnen": 6,
       "gelijk": 3,
-      "verloren": 5,
-      "doelsaldo": -1,
-      "voor": 18,
-      "tegen": 19
+      "verloren": 6,
+      "doelsaldo": -2,
+      "voor": 20,
+      "tegen": 22
     },
     {
       "positie": 9,
@@ -1719,14 +1719,14 @@
       "positie": 18,
       "club": "GD Estoril Praia",
       "logo": "https://crests.football-data.org/582.png",
-      "gespeeld": 13,
+      "gespeeld": 14,
       "punten": 6,
       "gewonnen": 1,
       "gelijk": 3,
-      "verloren": 9,
-      "doelsaldo": -15,
-      "voor": 8,
-      "tegen": 23
+      "verloren": 10,
+      "doelsaldo": -17,
+      "voor": 9,
+      "tegen": 26
     }
   ],
   "BSA": [
