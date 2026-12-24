@@ -201,6 +201,376 @@ Afwerking:
 - Vers uit de oven = top. Invriezen (ongebakken, na vormen) werkt goed.`
 },
 
+{
+  id: "anijsbrood", naam: "Anijsbrood", categorie: "brood", emoji: "🌱",
+  tags: ["brood","anijs","zoet","ontbijt","klassiek"],
+  beschrijving: "Zoet brood met anijszaadjes en rozijnen — lekker bij de koffie.",
+  markdown: `# Anijsbrood
+
+**Tijd:** 2u 30min · **Oven:** 180°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 75 g suiker
+- 1 el anijszaad
+- 250 ml lauwe melk
+- 1 ei
+- 75 g zachte boter
+- 100 g rozijnen
+- 1 ei voor insmeren
+
+## Bereiding
+1. Meng bloem, gist, zout, suiker en anijszaad.
+2. Voeg melk, ei en boter toe. Kneed 10 minuten tot een soepel deeg.
+3. Meng de rozijnen erdoor en laat 1,5 uur rijzen onder een doek.
+4. Vorm tot een broodvorm en leg in een ingevet broodblik. 45 min narijzen.
+5. Verwarm de oven voor op 180°C.
+6. Bestrijk met losgeklopt ei en bak 30-35 minuten goudbruin.
+
+## Tips
+- Anijszaad even kneuzen in een vijzel voor sterkere smaak.
+- Lekker met boter of jam.`
+},
+{
+  id: "suikerbrood", naam: "Fries suikerbrood", categorie: "brood", emoji: "🧊",
+  tags: ["brood","fries","suiker","zoet","klassiek"],
+  beschrijving: "Fries klassieker met klontjes parelsuiker in zoet brood.",
+  markdown: `# Fries suikerbrood
+
+**Tijd:** 2u 30min · **Oven:** 180°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 50 g suiker
+- 1 tl kaneel
+- 250 ml lauwe melk
+- 1 ei
+- 75 g zachte boter
+- 200 g parelsuiker (of grove suikerklontjes)
+
+## Bereiding
+1. Meng bloem, gist, zout, suiker en kaneel.
+2. Voeg melk, ei en boter toe. Kneed 10 minuten tot een glad deeg.
+3. Laat 1 uur rijzen.
+4. Rol uit tot rechthoek, strooi 2/3 van de parelsuiker over, rol op.
+5. Leg in ingevet broodblik, strooi rest van de parelsuiker over het brood.
+6. Laat 45 minuten narijzen.
+7. Verwarm de oven voor op 180°C en bak 30-35 minuten.
+
+## Tips
+- Parelsuiker smelt deels en geeft karamelbrokjes — typisch Fries.`
+},
+{
+  id: "rozijnenbrood", naam: "Rozijnenbrood", categorie: "brood", emoji: "🍇",
+  tags: ["brood","rozijn","zoet","ontbijt"],
+  beschrijving: "Zoet brood met veel rozijnen voor bij de koffie of thee.",
+  markdown: `# Rozijnenbrood
+
+**Tijd:** 2u 30min · **Oven:** 180°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 50 g suiker
+- 1 tl kaneel
+- 250 ml lauwe melk
+- 1 ei
+- 50 g zachte boter
+- 200 g rozijnen (30 min geweekt in warm water, uitgelekt)
+
+## Bereiding
+1. Meng bloem, gist, zout, suiker en kaneel.
+2. Voeg melk, ei en boter toe. Kneed 10 minuten.
+3. Meng de rozijnen erdoor.
+4. Laat 1,5 uur rijzen.
+5. Vorm tot broodvorm, leg in ingevet blik, narijzen 45 min.
+6. Verwarm de oven voor op 180°C. Bak 30-35 minuten.
+
+## Tips
+- Gele rozijnen, blauwe rozijnen of mix — allemaal lekker.
+- Met kaneel en spijs = krentenweggen stijl.`
+},
+{
+  id: "krentenbrood", naam: "Krentenbrood", categorie: "brood", emoji: "🌰",
+  tags: ["brood","krent","rozijn","hollands","paas"],
+  beschrijving: "Zoet brood met krenten en rozijnen — Nederlandse paasklassieker.",
+  markdown: `# Krentenbrood
+
+**Tijd:** 2u 30min · **Oven:** 180°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 75 g suiker
+- 1 tl kaneel
+- 250 ml lauwe melk
+- 1 ei
+- 75 g zachte boter
+- 150 g krenten
+- 100 g rozijnen
+- Optioneel: 50 g gehakte sukade
+
+## Bereiding
+1. Week krenten en rozijnen 30 minuten in warm water. Laat uitlekken.
+2. Meng bloem, gist, zout, suiker en kaneel.
+3. Voeg melk, ei en boter toe. Kneed 10 minuten.
+4. Meng krenten, rozijnen (en sukade) erdoor.
+5. Laat 1,5 uur rijzen.
+6. Vorm tot broodvorm. In ingevet blik, 45 min narijzen.
+7. Verwarm de oven voor op 180°C. Bak 30-35 minuten goudbruin.
+
+## Tips
+- Met spijs in het midden (rol uit en wikkel) = paasbrood.
+- Lekker met boter — wordt in Nederland vooral met Pasen gegeten.`
+},
+{
+  id: "ciabatta", naam: "Ciabatta", categorie: "brood", emoji: "🥖",
+  tags: ["brood","italiaans","ciabatta","olijfolie","nat-deeg"],
+  beschrijving: "Italiaans brood met grote gaten en knapperige korst.",
+  markdown: `# Ciabatta
+
+**Tijd:** 1 dag (biga + hoofddeeg) · **Oven:** 230°C · **Porties:** 2 broden
+
+## Ingrediënten
+Biga (voordeeg, dag ervoor):
+- 200 g tarwebloem
+- 1/4 tl instant gist
+- 120 ml water
+
+Hoofddeeg:
+- Alle biga
+- 300 g tarwebloem
+- 5 g instant gist
+- 10 g zout
+- 250 ml water
+- 2 el olijfolie
+
+## Bereiding
+1. Dag 1: meng biga en laat 12-16 uur op kamertemperatuur staan.
+2. Dag 2: meng biga met rest van het deeg. Mengsel is heel nat — niet in paniek raken.
+3. Kneed 10 min in een standmixer (handmatig is bijna onmogelijk zo nat).
+4. Laat 2 uur rijzen onder vochtige doek.
+5. Stort voorzichtig op een royaal met bloem bestoven werkblad.
+6. Verdeel in 2 stukken en vorm tot ovale broden (niet veel aanraken — behoud de luchtbellen).
+7. Leg op bakpapier en laat 1 uur narijzen.
+8. Verwarm de oven voor op 230°C met een lege plaat op de bodem.
+9. Gooi een glas water op de hete plaat voor stoom. Bak de ciabatta 20-25 min goudbruin.
+
+## Tips
+- Niet proberen droger te maken met extra bloem — de grote gaten komen van het natte deeg.
+- Nog lauw aansnijden is het lekkerst.`
+},
+{
+  id: "pitabrood", naam: "Pitabrood", categorie: "brood", emoji: "🫓",
+  tags: ["brood","grieks","mediterraans","pita","holtebrood"],
+  beschrijving: "Grieks platbrood met een holte om te vullen.",
+  markdown: `# Pitabrood
+
+**Tijd:** 2u · **Oven:** 250°C · **Porties:** 8 pita's
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 10 g zout
+- 1 tl suiker
+- 300 ml lauw water
+- 2 el olijfolie
+
+## Bereiding
+1. Meng bloem, gist, zout en suiker.
+2. Voeg water en olijfolie toe. Kneed 10 minuten.
+3. Laat 1 uur rijzen.
+4. Verdeel in 8 bolletjes en rol elk uit tot een cirkel van 15 cm (5 mm dik).
+5. Dek af en laat nog 20 min rusten.
+6. Verwarm de oven voor op 250°C met een bakplaat erin.
+7. Leg 2-3 pita's tegelijk op de hete plaat. Bak 3-4 minuten tot ze opblazen.
+8. Haal eruit en dek af met een doek (anders worden ze hard).
+
+## Tips
+- Hete oven = holte in het midden. Essentieel.
+- Vul met gyros, falafel, hummus of groente.`
+},
+{
+  id: "roggebrood", naam: "Roggebrood", categorie: "brood", emoji: "🍞",
+  tags: ["brood","rogge","donker","deens","noords"],
+  beschrijving: "Donker, stevig roggebrood vol granen.",
+  markdown: `# Roggebrood
+
+**Tijd:** 2 dagen · **Oven:** 160°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g roggemeel
+- 100 g tarwebloem
+- 7 g instant gist
+- 15 g zout
+- 2 el stroop (of melasse)
+- 500 ml warm water
+- 100 g pitten- en zadenmix (pompoen, zonnebloem, lijnzaad)
+
+## Bereiding
+1. Meng alles tot een dik, plakkerig beslag.
+2. Giet in een met bakpapier beklede cakevorm.
+3. Dek af en laat 12-24 uur rijzen op kamertemperatuur (langzame rijstijd).
+4. Verwarm de oven voor op 160°C.
+5. Bak 1,5 uur. Klopt het hol = klaar.
+6. Laat afkoelen in de vorm. Snijd pas de volgende dag aan.
+
+## Tips
+- Niet kneden — roggemeel heeft weinig gluten, hoeft niet.
+- Minimaal 1 dag laten rusten vóór aansnijden = beter van smaak.`
+},
+{
+  id: "pistolets", naam: "Pistolets", categorie: "brood", emoji: "🥐",
+  tags: ["brood","pistolet","wit","zondagbrood"],
+  beschrijving: "Zachte witte broodjes voor het zondagsontbijt.",
+  markdown: `# Pistolets
+
+**Tijd:** 2u · **Oven:** 220°C · **Porties:** 12 broodjes
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 10 g zout
+- 25 g suiker
+- 50 g zachte boter
+- 1 ei
+- 250 ml lauwe melk
+
+## Bereiding
+1. Meng bloem, gist, zout en suiker.
+2. Voeg boter, ei en melk toe. Kneed 10 min tot soepel deeg.
+3. Laat 1 uur rijzen.
+4. Verdeel in 12 bolletjes. Vorm tot ovale broodjes.
+5. Leg op bakpapier, dek af en laat 30 min narijzen.
+6. Verwarm de oven voor op 220°C.
+7. Maak een inkeping in het midden van elk broodje.
+8. Bak 15-18 minuten tot goudbruin.
+
+## Tips
+- Rol het deeg wat aan met de zijkant van je hand voor de inkeping.
+- Lauwwarm uit de oven = het lekkerst.`
+},
+{
+  id: "bagels", naam: "Bagels", categorie: "brood", emoji: "🥯",
+  tags: ["brood","bagel","amerikaans","gekookt","ring"],
+  beschrijving: "New Yorkse bagels — eerst koken, dan bakken.",
+  markdown: `# Bagels
+
+**Tijd:** 2u · **Oven:** 220°C · **Porties:** 8 bagels
+
+## Ingrediënten
+Deeg:
+- 500 g broodbloem
+- 7 g instant gist
+- 10 g zout
+- 25 g suiker
+- 300 ml lauw water
+
+Kookwater:
+- 2 L water
+- 2 el honing
+
+Afwerking:
+- 1 ei, losgeklopt
+- Sesamzaad, maanzaad of grof zout
+
+## Bereiding
+1. Meng bloem, gist, zout en suiker.
+2. Voeg water toe. Kneed 10 min tot een stevig deeg.
+3. Laat 1 uur rijzen.
+4. Verdeel in 8 bollen. Druk een gat in het midden en rek voorzichtig op.
+5. Laat 20 min rusten.
+6. Breng kookwater met honing aan de kook.
+7. Kook elke bagel 1 minuut per kant.
+8. Verwarm de oven voor op 220°C.
+9. Leg de gekookte bagels op bakpapier. Bestrijk met ei, strooi zaden over.
+10. Bak 20 minuten goudbruin.
+
+## Tips
+- Koken in honingwater geeft de typische glans en kauw.
+- Lekker met roomkaas en zalm, of jam.`
+},
+{
+  id: "pretzels", naam: "Zoute pretzels", categorie: "brood", emoji: "🥨",
+  tags: ["brood","pretzel","beiers","zout","duits"],
+  beschrijving: "Duitse pretzels met donkerbruine korst en grof zout.",
+  markdown: `# Zoute pretzels
+
+**Tijd:** 2u · **Oven:** 220°C · **Porties:** 8 pretzels
+
+## Ingrediënten
+Deeg:
+- 500 g broodbloem
+- 7 g instant gist
+- 10 g zout
+- 1 tl suiker
+- 30 g zachte boter
+- 300 ml lauw water
+
+Dompelbad:
+- 1 L water
+- 60 g natronpoeder (zuiveringszout/baking soda)
+
+Afwerking:
+- Grof zeezout
+
+## Bereiding
+1. Meng deegingrediënten en kneed 10 min.
+2. Laat 1 uur rijzen.
+3. Verdeel in 8 bollen. Rol elk uit tot een worst van 60 cm.
+4. Vorm tot pretzelknoop: U-vorm, uiteinden kruisen en op de onderkant drukken.
+5. Leg op bakpapier, 20 min rusten.
+6. Verwarm de oven voor op 220°C.
+7. Breng dompelbad aan de kook. Doe elke pretzel 30 seconden erin.
+8. Leg terug op bakpapier. Snijd een inkeping in de dikke rol.
+9. Strooi grof zeezout over.
+10. Bak 15-18 minuten tot diepbruin.
+
+## Tips
+- Loogbad geeft de typische kleur en smaak. Baking soda werkt bijna net zo goed als echte loog.
+- Niet in bad laten liggen: 30 seconden is genoeg.`
+},
+{
+  id: "brioche", naam: "Brioche", categorie: "brood", emoji: "🍞",
+  tags: ["brood","frans","brioche","boter","ei","zoet"],
+  beschrijving: "Zacht Frans boterbrood met veel ei en boter.",
+  markdown: `# Brioche
+
+**Tijd:** 1 dag (lange koelkastrijstijd) · **Oven:** 180°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 60 g suiker
+- 4 eieren
+- 120 ml lauwe melk
+- 250 g zachte boter in blokjes
+
+Afwerking:
+- 1 ei voor insmeren
+
+## Bereiding
+1. Meng bloem, gist, zout en suiker.
+2. Voeg eieren en melk toe. Kneed 10 min in een standmixer.
+3. Voeg beetje bij beetje de zachte boter toe, elke keer wachten tot ingewerkt. Kneed in totaal 15-20 min tot een glad, blinkend deeg.
+4. Dek af en laat minstens 8 uur in de koelkast (liefst een nacht).
+5. Vorm tot broodvorm of vlecht 3 slierten. Leg in ingevet blik.
+6. Laat 2 uur op kamertemp. narijzen.
+7. Verwarm de oven voor op 180°C. Bestrijk met ei.
+8. Bak 25-30 minuten diepbruin. Dek halverwege af met folie als het te snel bruint.
+
+## Tips
+- Boter moet echt zacht zijn (vinger kan er doorheen), anders mengt hij niet in.
+- Koude rijs in de koelkast = diepere smaak + makkelijker vormen.`
+},
+
 // ─── KOEKJES ─────────────────────────────────────────
 {
   id: "chocolate-chip", naam: "Chocolate chip koekjes", categorie: "koekjes", emoji: "🍪",
@@ -354,6 +724,320 @@ Afwerking:
 
 ## Tips
 - Rozijnen 10 minuten in warm water weken = sappiger resultaat.`
+},
+
+{
+  id: "shortbread", naam: "Shortbread", categorie: "koekjes", emoji: "🧈",
+  tags: ["koekjes","shortbread","schots","boter","eenvoudig"],
+  beschrijving: "Schotse boterkoekjes met maar 3 ingrediënten.",
+  markdown: `# Shortbread
+
+**Tijd:** 1u · **Oven:** 160°C · **Porties:** 16 stukken
+
+## Ingrediënten
+- 250 g zachte roomboter
+- 125 g suiker (of poedersuiker voor fijner resultaat)
+- 375 g bloem
+- Snufje zout
+- Extra suiker voor afwerken
+
+## Bereiding
+1. Verwarm de oven voor op 160°C. Bekleed een vierkante vorm (20x20 cm) met bakpapier.
+2. Meng boter en suiker romig.
+3. Voeg bloem en zout toe. Kneed snel tot een korrelig deeg.
+4. Druk in de vorm en strijk glad.
+5. Prik met een vork gaatjes patroon en snijd vooraf in 16 stukken.
+6. Bak 45-55 minuten tot bleekgoud.
+7. Direct uit de oven bestrooien met suiker.
+8. Laat in de vorm afkoelen en snijd langs de voorsnedes.
+
+## Tips
+- Geen ei! Dat is het geheim van echte shortbread.
+- Lang en langzaam bakken = perfecte textuur.`
+},
+{
+  id: "pindakaaskoekjes", naam: "Pindakaaskoekjes", categorie: "koekjes", emoji: "🥜",
+  tags: ["koekjes","pindakaas","amerikaans","noten"],
+  beschrijving: "Simpele koekjes met pindakaas, suiker, ei.",
+  markdown: `# Pindakaaskoekjes
+
+**Tijd:** 30 min · **Oven:** 180°C · **Porties:** 18 koekjes
+
+## Ingrediënten
+- 250 g pindakaas (zonder stukjes werkt het best)
+- 200 g suiker
+- 1 ei
+- 1 tl bakpoeder
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 180°C.
+2. Meng alle ingrediënten tot een stevig deeg. Geen bloem nodig!
+3. Rol bolletjes ter grootte van een walnoot.
+4. Leg op bakpapier. Druk met een vork een kruisje in elke bal (plat drukken).
+5. Bak 10-12 minuten. Randen bruin, midden zacht.
+6. Op de plaat laten afkoelen — ze verstevigen.
+
+## Tips
+- Chunky pindakaas werkt ook, dan heb je stukjes pinda.
+- Lekker met een snufje grof zeezout erover.`
+},
+{
+  id: "kaneelkoekjes", naam: "Kaneelkoekjes", categorie: "koekjes", emoji: "🌰",
+  tags: ["koekjes","kaneel","snickerdoodle","amerikaans"],
+  beschrijving: "Amerikaanse snickerdoodles — zacht, kaneelsuikerkorst.",
+  markdown: `# Kaneelkoekjes (snickerdoodles)
+
+**Tijd:** 30 min · **Oven:** 175°C · **Porties:** 20 koekjes
+
+## Ingrediënten
+Deeg:
+- 150 g zachte boter
+- 200 g suiker
+- 1 ei
+- 1 tl vanille-extract
+- 300 g bloem
+- 1 tl bakpoeder
+- 1/2 tl zout
+
+Rollerij:
+- 3 el suiker
+- 2 tl kaneel
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Klop boter en suiker luchtig. Voeg ei en vanille toe.
+3. Meng bloem, bakpoeder en zout erdoor.
+4. Meng kaneel en suiker in een schaaltje.
+5. Rol bolletjes deeg en wentel door het kaneelsuikermengsel.
+6. Leg op bakpapier (met afstand) en bak 10-12 minuten.
+7. Op de plaat laten afkoelen.
+
+## Tips
+- Niet plat drukken — ze zakken tijdens bakken.
+- Smeuïg uit de oven halen voor de typische snickerdoodle-bite.`
+},
+{
+  id: "bokkenpootjes", naam: "Bokkenpootjes", categorie: "koekjes", emoji: "🐐",
+  tags: ["koekjes","bokkenpootjes","hollands","amandel","banketbakker"],
+  beschrijving: "Hollandse klassieker: amandelschuim met botercrème en chocolade.",
+  markdown: `# Bokkenpootjes
+
+**Tijd:** 1u 30min · **Oven:** 150°C · **Porties:** 18 stuks
+
+## Ingrediënten
+Schuim:
+- 3 eiwitten
+- 150 g suiker
+- 150 g amandelmeel
+
+Botercrème:
+- 100 g zachte boter
+- 100 g poedersuiker
+- 1 tl vanille-extract
+
+Afwerking:
+- 150 g pure chocolade, gesmolten
+
+## Bereiding
+1. Verwarm de oven voor op 150°C.
+2. Klop eiwitten stijf. Voeg beetje bij beetje suiker toe tot glanzend.
+3. Spatel amandelmeel voorzichtig erdoor.
+4. Doe in een spuitzak met grote gladde spuitmond.
+5. Spuit kleine langwerpige streepjes (5 cm) op bakpapier.
+6. Bak 20-25 min tot lichtbruin. Laat afkoelen.
+7. Botercrème: klop boter, poedersuiker en vanille romig.
+8. Smeer op platte kant van de helft; plak samen met andere helft.
+9. Doop beide uiteinden in gesmolten chocolade. Laten uitharden.
+
+## Tips
+- Spuit niet te dik — krimpen iets.
+- Chocolade licht afgekoeld = mooie glanzende uiteinden.`
+},
+{
+  id: "kokoskoekjes", naam: "Kokoskoekjes (kokosmakronen)", categorie: "koekjes", emoji: "🥥",
+  tags: ["koekjes","kokos","makroon","glutenvrij","eenvoudig"],
+  beschrijving: "Makronen van kokos — glutenvrij en luchtig.",
+  markdown: `# Kokoskoekjes (kokosmakronen)
+
+**Tijd:** 30 min · **Oven:** 170°C · **Porties:** 18 stuks
+
+## Ingrediënten
+- 3 eiwitten
+- 150 g suiker
+- 200 g kokosrasp
+- 1 tl vanille-extract
+- Snufje zout
+
+## Bereiding
+1. Verwarm de oven voor op 170°C.
+2. Klop eiwitten met zout zacht schuimig.
+3. Voeg beetje bij beetje suiker toe tot glanzend maar niet te stijf.
+4. Spatel kokosrasp en vanille erdoor.
+5. Schep hoopjes op bakpapier (1,5 el per makroon).
+6. Bak 18-20 minuten tot de toppen goudbruin zijn.
+7. Laat volledig afkoelen op de plaat.
+
+## Tips
+- Onderkant in gesmolten chocolade dopen = feesteditie.
+- Van binnen moeten ze zacht blijven; niet overbakken.`
+},
+{
+  id: "biscotti", naam: "Biscotti", categorie: "koekjes", emoji: "☕",
+  tags: ["koekjes","italiaans","biscotti","amandel","koffie"],
+  beschrijving: "Italiaanse dubbelgebakken koekjes voor bij de koffie.",
+  markdown: `# Biscotti (cantuccini)
+
+**Tijd:** 1u · **Oven:** 175°C · **Porties:** 24 stuks
+
+## Ingrediënten
+- 300 g bloem
+- 200 g suiker
+- 1 tl bakpoeder
+- 1/2 tl zout
+- 3 eieren
+- 1 tl vanille-extract
+- 150 g hele amandelen (ongepeld, kan ook met pistache)
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Meng bloem, suiker, bakpoeder en zout.
+3. Klop eieren en vanille erdoor.
+4. Meng amandelen erdoor. Deeg is plakkerig — geeft niets.
+5. Vorm met natte handen 2 lange bollen op bakpapier (30 cm lang, 5 cm breed).
+6. Bak 25-30 minuten tot stevig en lichtbruin.
+7. Laat 15 min afkoelen. Verlaag oven naar 150°C.
+8. Snijd diagonaal in plakjes van 1,5 cm. Leg op de plaat (snijvlak omhoog).
+9. Bak nog 15 min aan één kant, draai, nog 10 min.
+
+## Tips
+- Scherp mes gebruiken bij het snijden — anders vallen de amandelen eruit.
+- Dubbel bakken geeft de knapperigheid. Niet overslaan.`
+},
+{
+  id: "bitterkoekjes", naam: "Bitterkoekjes", categorie: "koekjes", emoji: "🥺",
+  tags: ["koekjes","bitterkoekje","amandel","hollands"],
+  beschrijving: "Hollandse bitterkoekjes van amandelspijs — hard en knapperig.",
+  markdown: `# Bitterkoekjes
+
+**Tijd:** 1u · **Oven:** 160°C · **Porties:** 24 stuks
+
+## Ingrediënten
+- 300 g amandelspijs (vers of zelfgemaakt)
+- 2 eiwitten
+- 50 g suiker
+- Enkele druppels bitteramandelaroma (optioneel)
+
+## Bereiding
+1. Verwarm de oven voor op 160°C.
+2. Kneed amandelspijs met 1 eiwit en suiker tot een gladde massa.
+3. Voeg de 2e eiwit en aroma toe. Kneed tot spuitbare consistentie.
+4. Doe in spuitzak met gladde spuitmond.
+5. Spuit kleine ronde hoopjes op bakpapier (3 cm, met ruimte).
+6. Bak 20-25 minuten tot goudbruin.
+7. Laat afkoelen op de plaat.
+
+## Tips
+- Zelfgemaakt spijs is lichter. Kant-en-klaar is vaak te zoet.
+- Bitteramandel is sterk — slechts 2-3 druppels.`
+},
+{
+  id: "janhagel", naam: "Jan Hagel", categorie: "koekjes", emoji: "🧒",
+  tags: ["koekjes","janhagel","kaneel","hollands","plaatkoek","klassiek"],
+  beschrijving: "Hollandse plaatkoek met kaneel en amandelen.",
+  markdown: `# Jan Hagel koekjes
+
+**Tijd:** 45 min · **Oven:** 175°C · **Porties:** 20 koekjes
+
+## Ingrediënten
+- 250 g bloem
+- 200 g zachte roomboter
+- 150 g basterdsuiker (witte of lichtbruine)
+- 2 tl kaneel
+- 1 ei
+- 50 g amandelschaafsel
+- Grove suikerklontjes (optioneel)
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Bekleed een bakplaat met bakpapier.
+2. Kneed bloem, boter, suiker en kaneel tot een deegbal.
+3. Druk uit op de bakplaat tot een rechthoek van 1 cm dik.
+4. Klop het ei los en bestrijk de bovenkant.
+5. Strooi amandelschaafsel en eventueel grove suiker over.
+6. Bak 20-25 minuten goudbruin.
+7. Nog warm in ruitjes snijden met een scherp mes.
+8. Volledig laten afkoelen voordat je stukjes losbreekt.
+
+## Tips
+- In warme staat snijden: koud wordt het knapperig en kruimelig.
+- Lekker bij thee of koffie.`
+},
+{
+  id: "stroopwafels", naam: "Stroopwafels", categorie: "koekjes", emoji: "🧇",
+  tags: ["koekjes","stroopwafel","hollands","stroop","wafel","gouda"],
+  beschrijving: "Dunne wafels gevuld met karamelstroop — Gouds icoon.",
+  markdown: `# Stroopwafels
+
+**Tijd:** 2u · **Wafelijzer:** heet · **Porties:** 12 stuks
+
+## Ingrediënten
+Wafel:
+- 250 g bloem
+- 125 g zachte roomboter
+- 100 g lichtbruine basterdsuiker
+- 1 ei
+- 7 g instant gist
+- 1 tl kaneel
+- 2 el melk
+
+Stroop:
+- 150 g lichtbruine basterdsuiker
+- 100 g boter
+- 100 g schenkstroop
+- 1 tl kaneel
+
+## Bereiding
+1. Kneed wafelingrediënten tot een stevige deegbal.
+2. Dek af en laat 1 uur rijzen.
+3. Rol bolletjes ter grootte van een walnoot.
+4. Verhit een wafelijzer. Bak 1 bolletje per keer plat tot goudbruin (1-2 min).
+5. Snijd direct na het bakken horizontaal doormidden met een scherp mes.
+6. Stroop: breng alle ingrediënten aan de kook. Kook 2-3 min tot dik.
+7. Smeer warm stroop op de onderste helft, leg bovenste erop.
+
+## Tips
+- Horizontaal snijden lukt alleen als de wafel warm is.
+- Op een dampende theekop zet het stroop zacht — zo eet je 'm in Gouda.`
+},
+{
+  id: "zandkoekjes", naam: "Zandkoekjes", categorie: "koekjes", emoji: "🏖️",
+  tags: ["koekjes","zandkoekje","boter","hollands","eenvoudig","basis"],
+  beschrijving: "Simpele kruimelige zandkoekjes — altijd goed.",
+  markdown: `# Zandkoekjes
+
+**Tijd:** 1u · **Oven:** 170°C · **Porties:** 24 stuks
+
+## Ingrediënten
+- 300 g bloem
+- 200 g koude roomboter in blokjes
+- 100 g poedersuiker
+- 1 ei
+- 1 tl vanille-extract
+- Snufje zout
+
+## Bereiding
+1. Kneed alle ingrediënten snel tot een gladde deegbal.
+2. In folie, 30 min in de koelkast.
+3. Verwarm de oven voor op 170°C.
+4. Rol het deeg uit tot 5 mm dik.
+5. Steek rondjes (of vormpjes) uit.
+6. Leg op bakpapier.
+7. Bak 10-12 minuten tot bleekgoud.
+8. Op de plaat laten afkoelen.
+
+## Tips
+- Niet te lang kneden — dan worden ze taai.
+- Variatie: helft in chocolade dopen, of in poedersuiker rollen.`
 },
 
 // ─── CAKE ────────────────────────────────────────────
