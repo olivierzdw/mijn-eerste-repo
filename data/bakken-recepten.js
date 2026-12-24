@@ -523,7 +523,7 @@ Afwerking:
 ## Bereiding
 1. Meng deegingrediënten en kneed 10 min.
 2. Laat 1 uur rijzen.
-3. Verdeel in 8 bollen. Rol elk uit tot een worst van 60 cm.
+3. Verdeel in 8 bollen. Rol elk uit tot een sliert van 60 cm.
 4. Vorm tot pretzelknoop: U-vorm, uiteinden kruisen en op de onderkant drukken.
 5. Leg op bakpapier, 20 min rusten.
 6. Verwarm de oven voor op 220°C.
@@ -1681,10 +1681,10 @@ Belegsel:
 - Zelfs zonder pizzasteen: bakplaat warm voorverhitten.`
 },
 {
-  id: "pizza-salami", naam: "Pizza salami", categorie: "pizza", emoji: "🍕",
-  tags: ["pizza","salami","pepperoni","vlees"],
-  beschrijving: "Pittige pizza met salami en mozzarella.",
-  markdown: `# Pizza salami
+  id: "pizza-tonno", naam: "Pizza tonno (tonijn)", categorie: "pizza", emoji: "🍕",
+  tags: ["pizza","tonijn","vis","italiaans","ui","pescetarisch"],
+  beschrijving: "Italiaanse pizza met tonijn, rode ui en kappertjes.",
+  markdown: `# Pizza tonno
 
 **Tijd:** 2u · **Oven:** 250°C · **Porties:** 2 pizza's
 
@@ -1694,20 +1694,24 @@ Deeg: zie recept pizza margherita.
 Belegsel:
 - Tomatensaus (zie margherita)
 - 250 g mozzarella
-- 150 g salami in plakjes
-- Verse oregano of basilicum
+- 2 blikjes tonijn op olie (uitgelekt)
+- 1 rode ui, in dunne ringen
+- 2 el kappertjes
+- Verse basilicum of oregano
+- Zwarte olijven (optioneel)
 - Olijfolie
 
 ## Bereiding
-1. Maak deeg en saus zoals bij margherita.
+1. Maak het deeg en de tomatensaus zoals bij pizza margherita.
 2. Rol het deeg uit en beleg met tomatensaus en mozzarella.
-3. Verdeel de salami.
-4. Bestrooi met oregano.
+3. Verdeel de tonijn in kleine plukjes over de pizza.
+4. Strooi rode ui, kappertjes en eventueel olijven erover.
 5. Bak 7-10 minuten op 250°C.
 6. Afwerken met verse basilicum en olijfolie.
 
 ## Tips
-- Spaanse chorizo of Italiaanse pepperoni werkt ook prima.`
+- Tonijn in olijfolie heeft meer smaak dan op water.
+- Kappertjes afspoelen om de scherpte iets te temperen.`
 },
 {
   id: "pizza-verdure", naam: "Pizza verdure (groente)", categorie: "pizza", emoji: "🍕",
@@ -1746,7 +1750,7 @@ Belegsel:
 // ─── PANNENKOEKEN ────────────────────────────────────
 {
   id: "hollandse-pannenkoeken", naam: "Hollandse pannenkoeken", categorie: "pannenkoeken", emoji: "🥞",
-  tags: ["pannenkoek","hollands","stroop","spek","appel"],
+  tags: ["pannenkoek","hollands","stroop","appel","kaas"],
   beschrijving: "Grote dunne pannenkoeken van Hollandse grootmoeders.",
   markdown: `# Hollandse pannenkoeken
 
@@ -1771,7 +1775,7 @@ Belegsel:
 8. Op een bord en warm houden onder een theedoek.
 
 ## Tips
-- Spek of appel: eerst in de pan aanbakken, dán beslag eroverheen gieten.
+- Appel of kaas: eerst in de pan aanbakken, dán beslag eroverheen gieten.
 - Pan moet goed heet zijn maar niet rokend.`
 },
 {
@@ -1844,10 +1848,10 @@ Belegsel:
 
 // ─── HARTIG ──────────────────────────────────────────
 {
-  id: "quiche-lorraine", naam: "Quiche Lorraine", categorie: "hartig", emoji: "🥧",
-  tags: ["hartig","quiche","frans","spek","ei","lunch"],
-  beschrijving: "Franse hartige taart met spek en roomei.",
-  markdown: `# Quiche Lorraine
+  id: "quiche-zalm-prei", naam: "Quiche met zalm en prei", categorie: "hartig", emoji: "🥧",
+  tags: ["hartig","quiche","frans","zalm","prei","vis","lunch","pescetarisch"],
+  beschrijving: "Franse hartige taart met gerookte zalm, prei en roomei.",
+  markdown: `# Quiche met zalm en prei
 
 **Tijd:** 1u 15min · **Oven:** 180°C · **Porties:** 8 stukken
 
@@ -1860,13 +1864,16 @@ Deeg:
 - 2 el koud water
 
 Vulling:
-- 200 g spekblokjes
-- 1 ui, fijngesneden
+- 2 preien, in dunne ringen
+- 1 el boter
+- 200 g gerookte zalm, in stukjes (of 200 g verse zalmfilet)
 - 4 eieren
 - 300 ml slagroom
 - 150 ml melk
 - Zout, peper, nootmuskaat
+- Rasp van 1/2 citroen
 - 100 g geraspte Gruyère of belegen kaas
+- 1 el dille of bieslook
 
 ## Bereiding
 1. Maak het deeg: kneed alles snel tot een bal. 30 min in de koelkast.
@@ -1874,47 +1881,50 @@ Vulling:
 3. Rol het deeg uit en bekleed de vorm. Prik met een vork gaatjes in de bodem.
 4. Leg bakpapier met blindbakvulling (bonen/rijst) erop en bak 15 min blind.
 5. Haal het papier weg, bak nog 5 min tot de bodem droog is.
-6. Bak ondertussen spek en ui goudbruin in een pan. Laat uitlekken.
-7. Klop eieren, slagroom en melk los. Kruid met zout, peper en nootmuskaat.
-8. Verdeel spek, ui en kaas over de bodem. Giet het eimengsel erover.
+6. Smoor ondertussen de prei zacht in boter (8 min). Afkoelen.
+7. Klop eieren, slagroom en melk los. Kruid met zout, peper, nootmuskaat en citroenrasp.
+8. Verdeel prei, zalm en kaas over de bodem. Giet het eimengsel erover. Strooi dille over.
 9. Bak 35-40 minuten tot de vulling gestold is en lichtbruin.
 
 ## Tips
+- Gerookte zalm pas aan het eind erbij als je 'm minder gegaard wil — anders meteen mee bakken.
 - Blind bakken is essentieel — anders wordt de bodem zompig.
 - Lauwwarm uit de vorm = makkelijker snijden.`
 },
 {
-  id: "worstenbroodjes", naam: "Worstenbroodjes", categorie: "hartig", emoji: "🌭",
-  tags: ["hartig","worst","brabants","gehakt","bladerdeeg"],
-  beschrijving: "Brabants klassieker: gehaktrol in bladerdeeg.",
-  markdown: `# Worstenbroodjes
+  id: "tonijnbroodjes", naam: "Tonijnbroodjes", categorie: "hartig", emoji: "🐟",
+  tags: ["hartig","tonijn","vis","bladerdeeg","snel","pescetarisch"],
+  beschrijving: "Hartige bladerdeegbroodjes met pittige tonijnvulling.",
+  markdown: `# Tonijnbroodjes
 
 **Tijd:** 45 min · **Oven:** 200°C · **Porties:** 8 broodjes
 
 ## Ingrediënten
-- 500 g half-om-half gehakt
-- 1 ei
-- 2 el paneermeel
-- 1 tl zout
+- 3 blikjes tonijn op water of olie (uitgelekt)
+- 100 g roomkaas
+- 1 kleine rode ui, heel fijn gesneden
+- 1 el citroensap
+- 2 el fijngehakte kappertjes of augurk
+- 1 el verse peterselie of dille
 - 1/2 tl peper
-- 1 tl nootmuskaat
-- 1 ui, zeer fijn gesneden
+- 1 tl mosterd
 - 2 rollen vers roombladerdeeg uit de koeling (of 10 plakjes diepvries, ontdooid)
 - 1 ei voor insmeren
+- Sesamzaad (optioneel)
 
 ## Bereiding
 1. Verwarm de oven voor op 200°C.
-2. Meng gehakt, ei, paneermeel, kruiden en ui.
+2. Meng tonijn, roomkaas, ui, citroensap, kappertjes, kruiden, peper en mosterd tot een smeuïge vulling.
 3. Snijd elke bladerdeegrol in 4 vierkanten (totaal 8).
-4. Vorm per stuk een worstje van gehakt (ongeveer 10 cm lang).
-5. Leg op het bladerdeeg en rol dicht. Druk de uiteinden goed aan.
-6. Leg met de naad onder op een met bakpapier beklede bakplaat.
-7. Bestrijk met losgeklopt ei.
-8. Bak 25-30 minuten goudbruin.
+4. Schep een royale lepel tonijnvulling op elk vierkant.
+5. Vouw diagonaal dicht tot een driehoek. Druk de randen met een vork aan.
+6. Leg op een met bakpapier beklede bakplaat.
+7. Bestrijk met losgeklopt ei en strooi eventueel sesamzaad over.
+8. Bak 20-25 minuten goudbruin.
 
 ## Tips
-- Gehakt mag niet te nat zijn — paneermeel vangt dat op.
-- Even laten afkoelen voor je ze eet: anders knapt het bladerdeeg uit elkaar.`
+- Tonijn goed uit laten lekken — anders wordt het bladerdeeg nat.
+- Lekker warm en koud, dus prima lunchpakket.`
 },
 {
   id: "kaasbroodjes", naam: "Kaasbroodjes", categorie: "hartig", emoji: "🧀",
@@ -1943,7 +1953,7 @@ Vulling:
 
 ## Tips
 - Pittige mosterd geeft een fijne bite.
-- Blikjes tonijn of ham + prei werkt ook als vulling.`
+- Blikjes tonijn, zalmsnippers of spinazie + prei werkt ook als vulling.`
 }
 
 ];
