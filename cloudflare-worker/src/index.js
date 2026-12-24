@@ -48,39 +48,49 @@ export default {
 
     const type = body.type || "boek";
 
-    // Chat: meerdere berichten in geschiedenis
+    // Chat via Gemini (gratis tier)
     if (type === "chat") {
       const messages = Array.isArray(body.messages) ? body.messages : [];
       if (!messages.length) {
         return jsonResp({ error: "Ontbrekende messages" }, 400, origin);
       }
+      if (!env.GEMINI_API_KEY) {
+        return jsonResp({ error: "Server mist GEMINI_API_KEY" }, 500, origin);
+      }
       try {
-        const claudeResp = await fetch("https://api.anthropic.com/v1/messages", {
+        const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${env.GEMINI_API_KEY}`;
+        const geminiResp = await fetch(geminiUrl, {
           method: "POST",
-          headers: {
-            "content-type": "application/json",
-            "x-api-key": env.ANTHROPIC_API_KEY,
-            "anthropic-version": "2023-06-01",
-          },
+          headers: { "content-type": "application/json" },
           body: JSON.stringify({
-            model: CLAUDE_MODEL,
-            max_tokens: 1024,
-            system: bouwChatSystem(),
-            messages: messages.map(m => ({
-              role: m.role === "assistant" ? "assistant" : "user",
-              content: String(m.content || "").slice(0, 2000),
+            systemInstruction: {
+              parts: [{ text: bouwChatSystem() }],
+            },
+            contents: messages.map(m => ({
+              role: m.role === "assistant" ? "model" : "user",
+              parts: [{ text: String(m.content || "").slice(0, 2000) }],
             })),
+            generationConfig: {
+              maxOutputTokens: 1024,
+              temperature: 0.7,
+            },
           }),
         });
-        if (!claudeResp.ok) {
-          const errText = await claudeResp.text();
-          return jsonResp({ error: `Claude: ${claudeResp.status} ${errText.slice(0, 400)}` }, 502, origin);
+        if (!geminiResp.ok) {
+          const errText = await geminiResp.text();
+          return jsonResp({ error: `Gemini: ${geminiResp.status} ${errText.slice(0, 400)}` }, 502, origin);
         }
-        const data = await claudeResp.json();
-        const tekst = (data.content || []).filter(c => c.type === "text").map(c => c.text).join("\n\n");
-        return jsonResp({ tekst, usage: data.usage }, 200, origin);
+        const data = await geminiResp.json();
+        const tekst = (data.candidates?.[0]?.content?.parts || [])
+          .map(p => p.text || "")
+          .join("")
+          .trim();
+        if (!tekst) {
+          return jsonResp({ error: "Gemini gaf geen tekst terug", raw: data }, 502, origin);
+        }
+        return jsonResp({ tekst, usage: data.usageMetadata }, 200, origin);
       } catch (err) {
-        return jsonResp({ error: `Fout bij aanroepen Claude: ${err.message}` }, 500, origin);
+        return jsonResp({ error: `Fout bij aanroepen Gemini: ${err.message}` }, 500, origin);
       }
     }
 
