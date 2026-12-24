@@ -2162,6 +2162,7 @@ function controleerCode() {
     sessionStorage.setItem("olliebet-toegang", "ja");
     document.getElementById("code-gate").classList.add("hidden");
     toonAppKeuze();
+    toonChatbot();
   } else {
     fout.classList.remove("hidden");
     input.value = "";
@@ -2174,6 +2175,12 @@ function toonAppKeuze() {
   document.getElementById("voetbal-app").classList.add("hidden");
   const boeken = document.getElementById("boeken-app");
   if (boeken) boeken.classList.add("hidden");
+  toonChatbot();
+}
+
+function toonChatbot() {
+  const cb = document.getElementById("chatbot");
+  if (cb) cb.classList.remove("hidden");
 }
 
 function kiesApp(app) {
@@ -4206,6 +4213,7 @@ function toonBakkenOverOns() {
   if (!gate) return;
   if (sessionStorage.getItem("olliebet-toegang") === "ja") {
     gate.classList.add("hidden");
+    toonChatbot();
     const app = sessionStorage.getItem("olliebet-app");
     if (app === "voetbal" || app === "boeken" || app === "bakken") {
       kiesApp(app);
@@ -4220,3 +4228,80 @@ function toonBakkenOverOns() {
     if (e.key === "Enter") controleerCode();
   });
 })();
+
+// ═════════════════════════════════════════════════════════════════
+// 🤖 CHATBOT — klein zwevend hulpje rechtsonder
+// ═════════════════════════════════════════════════════════════════
+
+const CHATBOT_WORKER_URL = BOEKEN_WORKER_URL;
+let chatbotGeschiedenis = []; // [{role: "user"|"assistant", content: "..."}]
+
+function chatbotToggle() {
+  const wrap = document.getElementById("chatbot");
+  const paneel = document.getElementById("chatbot-paneel");
+  if (!wrap || !paneel) return;
+  const open = !paneel.classList.contains("hidden");
+  if (open) {
+    paneel.classList.add("hidden");
+    wrap.classList.remove("open");
+  } else {
+    paneel.classList.remove("hidden");
+    wrap.classList.add("open");
+    if (chatbotGeschiedenis.length === 0) {
+      chatbotRenderBericht("bot", "Hoi! Ik ben de chatbot van Olliebet. Vraag me alles over bakken, recepten of wat je maar wil weten. 🍞");
+    }
+    setTimeout(() => document.getElementById("chatbot-input")?.focus(), 100);
+  }
+}
+
+function chatbotRenderBericht(rol, tekst, laden) {
+  const lijst = document.getElementById("chatbot-berichten");
+  if (!lijst) return null;
+  const el = document.createElement("div");
+  el.className = `chatbot-bericht ${rol === "user" ? "gebruiker" : "bot"}${laden ? " laden" : ""}`;
+  el.textContent = tekst;
+  lijst.appendChild(el);
+  lijst.scrollTop = lijst.scrollHeight;
+  return el;
+}
+
+async function chatbotStuur() {
+  const inp = document.getElementById("chatbot-input");
+  const verstuur = document.querySelector(".chatbot-verstuur");
+  if (!inp) return;
+  const vraag = inp.value.trim();
+  if (!vraag) return;
+
+  inp.value = "";
+  inp.disabled = true;
+  if (verstuur) verstuur.disabled = true;
+
+  chatbotRenderBericht("user", vraag);
+  chatbotGeschiedenis.push({ role: "user", content: vraag });
+
+  const ladenEl = chatbotRenderBericht("bot", "Even denken…", true);
+
+  try {
+    const resp = await fetch(CHATBOT_WORKER_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        type: "chat",
+        messages: chatbotGeschiedenis.slice(-12), // laatste 12 berichten
+      }),
+    });
+    const data = await resp.json();
+    if (!resp.ok || data.error) throw new Error(data.error || "Er ging iets mis.");
+    const antwoord = data.tekst || "(leeg antwoord)";
+    if (ladenEl) ladenEl.remove();
+    chatbotRenderBericht("bot", antwoord);
+    chatbotGeschiedenis.push({ role: "assistant", content: antwoord });
+  } catch (e) {
+    if (ladenEl) ladenEl.remove();
+    chatbotRenderBericht("bot", `Oeps: ${String(e.message || e)}`);
+  } finally {
+    inp.disabled = false;
+    if (verstuur) verstuur.disabled = false;
+    inp.focus();
+  }
+}

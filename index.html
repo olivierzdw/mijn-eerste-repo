@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Olliebet</title>
-  <link rel="stylesheet" href="style.css?v=56" />
+  <link rel="stylesheet" href="style.css?v=57" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
@@ -195,7 +195,24 @@
     </main>
   </div>
 
+  <!-- Chatbot (rechtsonder, zwevend) -->
+  <div id="chatbot" class="hidden">
+    <div class="chatbot-wolk" id="chatbot-wolk">chatbot</div>
+    <button class="chatbot-knop" id="chatbot-knop" onclick="chatbotToggle()" aria-label="Open chatbot">🤖</button>
+    <div class="chatbot-paneel hidden" id="chatbot-paneel">
+      <header class="chatbot-paneel-kop">
+        <span>🤖 Chatbot</span>
+        <button class="chatbot-paneel-sluit" onclick="chatbotToggle()" aria-label="Sluiten">×</button>
+      </header>
+      <div class="chatbot-berichten" id="chatbot-berichten"></div>
+      <div class="chatbot-input-wrap">
+        <input class="chatbot-input" id="chatbot-input" placeholder="Stel je vraag..." maxlength="500" onkeydown="if(event.key==='Enter')chatbotStuur()" />
+        <button class="chatbot-verstuur" onclick="chatbotStuur()">➤</button>
+      </div>
+    </div>
+  </div>
+
   <script src="data/bakken-recepten.js?v=8"></script>
-  <script src="script.js?v=69"></script>
+  <script src="script.js?v=70"></script>
 </body>
 </html>

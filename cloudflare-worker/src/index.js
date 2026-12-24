@@ -48,6 +48,42 @@ export default {
 
     const type = body.type || "boek";
 
+    // Chat: meerdere berichten in geschiedenis
+    if (type === "chat") {
+      const messages = Array.isArray(body.messages) ? body.messages : [];
+      if (!messages.length) {
+        return jsonResp({ error: "Ontbrekende messages" }, 400, origin);
+      }
+      try {
+        const claudeResp = await fetch("https://api.anthropic.com/v1/messages", {
+          method: "POST",
+          headers: {
+            "content-type": "application/json",
+            "x-api-key": env.ANTHROPIC_API_KEY,
+            "anthropic-version": "2023-06-01",
+          },
+          body: JSON.stringify({
+            model: CLAUDE_MODEL,
+            max_tokens: 1024,
+            system: bouwChatSystem(),
+            messages: messages.map(m => ({
+              role: m.role === "assistant" ? "assistant" : "user",
+              content: String(m.content || "").slice(0, 2000),
+            })),
+          }),
+        });
+        if (!claudeResp.ok) {
+          const errText = await claudeResp.text();
+          return jsonResp({ error: `Claude: ${claudeResp.status} ${errText.slice(0, 400)}` }, 502, origin);
+        }
+        const data = await claudeResp.json();
+        const tekst = (data.content || []).filter(c => c.type === "text").map(c => c.text).join("\n\n");
+        return jsonResp({ tekst, usage: data.usage }, 200, origin);
+      } catch (err) {
+        return jsonResp({ error: `Fout bij aanroepen Claude: ${err.message}` }, 500, origin);
+      }
+    }
+
     let systemPrompt, userContent, maxTokens;
 
     if (type === "bakken-suggesties") {
@@ -219,6 +255,22 @@ ${tekstPrompt}`,
     content.push({ type: "text", text: tekstPrompt });
   }
   return content;
+}
+
+// ── Chatbot ────────────────────────────────────────────────────────
+
+function bouwChatSystem() {
+  return `Je bent de vriendelijke chatbot van olliebet.nl, een persoonlijke site met apps voor boeken en recepten.
+Olivier is de eigenaar van de site. Hij is pescetarisch (eet vis, geen vlees).
+
+Richtlijnen:
+- Antwoord ALLEEN in het Nederlands, tenzij de gebruiker duidelijk in een andere taal begint.
+- Houd antwoorden kort en concreet (meestal 1-5 zinnen; langer alleen als het echt nodig is).
+- Je mag helpen met: bakken, koken, recepten, vragen over de site, algemene vragen, weetjes.
+- Als het om een recept gaat waar vlees in zit: bied een pescetarische alternatief aan (bijv. zalm i.p.v. kip).
+- Gebruik metrische maten (gram, ml, °C).
+- Geef geen medisch, juridisch of financieel advies — verwijs dan naar een professional.
+- Wees warm en behulpzaam, maar niet overdreven enthousiast.`;
 }
 
 // ── Bakken (recepten) ─────────────────────────────────────────────
