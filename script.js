@@ -3936,48 +3936,38 @@ async function doeBakkenLogin() {
 function renderBakkenWelkom() {
   const el = document.getElementById("bakken-inhoud");
   if (!el) return;
+  huidigBakken = { zoek: "", keuze: null };
   el.innerHTML = `
-    <div class="welkom-kaarten">
-      <button class="welkom-kaart welkom-primair" onclick="toonBakkenZoek()">
-        <div class="welkom-kaart-emoji">🍞</div>
-        <div class="welkom-kaart-titel">Maak een nieuw recept</div>
-        <div class="welkom-kaart-sub">Typ wat je wil bakken</div>
-        <div class="welkom-kaart-pijl">→</div>
-      </button>
-      <button class="welkom-kaart welkom-secundair" onclick="toonBakkenOverOns()">
-        <div class="welkom-kaart-emoji">ℹ️</div>
-        <div class="welkom-kaart-titel">Over Bakken</div>
-        <div class="welkom-kaart-sub">Zo werkt het</div>
-        <div class="welkom-kaart-pijl">→</div>
-      </button>
+    <div class="bakken-welkom-kop">
+      <h2 class="bakken-welkom-titel">Wat wil je vandaag gaan bakken?</h2>
+      <p class="bakken-welkom-sub">Typ bijvoorbeeld "cake", "appeltaart" of "pizza"</p>
     </div>
-    <div class="boeken-mijn" id="bakken-mijn">
+    <div class="bakken-zoek-wrap">
+      <input class="bakken-zoek-input" id="bakken-zoek-input" placeholder="🔍 Zoek een recept..." maxlength="80" oninput="doeZoekSuggesties()" onkeydown="if(event.key==='Enter')doeZoekSuggesties()" />
+    </div>
+    <div id="bakken-zoek-resultaten"></div>
+
+    <div class="boeken-mijn" id="bakken-mijn" style="margin-top:2.5rem;">
       <h3 class="boeken-mijn-titel">📒 Mijn recepten <span class="boeken-mijn-aantal" id="bakken-mijn-aantal"></span></h3>
       <div class="boeken-mijn-lijst" id="bakken-mijn-lijst">
         <p class="boeken-mijn-leeg">Laden...</p>
       </div>
     </div>
+
+    <p class="bakken-over-link">
+      <a href="#" onclick="toonBakkenOverOns(); return false;">Over Bakken →</a>
+    </p>
   `;
+  setTimeout(() => document.getElementById("bakken-zoek-input")?.focus(), 50);
+  toonAlleRecepten();
   ladenMijnRecepten();
 }
 
-function toonBakkenZoek() {
-  const el = document.getElementById("bakken-inhoud");
-  if (!el) return;
-  huidigBakken = { zoek: "", keuze: null };
-  el.innerHTML = `
-    <button class="boek-stap-terug" onclick="renderBakkenWelkom()">← Terug</button>
-    <h2 style="color:#fdf4e0;text-shadow:0 1px 4px rgba(0,0,0,0.85);text-align:center;">Wat wil je bakken?</h2>
-    <p style="color:#fde4b0;text-align:center;margin-top:0;text-shadow:0 1px 4px rgba(0,0,0,0.85);">
-      Typ bijvoorbeeld "cake", "chocoladekoekjes" of "zuurdesembrood"
-    </p>
-    <div class="bakken-zoek-wrap">
-      <input class="bakken-zoek-input" id="bakken-zoek-input" placeholder="🔍 Zoek een recept..." maxlength="80" onkeydown="if(event.key==='Enter')doeZoekSuggesties()" />
-      <button class="boek-primair-knop" onclick="doeZoekSuggesties()">Zoek</button>
-    </div>
-    <div id="bakken-zoek-resultaten"></div>
-  `;
-  setTimeout(() => document.getElementById("bakken-zoek-input")?.focus(), 50);
+function toonAlleRecepten() {
+  const resEl = document.getElementById("bakken-zoek-resultaten");
+  if (!resEl) return;
+  const bib = window.BAKKEN_BIBLIOTHEEK || [];
+  toonSuggesties(bib, "");
 }
 
 function doeZoekSuggesties() {
