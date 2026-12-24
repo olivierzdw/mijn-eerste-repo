@@ -1,0 +1,1080 @@
+// Bakken — vaste receptenbibliotheek voor olliebet.nl
+// Geen AI-call, geen kosten; zoekt gewoon lokaal.
+window.BAKKEN_BIBLIOTHEEK = [
+
+// ─── BROOD ───────────────────────────────────────────
+{
+  id: "wit-brood", naam: "Wit brood", categorie: "brood", emoji: "🍞",
+  tags: ["brood","wit","basis","desem","gist"],
+  beschrijving: "Zacht wit brood van eigen oven — geen bakker meer nodig.",
+  markdown: `# Wit brood
+
+**Tijd:** 2u 30min · **Oven:** 220°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist (1 zakje)
+- 10 g zout
+- 300 ml lauw water
+- 1 el olijfolie
+- 1 el suiker
+
+## Bereiding
+1. Meng bloem, gist (aan één kant van de kom), zout (aan de andere kant) en suiker in een grote kom.
+2. Giet het lauwe water en de olijfolie erbij en kneed 10 minuten met de hand (of 7 minuten in een standmixer) tot een gladde, elastische deegbal.
+3. Dek af met een vochtige doek en laat 1 uur rijzen op een warme plek tot het deeg verdubbeld is.
+4. Sla het deeg terug, vorm tot een broodvorm en leg in een met boter ingevet broodblik.
+5. Laat nog 45 minuten rijzen onder een doek.
+6. Verwarm de oven voor op 220°C.
+7. Snijd met een scherp mes een paar diagonale sneetjes bovenop het brood en bak 25-30 minuten goudbruin.
+8. Klop op de onderkant: klinkt het hol, dan is het klaar. Laat afkoelen op een rooster.
+
+## Tips
+- Water op lichaamstemperatuur (~37°C): te heet doodt de gist.
+- Voor extra knapperige korst: zet een schaaltje water onderin de oven.
+- Verse snee smaakt het best op dezelfde dag; invriezen kan prima.`
+},
+{
+  id: "bruin-brood", naam: "Bruin brood", categorie: "brood", emoji: "🍞",
+  tags: ["brood","bruin","volkoren","gezond"],
+  beschrijving: "Stevig bruin brood met volkoren voor elke dag.",
+  markdown: `# Bruin brood
+
+**Tijd:** 2u 30min · **Oven:** 220°C · **Porties:** 1 brood
+
+## Ingrediënten
+- 300 g volkorenmeel
+- 200 g tarwebloem
+- 7 g instant gist
+- 10 g zout
+- 1 el honing
+- 320 ml lauw water
+- 1 el olijfolie
+
+## Bereiding
+1. Meng beide meelsoorten, gist en zout in een kom.
+2. Voeg honing, olijfolie en water toe. Kneed 10 minuten tot een soepel deeg.
+3. Laat 1 uur rijzen onder een vochtige doek tot het is verdubbeld.
+4. Vorm tot brood en leg in een ingevet broodblik. Laat nog 45 minuten narijzen.
+5. Verwarm de oven voor op 220°C.
+6. Bak 30-35 minuten goudbruin. Afkoelen op een rooster.
+
+## Tips
+- Honing laat de gist beter werken en geeft een mooie korst.
+- Volkoren kneedt stugger; geef het deeg genoeg tijd.`
+},
+{
+  id: "focaccia", naam: "Focaccia", categorie: "brood", emoji: "🫒",
+  tags: ["brood","italiaans","olijf","rozemarijn","plat"],
+  beschrijving: "Italiaans plat brood met olijfolie, zout en kruiden.",
+  markdown: `# Focaccia
+
+**Tijd:** 2u 15min · **Oven:** 220°C · **Porties:** 1 plaat (8 stukjes)
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 10 g zout
+- 350 ml lauw water
+- 4 el olijfolie + extra voor afwerken
+- Grof zeezout
+- Verse rozemarijn
+- Optioneel: olijven, kerstomaatjes
+
+## Bereiding
+1. Meng bloem, gist en zout. Voeg water en 2 el olijfolie toe en kneed 5 minuten tot een plakkerig deeg.
+2. Dek af en laat 1 uur rijzen.
+3. Giet 2 el olijfolie op een bakplaat en spreid het deeg uit met je vingers tot een rechthoek van ongeveer 2 cm dik.
+4. Maak met je vingertoppen diepe kuiltjes in het deeg.
+5. Druppel nog olijfolie over, bestrooi met zeezout, rozemarijn en eventueel olijven of tomaatjes.
+6. Laat 30 minuten narijzen.
+7. Verwarm de oven voor op 220°C en bak 20-25 minuten goudbruin.
+
+## Tips
+- Plakkerig deeg is goed: niet proberen droog te kneden.
+- De kuiltjes vangen de olie — niet vergeten.
+- Lauwwarm smaakt focaccia het best.`
+},
+{
+  id: "naan", naam: "Naan brood", categorie: "brood", emoji: "🫓",
+  tags: ["brood","indiaas","koekenpan","yoghurt","plat"],
+  beschrijving: "Zacht Indiaas platbrood uit de koekenpan — geen oven nodig.",
+  markdown: `# Naan brood
+
+**Tijd:** 1u 30min · **Oven:** niet nodig · **Porties:** 6 stuks
+
+## Ingrediënten
+- 300 g tarwebloem
+- 1 tl instant gist
+- 1 tl suiker
+- 1 tl zout
+- 100 g Griekse yoghurt
+- 120 ml lauw water
+- 2 el olie
+- 50 g gesmolten boter (voor afwerken)
+- Optioneel: knoflook, koriander
+
+## Bereiding
+1. Meng bloem, gist, suiker en zout.
+2. Voeg yoghurt, water en olie toe. Kneed 8 minuten tot een soepel deeg.
+3. Laat 1 uur rijzen.
+4. Verdeel in 6 bolletjes, rol elk uit tot een ovaal van ongeveer 5 mm dik.
+5. Verhit een koekenpan droog op middelhoog vuur.
+6. Bak elke naan 2 minuten per kant tot er bruine plekken ontstaan en hij bubbelt.
+7. Bestrijk warm met gesmolten boter (eventueel met gehakte knoflook en koriander).
+
+## Tips
+- Niet te dun uitrollen, anders wordt hij hard.
+- De pan goed heet laten worden — dat geeft de typische bubbels.`
+},
+
+// ─── KOEKJES ─────────────────────────────────────────
+{
+  id: "chocolate-chip", naam: "Chocolate chip koekjes", categorie: "koekjes", emoji: "🍪",
+  tags: ["koekjes","chocolade","amerikaans","basis"],
+  beschrijving: "Klassiek Amerikaans — knapperig buiten, zacht van binnen.",
+  markdown: `# Chocolate chip koekjes
+
+**Tijd:** 30 min · **Oven:** 180°C · **Porties:** 18 koekjes
+
+## Ingrediënten
+- 200 g bloem
+- 1/2 tl bakpoeder
+- 1/2 tl zout
+- 150 g zachte boter
+- 100 g lichtbruine basterdsuiker
+- 75 g witte kristalsuiker
+- 1 ei
+- 1 tl vanille-extract
+- 200 g pure of melkchocolade in stukjes
+
+## Bereiding
+1. Verwarm de oven voor op 180°C en bekleed een bakplaat met bakpapier.
+2. Meng bloem, bakpoeder en zout in een kom.
+3. Klop in een andere kom de boter met beide suikers luchtig.
+4. Voeg het ei en vanille toe en meng goed.
+5. Spatel het bloemmengsel erdoor, dan de chocoladestukjes.
+6. Leg bolletjes deeg (1 el groot) op de bakplaat met 5 cm ertussen.
+7. Bak 10-12 minuten tot de randen goudbruin zijn maar het midden nog zacht lijkt.
+8. Laat 5 minuten afkoelen op de plaat — ze stijven dan verder op.
+
+## Tips
+- Haal ze iets te vroeg uit de oven: nagar op de bakplaat maakt ze perfect.
+- Gebruik grotere chocolade-chunks in plaats van chips voor smeuïge brokken.`
+},
+{
+  id: "speculaas", naam: "Speculaas", categorie: "koekjes", emoji: "🎄",
+  tags: ["koekjes","speculaas","sinterklaas","kruiden","winter"],
+  beschrijving: "Kruidige Hollandse klassieker voor de winterperiode.",
+  markdown: `# Speculaas
+
+**Tijd:** 1u (+ 2u koelen) · **Oven:** 170°C · **Porties:** ~24 koekjes
+
+## Ingrediënten
+- 250 g bloem
+- 175 g zachte roomboter
+- 150 g donkerbruine basterdsuiker
+- 15 g speculaaskruiden
+- 1 tl bakpoeder
+- Snufje zout
+- 2 el melk
+- Optioneel: amandelschaafsel
+
+## Bereiding
+1. Meng bloem, bakpoeder, speculaaskruiden en zout in een kom.
+2. Voeg boter, suiker en melk toe en kneed tot een stevige deegbal.
+3. Verpak in plasticfolie en leg minimaal 2 uur (het liefst een nacht) in de koelkast.
+4. Verwarm de oven voor op 170°C.
+5. Rol het deeg uit tot 5 mm dik op een met bloem bestoven werkblad.
+6. Steek vormpjes uit of druk in een speculaasplank.
+7. Leg op bakpapier, bestrooi eventueel met amandelschaafsel.
+8. Bak 15-18 minuten tot goudbruin. Op het rooster laten uitharden.
+
+## Tips
+- Deeg moet koud zijn anders is het te plakkerig.
+- Zelf kruiden maken? Kaneel, nootmuskaat, kruidnagel, witte peper, kardemom, gember.`
+},
+{
+  id: "pepernoten", naam: "Pepernoten", categorie: "koekjes", emoji: "🎁",
+  tags: ["koekjes","sinterklaas","kruidnoten","klein"],
+  beschrijving: "Harde kruidnootjes voor pakjesavond.",
+  markdown: `# Pepernoten (kruidnoten)
+
+**Tijd:** 30 min · **Oven:** 160°C · **Porties:** ~150 stuks
+
+## Ingrediënten
+- 250 g zelfrijzend bakmeel
+- 150 g donkerbruine basterdsuiker
+- 125 g zachte roomboter
+- 10 g speculaaskruiden
+- 1 el melk
+- Snufje zout
+
+## Bereiding
+1. Meng alles in een kom en kneed tot een stevige deegbal. Voeg een beetje melk toe als het droog is.
+2. Verpak in folie en leg 30 minuten in de koelkast.
+3. Verwarm de oven voor op 160°C.
+4. Rol stukjes deeg tot bolletjes ter grootte van een knikker.
+5. Leg op bakpapier met wat ruimte ertussen.
+6. Bak 20 minuten tot ze hard zijn.
+
+## Tips
+- Niet te groot draaien — ze zetten iets uit.
+- In een luchtdichte trommel blijven ze weken goed.`
+},
+{
+  id: "boterkoekjes", naam: "Boterkoekjes", categorie: "koekjes", emoji: "🧈",
+  tags: ["koekjes","boter","klassiek","eenvoudig"],
+  beschrijving: "Simpele brokkelige boterkoekjes — vier ingrediënten.",
+  markdown: `# Boterkoekjes
+
+**Tijd:** 30 min · **Oven:** 170°C · **Porties:** ~20 koekjes
+
+## Ingrediënten
+- 250 g bloem
+- 150 g koude roomboter in blokjes
+- 100 g witte basterdsuiker
+- Snufje zout
+- 1 ei (voor insmeren)
+
+## Bereiding
+1. Kneed bloem, boter, suiker en zout snel tot een deegbal (niet te lang, anders wordt het taai).
+2. Verpak in folie en leg 30 minuten in de koelkast.
+3. Verwarm de oven voor op 170°C.
+4. Rol het deeg uit tot 7 mm dik.
+5. Steek rondjes uit (of snijd in ruiten).
+6. Leg op bakpapier, bestrijk met losgeklopt ei.
+7. Bak 15-18 minuten tot ze lichtgoudbruin zijn.
+
+## Tips
+- Snel werken: warme handen maken boterkoekjes taai.
+- Lekker met een snufje grof zeezout erover vóór het bakken.`
+},
+{
+  id: "havermoutkoekjes", naam: "Havermout-rozijnen koekjes", categorie: "koekjes", emoji: "🌾",
+  tags: ["koekjes","havermout","rozijnen","gezond"],
+  beschrijving: "Grove zachte koekjes met havermout en rozijnen.",
+  markdown: `# Havermout-rozijnen koekjes
+
+**Tijd:** 30 min · **Oven:** 180°C · **Porties:** 16 koekjes
+
+## Ingrediënten
+- 150 g bloem
+- 150 g havermout
+- 1 tl bakpoeder
+- 1 tl kaneel
+- 1/2 tl zout
+- 125 g zachte boter
+- 100 g bruine suiker
+- 75 g witte suiker
+- 1 ei
+- 1 tl vanille-extract
+- 100 g rozijnen
+
+## Bereiding
+1. Verwarm de oven voor op 180°C.
+2. Meng bloem, havermout, bakpoeder, kaneel en zout.
+3. Klop boter met beide suikers luchtig. Voeg ei en vanille toe.
+4. Meng het bloemmengsel erdoor, dan de rozijnen.
+5. Leg bolletjes op bakpapier en druk licht plat.
+6. Bak 12-14 minuten. Randen bruin, midden zacht.
+
+## Tips
+- Rozijnen 10 minuten in warm water weken = sappiger resultaat.`
+},
+
+// ─── CAKE ────────────────────────────────────────────
+{
+  id: "citroencake", naam: "Citroencake", categorie: "cake", emoji: "🍋",
+  tags: ["cake","citroen","glazuur","fris"],
+  beschrijving: "Frisse citroencake met suikerglazuur.",
+  markdown: `# Citroencake
+
+**Tijd:** 1u · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+Cake:
+- 200 g zachte boter
+- 200 g suiker
+- 4 eieren
+- 200 g zelfrijzend bakmeel
+- 1 snufje zout
+- Rasp van 2 citroenen
+- 3 el citroensap
+
+Glazuur:
+- 100 g poedersuiker
+- 2-3 el citroensap
+
+## Bereiding
+1. Verwarm de oven voor op 170°C en vet een cakeblik in.
+2. Klop boter en suiker 5 minuten luchtig.
+3. Voeg één voor één de eieren toe.
+4. Spatel bakmeel, zout, citroenrasp en citroensap erdoor.
+5. Schep in het blik en strijk glad.
+6. Bak 45-50 minuten tot een satéprikker er schoon uitkomt.
+7. Laat 10 minuten afkoelen in het blik, dan uit het blik op een rooster.
+8. Meng poedersuiker met citroensap tot een dikke glazuur. Giet over de afgekoelde cake.
+
+## Tips
+- Rasp alleen het gele deel, niet het witte (bitter).
+- Prikkel de cake meteen na het bakken in met citroensap voor extra smaak.`
+},
+{
+  id: "chocoladecake", naam: "Chocoladecake", categorie: "cake", emoji: "🍫",
+  tags: ["cake","chocolade","cacao","donker"],
+  beschrijving: "Diep-chocoladen cake die niet droog wordt.",
+  markdown: `# Chocoladecake
+
+**Tijd:** 1u · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 175 g bloem
+- 50 g cacaopoeder
+- 1 tl bakpoeder
+- Snufje zout
+- 200 g zachte boter
+- 200 g suiker
+- 3 eieren
+- 150 ml karnemelk
+- 100 g pure chocolade, gesmolten
+
+## Bereiding
+1. Verwarm de oven voor op 170°C en vet een cakeblik in.
+2. Zeef bloem, cacao, bakpoeder en zout.
+3. Klop boter en suiker romig. Voeg eieren één voor één toe.
+4. Meng afwisselend het bloemmengsel en de karnemelk erdoor.
+5. Spatel de gesmolten (afgekoelde) chocolade erdoor.
+6. Vul het cakeblik en bak 45-50 minuten.
+7. Satéprikkertest: moet schoon of met kleine kruimels eruit komen.
+
+## Tips
+- Karnemelk vervang je door gewone melk + 1 tl azijn (5 minuten laten staan).
+- Chocoladeganache als topping: 100 g chocolade + 100 ml slagroom, warm opgieten.`
+},
+{
+  id: "marmercake", naam: "Marmercake", categorie: "cake", emoji: "🌀",
+  tags: ["cake","chocolade","vanille","marmer"],
+  beschrijving: "Vanille en chocolade in één cake, mooi marmerpatroon.",
+  markdown: `# Marmercake
+
+**Tijd:** 1u 15min · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 200 g zachte boter
+- 200 g suiker
+- 4 eieren
+- 250 g zelfrijzend bakmeel
+- 4 el melk
+- 1 tl vanille-extract
+- 2 el cacaopoeder + 2 el melk
+
+## Bereiding
+1. Verwarm de oven voor op 170°C en vet een cakeblik in.
+2. Klop boter en suiker 5 minuten luchtig. Voeg eieren één voor één toe.
+3. Spatel bakmeel en melk erdoor. Verdeel het beslag over 2 kommen.
+4. Mix in kom 1 de vanille. In kom 2: meng cacao met melk tot een pasta, spatel door het beslag.
+5. Schep afwisselend lepels wit en bruin beslag in het blik.
+6. Trek met een satéprikker spiralen door het beslag voor het marmerpatroon.
+7. Bak 50-55 minuten tot een prikker schoon eruit komt.
+
+## Tips
+- Niet te veel roeren door het marmerpatroon, anders mengt het volledig.`
+},
+{
+  id: "worteltaart", naam: "Worteltaart (carrot cake)", categorie: "cake", emoji: "🥕",
+  tags: ["cake","wortel","kaneel","roomkaas","amerikaans"],
+  beschrijving: "Smeuïge wortelcake met roomkaasglazuur.",
+  markdown: `# Worteltaart
+
+**Tijd:** 1u 15min · **Oven:** 170°C · **Porties:** 12 stukken
+
+## Ingrediënten
+Cake:
+- 300 g geraspte wortel (ongeveer 3 grote)
+- 250 g bloem
+- 2 tl bakpoeder
+- 2 tl kaneel
+- 1 tl gember
+- 1/2 tl zout
+- 3 eieren
+- 200 g lichtbruine suiker
+- 200 ml zonnebloemolie
+- 100 g gehakte walnoten (optioneel)
+
+Topping:
+- 200 g roomkaas (koud)
+- 100 g poedersuiker
+- 50 g zachte boter
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 170°C en vet een ronde vorm (24 cm) in.
+2. Meng bloem, bakpoeder, kaneel, gember en zout.
+3. Klop in andere kom eieren en suiker tot licht en schuimig.
+4. Giet de olie erbij in een dun straaltje.
+5. Spatel het bloemmengsel erdoor.
+6. Meng de geraspte wortel en walnoten erdoor.
+7. Schep in de vorm en bak 45-55 minuten.
+8. Laat volledig afkoelen voordat je de topping maakt.
+9. Topping: klop boter, poedersuiker en vanille romig, dan roomkaas kort erdoor (niet te lang kloppen, anders wordt het dun).
+10. Smeer op de koude taart.
+
+## Tips
+- Roomkaas moet koud zijn, boter zacht.
+- Walnoten eerst even roosteren = meer smaak.`
+},
+{
+  id: "bananenbrood", naam: "Bananenbrood", categorie: "cake", emoji: "🍌",
+  tags: ["cake","banaan","snel","gezond","restjes"],
+  beschrijving: "Smeuïg bananenbrood voor rijpe bananen.",
+  markdown: `# Bananenbrood
+
+**Tijd:** 1u 10min · **Oven:** 175°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 3 rijpe bananen (met bruine plekken)
+- 100 g zachte boter of 100 ml zonnebloemolie
+- 150 g bruine suiker
+- 2 eieren
+- 1 tl vanille-extract
+- 250 g bloem
+- 1 tl bakpoeder
+- 1 tl bakingsoda
+- 1 tl kaneel
+- Snufje zout
+- Optioneel: 75 g walnoten of chocoladestukjes
+
+## Bereiding
+1. Verwarm de oven voor op 175°C en vet een cakeblik in.
+2. Prak de bananen in een kom.
+3. Meng boter (of olie), suiker, eieren en vanille erbij.
+4. In andere kom: meng bloem, bakpoeder, bakingsoda, kaneel en zout.
+5. Spatel het droge bij het natte. Niet te lang mengen.
+6. Optioneel: walnoten of chocolade erdoor.
+7. Schep in het blik en bak 50-60 minuten.
+
+## Tips
+- Hoe rijper de banaan, hoe zoeter het resultaat.
+- Blijft 3 dagen vers in een trommel; invriezen kan ook.`
+},
+
+// ─── TAART ───────────────────────────────────────────
+{
+  id: "appeltaart", naam: "Hollandse appeltaart", categorie: "taart", emoji: "🥧",
+  tags: ["taart","appel","kaneel","klassiek","oma","hollands"],
+  beschrijving: "Dikke Hollandse appeltaart met kaneel en rozijnen — net als oma'.",
+  markdown: `# Hollandse appeltaart
+
+**Tijd:** 1u 45min · **Oven:** 175°C · **Porties:** 12 stukken
+
+## Ingrediënten
+Deeg:
+- 300 g bloem
+- 200 g koude roomboter in blokjes
+- 150 g lichtbruine basterdsuiker
+- 1 ei
+- 1 tl kaneel
+- Snufje zout
+
+Vulling:
+- 1 kg appels (Goudreinet of Elstar)
+- 50 g rozijnen (30 min in warm water geweekt)
+- 2 el suiker
+- 2 tl kaneel
+- 2 el paneermeel
+- 1 el citroensap
+
+Afwerking:
+- 1 ei, losgeklopt
+
+## Bereiding
+1. Kneed deegingrediënten snel tot een bal. Rust 30 min in de koelkast.
+2. Verwarm de oven voor op 175°C. Vet een springvorm van 24 cm in.
+3. Schil de appels, haal het klokhuis eruit en snijd in blokjes.
+4. Meng met rozijnen, suiker, kaneel en citroensap.
+5. Rol 2/3 van het deeg uit en bekleed de vorm (bodem + randen).
+6. Strooi paneermeel op de bodem (vangt appelsap op).
+7. Vul met het appelmengsel.
+8. Rol de rest van het deeg uit en snijd in repen. Leg in een ruitjespatroon op de taart.
+9. Bestrijk met losgeklopt ei.
+10. Bak 60-70 minuten goudbruin.
+11. Laat volledig afkoelen voor je aansnijdt.
+
+## Tips
+- Goudreinet is traditioneel; Elstar als je iets zoeter wilt.
+- Paneermeel is het geheim: anders wordt de bodem zompig.
+- Lekker met een toef slagroom.`
+},
+{
+  id: "cheesecake", naam: "Cheesecake (New York style)", categorie: "taart", emoji: "🧀",
+  tags: ["taart","roomkaas","amerikaans","cheesecake","ongebakken-of-gebakken"],
+  beschrijving: "Dikke romige cheesecake op een bodem van bastognekoeken.",
+  markdown: `# New York cheesecake
+
+**Tijd:** 1u 30min (+ 4u koelen) · **Oven:** 160°C · **Porties:** 12 stukken
+
+## Ingrediënten
+Bodem:
+- 250 g bastognekoeken
+- 100 g gesmolten boter
+
+Vulling:
+- 750 g roomkaas (koud, uit de koelkast gehaald vlak voor gebruik)
+- 200 g suiker
+- 3 eieren
+- 200 ml crème fraîche
+- 2 tl vanille-extract
+- 1 el citroensap
+- 30 g bloem
+
+## Bereiding
+1. Verwarm de oven voor op 160°C. Bekleed een springvorm van 24 cm met bakpapier.
+2. Verkruimel de bastognekoeken (in een foodprocessor of met deegroller in een zakje).
+3. Meng met gesmolten boter en druk stevig in de bodem van de vorm. Zet in de koelkast.
+4. Klop de roomkaas met suiker 2 minuten glad — niet te lang!
+5. Voeg één voor één de eieren toe, laag kloppen.
+6. Spatel crème fraîche, vanille, citroensap en bloem erdoor.
+7. Giet op de bodem.
+8. Bak 55-65 minuten. Midden mag nog iets wiebelen.
+9. Zet oven uit, laat de taart 1 uur binnen afkoelen (deur op een kiertje).
+10. Dan minimaal 4 uur (liefst een nacht) in de koelkast.
+
+## Tips
+- Niet te hoog bakken, anders scheurt het oppervlak.
+- Laat alle ingrediënten op kamertemperatuur komen — behalve de roomkaas.
+- Serveer met vers rood fruit of frambozensaus.`
+},
+{
+  id: "aardbeientaart", naam: "Aardbeientaart", categorie: "taart", emoji: "🍓",
+  tags: ["taart","aardbei","slagroom","zomer"],
+  beschrijving: "Biscuitbodem met slagroom en verse aardbeien.",
+  markdown: `# Aardbeientaart
+
+**Tijd:** 1u 15min · **Oven:** 175°C · **Porties:** 10 stukken
+
+## Ingrediënten
+Biscuit:
+- 4 eieren
+- 120 g suiker
+- 120 g bloem
+- 1 tl vanille-extract
+
+Vulling:
+- 500 g aardbeien
+- 500 ml slagroom
+- 2 el poedersuiker
+- 1 zakje klopvast (optioneel)
+
+Afwerking:
+- 2 el aardbeienjam of gelei
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Bekleed een springvorm van 24 cm met bakpapier.
+2. Klop eieren en suiker 8-10 minuten tot heel luchtig en dik.
+3. Zeef de bloem erboven en spatel voorzichtig erdoor (niet roeren!).
+4. Vul de vorm en bak 25-30 minuten. Satéprikker-test.
+5. Laat volledig afkoelen op een rooster.
+6. Was en halveer de aardbeien.
+7. Klop slagroom met poedersuiker en vanille stijf (optioneel met klopvast).
+8. Snijd de biscuit horizontaal doormidden.
+9. Besmeer de onderste helft met slagroom en de helft van de aardbeien. Leg de bovenste helft erop.
+10. Bestrijk de bovenkant met slagroom en versier met de rest van de aardbeien.
+11. Verwarm de jam/gelei en kwast over de aardbeien voor glans.
+
+## Tips
+- Biscuit niet te lang mengen na de bloem: blijft dan luchtig.
+- Lekker vers op dezelfde dag — aardbeien slaan uit anders.`
+},
+{
+  id: "chocoladetaart", naam: "Chocoladetaart", categorie: "taart", emoji: "🍫",
+  tags: ["taart","chocolade","ganache","verjaardag"],
+  beschrijving: "Twee lagen chocoladecake met chocolade-ganache.",
+  markdown: `# Chocoladetaart
+
+**Tijd:** 1u 30min · **Oven:** 170°C · **Porties:** 12 stukken
+
+## Ingrediënten
+Cake (voor 2 bodems):
+- 350 g bloem
+- 100 g cacaopoeder
+- 2 tl bakpoeder
+- 1 tl bakingsoda
+- 1 tl zout
+- 4 eieren
+- 400 g suiker
+- 250 ml melk
+- 250 ml zonnebloemolie
+- 2 tl vanille-extract
+- 250 ml heet water
+
+Ganache:
+- 300 g pure chocolade
+- 300 ml slagroom
+
+## Bereiding
+1. Verwarm de oven voor op 170°C. Vet 2 ronde vormen van 22 cm in.
+2. Zeef bloem, cacao, bakpoeder, bakingsoda en zout.
+3. Klop eieren met suiker luchtig. Voeg melk, olie en vanille toe.
+4. Spatel het droge mengsel erdoor.
+5. Giet het hete water erbij en meng snel — beslag wordt dun, dat klopt.
+6. Verdeel over 2 vormen. Bak 30-35 minuten.
+7. Laat volledig afkoelen.
+8. Ganache: verwarm slagroom tot net tegen de kook, giet over gehakte chocolade. 2 min laten staan, dan glad roeren. Laat 1 uur op kamertemp. stijven.
+9. Smeer ganache tussen en op de bodems.
+
+## Tips
+- Heet water maakt cacao intenser van smaak.
+- Ganache niet in de koelkast laten stijven — wordt te hard.`
+},
+{
+  id: "slagroomtaart", naam: "Slagroomtaart", categorie: "taart", emoji: "🍰",
+  tags: ["taart","slagroom","verjaardag","klassiek"],
+  beschrijving: "Klassieke Nederlandse verjaardagstaart met slagroom.",
+  markdown: `# Slagroomtaart
+
+**Tijd:** 1u 15min · **Oven:** 175°C · **Porties:** 10 stukken
+
+## Ingrediënten
+Biscuit:
+- 5 eieren
+- 150 g suiker
+- 150 g bloem
+- 1 snufje zout
+
+Siroop:
+- 3 el water
+- 2 el suiker
+- 1 el vanillesuiker (of 1 tl vanille-extract)
+
+Vulling & afwerking:
+- 750 ml slagroom
+- 3 el poedersuiker
+- 1 blikje perziken of ander fruit op siroop (uitgelekt)
+- Chocoladekrullen of hagelslag
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Bekleed een springvorm van 24 cm.
+2. Klop eieren met suiker en zout 10 min tot dik en bleek.
+3. Zeef de bloem erboven en spatel voorzichtig erdoor.
+4. Vul de vorm en bak 25-30 minuten.
+5. Volledig laten afkoelen.
+6. Siroop: kook water, suiker en vanille tot suiker is opgelost. Laten afkoelen.
+7. Snijd de biscuit in 3 lagen.
+8. Klop slagroom met poedersuiker stijf.
+9. Bestrijk elke laag met siroop, vul met slagroom en fruit, stapel.
+10. Bedek de hele taart met slagroom. Versier met chocoladekrullen.
+
+## Tips
+- Biscuit een dag van tevoren bakken = beter te snijden.
+- Spuitzak geeft nettere afwerking dan paletmes.`
+},
+
+// ─── MUFFINS ─────────────────────────────────────────
+{
+  id: "bosbessen-muffins", naam: "Bosbessen muffins", categorie: "muffins", emoji: "🫐",
+  tags: ["muffins","bosbes","fruit","ontbijt"],
+  beschrijving: "Zachte muffins met verse of diepvriesbosbessen.",
+  markdown: `# Bosbessen muffins
+
+**Tijd:** 35 min · **Oven:** 190°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 300 g bloem
+- 150 g suiker
+- 2 tl bakpoeder
+- 1/2 tl zout
+- 1 ei
+- 240 ml melk
+- 100 ml zonnebloemolie
+- 1 tl vanille-extract
+- 200 g bosbessen (vers of diepvries)
+- 1 el bloem (voor de bessen)
+
+## Bereiding
+1. Verwarm de oven voor op 190°C. Leg muffinvormpjes klaar.
+2. Meng bloem, suiker, bakpoeder en zout.
+3. Klop in andere kom ei, melk, olie en vanille.
+4. Giet het natte bij het droge, meng kort. Klontjes mogen.
+5. Haal de bosbessen door 1 el bloem (ze zinken dan niet).
+6. Spatel erdoor.
+7. Verdeel over de vormpjes (3/4 vol).
+8. Bak 20-22 minuten.
+
+## Tips
+- Kortweg mengen is cruciaal — anders worden ze taai.
+- Bloem rond de bessen voorkomt dat ze naar de bodem zakken.`
+},
+{
+  id: "chocolade-muffins", naam: "Chocolade muffins", categorie: "muffins", emoji: "🍫",
+  tags: ["muffins","chocolade","cacao"],
+  beschrijving: "Donkere muffins met chocoladestukjes.",
+  markdown: `# Chocolade muffins
+
+**Tijd:** 35 min · **Oven:** 190°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 250 g bloem
+- 50 g cacaopoeder
+- 2 tl bakpoeder
+- 1/2 tl zout
+- 200 g suiker
+- 2 eieren
+- 240 ml melk
+- 100 ml zonnebloemolie
+- 1 tl vanille-extract
+- 150 g pure chocoladestukjes
+
+## Bereiding
+1. Verwarm de oven voor op 190°C.
+2. Meng bloem, cacao, bakpoeder en zout.
+3. Klop in andere kom suiker, eieren, melk, olie en vanille.
+4. Combineer kort, klontjes mogen.
+5. Spatel de chocolade erdoor.
+6. Verdeel over 12 muffinvormpjes.
+7. Bak 20-22 minuten.
+
+## Tips
+- Klotsnat beslag = zachte muffins; hou de hand licht bij het mengen.`
+},
+{
+  id: "banaan-muffins", naam: "Banaan muffins", categorie: "muffins", emoji: "🍌",
+  tags: ["muffins","banaan","gezond","ontbijt"],
+  beschrijving: "Volwaardige ontbijtmuffins met rijpe banaan.",
+  markdown: `# Banaan muffins
+
+**Tijd:** 35 min · **Oven:** 180°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 3 rijpe bananen
+- 100 g bruine suiker
+- 1 ei
+- 80 ml zonnebloemolie
+- 120 ml melk
+- 250 g bloem
+- 2 tl bakpoeder
+- 1 tl kaneel
+- Snufje zout
+- Optioneel: 75 g walnoten of chocolade
+
+## Bereiding
+1. Verwarm de oven voor op 180°C.
+2. Prak de bananen. Meng met suiker, ei, olie en melk.
+3. Meng bloem, bakpoeder, kaneel en zout.
+4. Combineer natte en droge, kort mengen.
+5. Eventueel walnoten/chocolade erdoor.
+6. Verdeel over de vormpjes.
+7. Bak 20-22 minuten.
+
+## Tips
+- Rijpere banaan = zoeter resultaat, minder suiker nodig.`
+},
+
+// ─── PIZZA ───────────────────────────────────────────
+{
+  id: "pizza-margherita", naam: "Pizza margherita", categorie: "pizza", emoji: "🍕",
+  tags: ["pizza","italiaans","tomaat","mozzarella","basilicum"],
+  beschrijving: "Klassieke Italiaanse pizza met tomaat, mozzarella en basilicum.",
+  markdown: `# Pizza margherita
+
+**Tijd:** 2u (met rijstijd) · **Oven:** 250°C · **Porties:** 2 pizza's
+
+## Ingrediënten
+Deeg:
+- 500 g tipo 00 bloem (of pizzabloem)
+- 7 g instant gist
+- 10 g zout
+- 320 ml lauw water
+- 2 el olijfolie
+
+Belegsel:
+- 1 blik Italiaanse tomaten (San Marzano)
+- 1 tl zout
+- 1 el olijfolie
+- 2 bollen mozzarella (ongeveer 250 g)
+- Verse basilicumblaadjes
+- Grof zeezout, olijfolie
+
+## Bereiding
+1. Meng bloem, gist en zout. Voeg water en olie toe en kneed 10 minuten.
+2. Laat 1-2 uur rijzen onder een doek.
+3. Verwarm oven zo heet mogelijk voor (minimaal 250°C, met pizzasteen als je die hebt).
+4. Verdeel deeg in 2 bollen. Rol of trek elk uit op een met bloem bestoven werkblad tot een cirkel van 28 cm.
+5. Prak tomaten met zout en olijfolie tot een grove saus.
+6. Smeer dun uit over de basis; laat de rand vrij.
+7. Scheur mozzarella erover.
+8. Bak 7-10 minuten tot de rand goudbruin is.
+9. Direct na de oven: basilicum, olijfolie en een snufje zeezout.
+
+## Tips
+- Oven zo heet mogelijk: dat is het geheim van een goede korst.
+- Niet overdrijven met de saus, anders wordt het nat.
+- Zelfs zonder pizzasteen: bakplaat warm voorverhitten.`
+},
+{
+  id: "pizza-salami", naam: "Pizza salami", categorie: "pizza", emoji: "🍕",
+  tags: ["pizza","salami","pepperoni","vlees"],
+  beschrijving: "Pittige pizza met salami en mozzarella.",
+  markdown: `# Pizza salami
+
+**Tijd:** 2u · **Oven:** 250°C · **Porties:** 2 pizza's
+
+## Ingrediënten
+Deeg: zie recept pizza margherita.
+
+Belegsel:
+- Tomatensaus (zie margherita)
+- 250 g mozzarella
+- 150 g salami in plakjes
+- Verse oregano of basilicum
+- Olijfolie
+
+## Bereiding
+1. Maak deeg en saus zoals bij margherita.
+2. Rol het deeg uit en beleg met tomatensaus en mozzarella.
+3. Verdeel de salami.
+4. Bestrooi met oregano.
+5. Bak 7-10 minuten op 250°C.
+6. Afwerken met verse basilicum en olijfolie.
+
+## Tips
+- Spaanse chorizo of Italiaanse pepperoni werkt ook prima.`
+},
+{
+  id: "pizza-verdure", naam: "Pizza verdure (groente)", categorie: "pizza", emoji: "🍕",
+  tags: ["pizza","groente","vega","paprika","champignon"],
+  beschrijving: "Vegetarische pizza met gegrilde groente.",
+  markdown: `# Pizza verdure
+
+**Tijd:** 2u · **Oven:** 250°C · **Porties:** 2 pizza's
+
+## Ingrediënten
+Deeg: zie pizza margherita.
+
+Belegsel:
+- Tomatensaus
+- 250 g mozzarella
+- 1 rode paprika
+- 1 courgette
+- 100 g champignons
+- 1/2 rode ui
+- Olijfolie
+- Zout, peper, oregano
+
+## Bereiding
+1. Maak het deeg en rijs.
+2. Snijd paprika, courgette, champignons en ui in dunne plakken. Bak kort aan in een pan met olijfolie en zout.
+3. Rol het deeg uit en beleg met tomatensaus en mozzarella.
+4. Verdeel de groente erover.
+5. Olijfolie, oregano, peper eroverheen.
+6. Bak 8-10 minuten.
+
+## Tips
+- Groente vooraf licht grillen trekt water eruit, voorkomt een natte bodem.
+- Wat rucola of parmezaan na het bakken maakt het compleet.`
+},
+
+// ─── PANNENKOEKEN ────────────────────────────────────
+{
+  id: "hollandse-pannenkoeken", naam: "Hollandse pannenkoeken", categorie: "pannenkoeken", emoji: "🥞",
+  tags: ["pannenkoek","hollands","stroop","spek","appel"],
+  beschrijving: "Grote dunne pannenkoeken van Hollandse grootmoeders.",
+  markdown: `# Hollandse pannenkoeken
+
+**Tijd:** 30 min · **Oven:** geen · **Porties:** ~8 stuks
+
+## Ingrediënten
+- 250 g bloem
+- 3 eieren
+- 500 ml melk
+- Snufje zout
+- Boter voor de pan
+- Stroop, poedersuiker of beleg naar smaak
+
+## Bereiding
+1. Doe bloem en zout in een kom.
+2. Maak een kuiltje in het midden en voeg de eieren toe.
+3. Giet geleidelijk melk erbij, al kloppend vanuit het midden tot een glad beslag. Dun indien nodig verder met extra melk.
+4. Laat het beslag 15 minuten rusten (helpt tegen klontjes).
+5. Smelt een klontje boter in een pannenkoekpan op middelhoog vuur.
+6. Giet 1 pollepel beslag erin en kantel de pan zodat de bodem bedekt is.
+7. Bak 2 minuten, draai, bak nog 1 minuut.
+8. Op een bord en warm houden onder een theedoek.
+
+## Tips
+- Spek of appel: eerst in de pan aanbakken, dán beslag eroverheen gieten.
+- Pan moet goed heet zijn maar niet rokend.`
+},
+{
+  id: "amerikaanse-pancakes", naam: "Amerikaanse pancakes", categorie: "pannenkoeken", emoji: "🥞",
+  tags: ["pannenkoek","amerikaans","dik","luchtig","ahornsiroop"],
+  beschrijving: "Dikke luchtige pancakes voor ontbijt of brunch.",
+  markdown: `# Amerikaanse pancakes
+
+**Tijd:** 25 min · **Oven:** geen · **Porties:** ~12 stuks
+
+## Ingrediënten
+- 250 g bloem
+- 2 el suiker
+- 2 tl bakpoeder
+- 1/2 tl zout
+- 2 eieren
+- 350 ml melk
+- 50 g gesmolten boter
+- 1 tl vanille-extract
+- Boter voor de pan
+
+## Bereiding
+1. Meng bloem, suiker, bakpoeder en zout.
+2. Klop in andere kom eieren, melk, boter en vanille.
+3. Combineer kort — klontjes mogen blijven!
+4. Verhit een koekenpan op middelhoog vuur, smelt een klein klontje boter.
+5. Schep een flinke eetlepel beslag per pancake in de pan.
+6. Zodra er luchtbelletjes aan de bovenkant verschijnen: omdraaien.
+7. Nog 1 minuut aan de andere kant.
+8. Stapel op een bord, serveer met ahornsiroop en vers fruit.
+
+## Tips
+- Niet te lang mengen = luchtig resultaat.
+- Lager vuur dan je denkt, anders verbrandt de buitenkant terwijl binnen nog rauw is.`
+},
+{
+  id: "poffertjes", naam: "Poffertjes", categorie: "pannenkoeken", emoji: "🥞",
+  tags: ["pannenkoek","poffertjes","boekweit","hollands","kermis"],
+  beschrijving: "Kleine luchtige Hollandse pannenkoekjes (met poffertjespan).",
+  markdown: `# Poffertjes
+
+**Tijd:** 1u (met rijstijd) · **Oven:** geen · **Porties:** ~40 poffertjes
+
+## Ingrediënten
+- 125 g bloem
+- 125 g boekweitmeel
+- 7 g instant gist
+- 1 el suiker
+- Snufje zout
+- 1 ei
+- 400 ml lauwe melk
+- Boter voor de pan
+- Poedersuiker
+
+## Bereiding
+1. Meng beide meelsoorten, gist, suiker en zout.
+2. Klop het ei met de helft van de melk erdoor.
+3. Voeg de rest van de melk langzaam toe tot een glad beslag.
+4. Laat 45 minuten rijzen onder een doek.
+5. Verhit een poffertjespan en vet elk kuiltje in met boter.
+6. Vul elk kuiltje voor 3/4 met beslag.
+7. Zodra het beslag bijna gaar is aan de bovenkant: met een vorkje omdraaien.
+8. Nog 1 minuut bakken.
+9. Serveer met poedersuiker en een klontje boter.
+
+## Tips
+- Zonder poffertjespan niet te doen — essentieel.
+- Beslag moet echt gerezen hebben, anders geen bolletjes.`
+},
+
+// ─── HARTIG ──────────────────────────────────────────
+{
+  id: "quiche-lorraine", naam: "Quiche Lorraine", categorie: "hartig", emoji: "🥧",
+  tags: ["hartig","quiche","frans","spek","ei","lunch"],
+  beschrijving: "Franse hartige taart met spek en roomei.",
+  markdown: `# Quiche Lorraine
+
+**Tijd:** 1u 15min · **Oven:** 180°C · **Porties:** 8 stukken
+
+## Ingrediënten
+Deeg:
+- 250 g bloem
+- 125 g koude boter in blokjes
+- 1 ei
+- Snufje zout
+- 2 el koud water
+
+Vulling:
+- 200 g spekblokjes
+- 1 ui, fijngesneden
+- 4 eieren
+- 300 ml slagroom
+- 150 ml melk
+- Zout, peper, nootmuskaat
+- 100 g geraspte Gruyère of belegen kaas
+
+## Bereiding
+1. Maak het deeg: kneed alles snel tot een bal. 30 min in de koelkast.
+2. Verwarm de oven voor op 180°C en vet een quichevorm van 26 cm in.
+3. Rol het deeg uit en bekleed de vorm. Prik met een vork gaatjes in de bodem.
+4. Leg bakpapier met blindbakvulling (bonen/rijst) erop en bak 15 min blind.
+5. Haal het papier weg, bak nog 5 min tot de bodem droog is.
+6. Bak ondertussen spek en ui goudbruin in een pan. Laat uitlekken.
+7. Klop eieren, slagroom en melk los. Kruid met zout, peper en nootmuskaat.
+8. Verdeel spek, ui en kaas over de bodem. Giet het eimengsel erover.
+9. Bak 35-40 minuten tot de vulling gestold is en lichtbruin.
+
+## Tips
+- Blind bakken is essentieel — anders wordt de bodem zompig.
+- Lauwwarm uit de vorm = makkelijker snijden.`
+},
+{
+  id: "worstenbroodjes", naam: "Worstenbroodjes", categorie: "hartig", emoji: "🌭",
+  tags: ["hartig","worst","brabants","gehakt","bladerdeeg"],
+  beschrijving: "Brabants klassieker: gehaktrol in bladerdeeg.",
+  markdown: `# Worstenbroodjes
+
+**Tijd:** 45 min · **Oven:** 200°C · **Porties:** 8 broodjes
+
+## Ingrediënten
+- 500 g half-om-half gehakt
+- 1 ei
+- 2 el paneermeel
+- 1 tl zout
+- 1/2 tl peper
+- 1 tl nootmuskaat
+- 1 ui, zeer fijn gesneden
+- 2 rollen vers roombladerdeeg uit de koeling (of 10 plakjes diepvries, ontdooid)
+- 1 ei voor insmeren
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Meng gehakt, ei, paneermeel, kruiden en ui.
+3. Snijd elke bladerdeegrol in 4 vierkanten (totaal 8).
+4. Vorm per stuk een worstje van gehakt (ongeveer 10 cm lang).
+5. Leg op het bladerdeeg en rol dicht. Druk de uiteinden goed aan.
+6. Leg met de naad onder op een met bakpapier beklede bakplaat.
+7. Bestrijk met losgeklopt ei.
+8. Bak 25-30 minuten goudbruin.
+
+## Tips
+- Gehakt mag niet te nat zijn — paneermeel vangt dat op.
+- Even laten afkoelen voor je ze eet: anders knapt het bladerdeeg uit elkaar.`
+},
+{
+  id: "kaasbroodjes", naam: "Kaasbroodjes", categorie: "hartig", emoji: "🧀",
+  tags: ["hartig","kaas","bladerdeeg","snel"],
+  beschrijving: "Vlugge hartige broodjes met bladerdeeg en belegen kaas.",
+  markdown: `# Kaasbroodjes
+
+**Tijd:** 30 min · **Oven:** 200°C · **Porties:** 8 broodjes
+
+## Ingrediënten
+- 10 plakjes bladerdeeg (diepvries, ontdooid)
+- 200 g belegen kaas, in blokjes of geraspt
+- 2 el crème fraîche of mosterd
+- Peper, nootmuskaat
+- 1 ei voor insmeren
+- Optioneel: sesamzaad
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Meng kaas met crème fraîche (of een likje mosterd), peper en nootmuskaat.
+3. Leg 2 plakjes bladerdeeg half over elkaar en druk aan tot grotere rechthoeken (8 stuks totaal).
+4. Schep kaasmengsel op de helft van elke rechthoek.
+5. Vouw dicht en druk de randen met een vork aan.
+6. Leg op bakpapier, bestrijk met ei en bestrooi met sesamzaad.
+7. Bak 15-18 minuten goudbruin.
+
+## Tips
+- Pittige mosterd geeft een fijne bite.
+- Blikjes tonijn of ham + prei werkt ook als vulling.`
+}
+
+];

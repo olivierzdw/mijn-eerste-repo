@@ -50,14 +50,22 @@ export default {
 
     let systemPrompt, userContent, maxTokens;
 
-    if (type === "schoolblad") {
-      const { vak, groep, aantal, onderwerp, moeilijkheid } = body;
-      if (!vak || !groep || !aantal) {
-        return jsonResp({ error: "Ontbrekende velden (vak, groep, aantal)" }, 400, origin);
+    if (type === "bakken-suggesties") {
+      const { zoek } = body;
+      if (!zoek || !String(zoek).trim()) {
+        return jsonResp({ error: "Ontbrekende zoekterm" }, 400, origin);
       }
-      systemPrompt = bouwSchoolSystemPrompt(vak, groep);
-      userContent = [{ type: "text", text: bouwSchoolUserPrompt({ vak, groep, aantal, onderwerp, moeilijkheid }) }];
-      maxTokens = Math.min(8192, Math.max(1024, Number(aantal) * 120));
+      systemPrompt = bouwBakkenSuggestiesSystem();
+      userContent = [{ type: "text", text: bouwBakkenSuggestiesUser(String(zoek).trim()) }];
+      maxTokens = 600;
+    } else if (type === "recept") {
+      const { naam, uitleg, zoek } = body;
+      if (!naam || !String(naam).trim()) {
+        return jsonResp({ error: "Ontbrekende naam" }, 400, origin);
+      }
+      systemPrompt = bouwReceptSystem();
+      userContent = [{ type: "text", text: bouwReceptUser({ naam: String(naam).trim(), uitleg: String(uitleg || "").trim(), zoek: String(zoek || "").trim() }) }];
+      maxTokens = 2000;
     } else {
       const { genre, leeftijd, hoofdpersonen, bijpersonen, onderwerp, bladzijdes, plaatjes } = body;
       if (!genre || !hoofdpersonen || !onderwerp || !bladzijdes) {
@@ -213,51 +221,66 @@ ${tekstPrompt}`,
   return content;
 }
 
-// ── Schoolbladen (basisschool oefenbladen) ─────────────────────────
+// ── Bakken (recepten) ─────────────────────────────────────────────
 
-function bouwSchoolSystemPrompt(vak, groep) {
-  const g = parseInt(groep, 10) || 5;
-  const leeftijd = g + 5; // groep 3 ≈ 8 jr, groep 8 ≈ 13 jr
-  return `Je bent een ervaren Nederlandse basisschool-leerkracht die oefenbladen maakt.
-Doelgroep: leerlingen van groep ${g} (ongeveer ${leeftijd} jaar oud).
-Vak: ${vak}.
+function bouwBakkenSuggestiesSystem() {
+  return `Je bent een ervaren Nederlandse bakker en banketbakker.
+Je stelt varianten voor op basis van wat de gebruiker zoekt.
 
 BELANGRIJK:
-- Taal en moeilijkheid moeten KLOPPEN met groep ${g}. Niet te makkelijk, niet te moeilijk.
-- Schrijf in correct, helder Nederlands. Geen Engels, geen jargon.
-- Formatteer het blad in Markdown:
-  - # bovenaan: titel van het werkblad
-  - Per oefening: genummerd (1., 2., 3., …) met de opgave direct erna
-  - Laat onder elke opgave VOLDOENDE ruimte open voor het antwoord (bij rekenen: '____'; bij schrijf-opgaven: lege regel of regels '__________')
-  - Helemaal onderaan ALTIJD een kopje "## Antwoorden" met alle antwoorden genummerd op dezelfde volgorde
-- Geef GEEN uitleg vooraf, GEEN introductie, GEEN "succes!". Alleen de titel, de genummerde oefeningen en de antwoorden.
-- Zorg dat de antwoorden écht kloppen. Reken je sommen stuk voor stuk na.`;
+- Antwoord ALLEEN in het Nederlands.
+- Geef 6 tot 8 concrete varianten die bij het zoekwoord passen (populaire én originele).
+- Formaat: één variant per regel, als "- Naam: korte uitleg (max 12 woorden)".
+- Alleen de lijst. Geen inleiding, geen slotzin, geen koppen, geen nummering, geen emoji's.
+- Namen zijn concreet (bv. "Citroencake met glazuur", niet "Cake 1").`;
 }
 
-function bouwSchoolUserPrompt({ vak, groep, aantal, onderwerp, moeilijkheid }) {
-  const regels = [];
-  regels.push(`Maak een oefenblad voor groep ${groep} over het vak "${vak}".`);
-  regels.push(`Aantal oefeningen: ${aantal}.`);
-  if (onderwerp && onderwerp.trim()) {
-    regels.push(`Specifiek onderwerp / focus: ${onderwerp.trim()}.`);
-  }
-  if (moeilijkheid && moeilijkheid !== "gemiddeld") {
-    regels.push(`Moeilijkheid: ${moeilijkheid}.`);
-  }
-  regels.push(``);
-  regels.push(`Formaat:`);
-  regels.push(`# <titel van het werkblad>`);
-  regels.push(``);
-  regels.push(`1. <eerste opgave>`);
-  regels.push(`   <evt. invulruimte>`);
-  regels.push(`2. <tweede opgave>`);
-  regels.push(`...`);
-  regels.push(``);
-  regels.push(`## Antwoorden`);
-  regels.push(`1. <antwoord 1>`);
-  regels.push(`2. <antwoord 2>`);
-  regels.push(`...`);
-  return regels.join("\n");
+function bouwBakkenSuggestiesUser(zoek) {
+  return `Zoekwoord: "${zoek}".
+
+Geef 6 tot 8 lekkere varianten die hierbij passen, als:
+- Naam: korte uitleg
+- Naam: korte uitleg
+...`;
+}
+
+function bouwReceptSystem() {
+  return `Je bent een ervaren Nederlandse bakker en recepten-auteur.
+Je schrijft duidelijke, bruikbare recepten voor thuisbakkers.
+
+BELANGRIJK:
+- Antwoord ALLEEN in het Nederlands.
+- Gebruik metrisch (gram, ml, °C) en gewone keukenmaten (el, tl).
+- Houd je aan dit markdown-formaat:
+  # <naam van het recept>
+
+  **Tijd:** <bereiding> · **Oven:** <°C> · **Porties:** <aantal>
+
+  ## Ingrediënten
+  - <hoeveelheid> <ingrediënt>
+  - ...
+
+  ## Bereiding
+  1. <stap>
+  2. <stap>
+  ...
+
+  ## Tips
+  - <tip>
+  - <tip>
+
+- Geen inleidend verhaal, geen nawoord. Alleen bovenstaand recept.
+- Realistische hoeveelheden en tijden. Reken je porties na.`;
+}
+
+function bouwReceptUser({ naam, uitleg, zoek }) {
+  const extras = [];
+  if (uitleg) extras.push(`Korte omschrijving: ${uitleg}`);
+  if (zoek && zoek.toLowerCase() !== naam.toLowerCase()) extras.push(`Gezocht via: "${zoek}"`);
+  return `Schrijf een recept voor: ${naam}.
+${extras.join("\n")}
+
+Houd je aan het voorgeschreven markdown-formaat (titel, meta-regel, Ingrediënten, Bereiding, Tips).`;
 }
 
 function jsonResp(obj, status, origin) {

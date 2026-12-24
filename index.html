@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Olliebet</title>
-  <link rel="stylesheet" href="style.css?v=54" />
+  <link rel="stylesheet" href="style.css?v=55" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
@@ -28,9 +28,9 @@
         <div class="app-tile-icoon">📖</div>
         <div class="app-tile-naam">AI Boekenschrijver</div>
       </button>
-      <button class="app-tile school" onclick="kiesApp('school')">
-        <div class="app-tile-icoon">✏️</div>
-        <div class="app-tile-naam">Schoolbladen</div>
+      <button class="app-tile bakken" onclick="kiesApp('bakken')">
+        <div class="app-tile-icoon">🍞</div>
+        <div class="app-tile-naam">Bakken</div>
       </button>
       <!-- VOETBAL-TEGEL — tijdelijk verborgen op verzoek.
            Om terug te zetten: verwijder deze comment-wrapper en pas het
@@ -155,19 +155,19 @@
     </div>
   </div>
 
-  <div id="school-app" class="hidden">
+  <div id="bakken-app" class="hidden">
     <button class="app-terug" onclick="terugNaarKeuze()">← Terug naar keuze</button>
-    <header class="school-header">
-      <h1>✏️ Schoolbladen</h1>
-      <p class="school-sub" id="school-sub">Maak je eigen oefenblad</p>
-      <div class="school-user hidden" id="school-user">
-        <span class="school-user-naam" id="school-user-naam"></span>
-        <button class="school-uitlog" onclick="doeBoekUitloggen(); toonSchoolSchermNaInloggen();">Uitloggen</button>
+    <header class="bakken-header">
+      <h1>🍞 Bakken</h1>
+      <p class="bakken-sub" id="bakken-sub">Maak je eigen recept</p>
+      <div class="bakken-user hidden" id="bakken-user">
+        <span class="bakken-user-naam" id="bakken-user-naam"></span>
+        <button class="bakken-uitlog" onclick="doeBoekUitloggen(); toonBakkenSchermNaInloggen();">Uitloggen</button>
       </div>
     </header>
-    <main class="school-main">
-      <div class="school-auth" id="school-auth"></div>
-      <div class="school-inhoud hidden" id="school-inhoud"></div>
+    <main class="bakken-main">
+      <div class="bakken-auth" id="bakken-auth"></div>
+      <div class="bakken-inhoud hidden" id="bakken-inhoud"></div>
     </main>
   </div>
 
@@ -195,6 +195,7 @@
     </main>
   </div>
 
-  <script src="script.js?v=64"></script>
+  <script src="data/bakken-recepten.js?v=1"></script>
+  <script src="script.js?v=66"></script>
 </body>
 </html>
