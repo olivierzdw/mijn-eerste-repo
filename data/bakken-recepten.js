@@ -1613,30 +1613,30 @@ Cake:
 {
   id: "yoghurtcake", naam: "Yoghurtcake", categorie: "cake", emoji: "🧁",
   tags: ["cake","yoghurt","frans","eenvoudig","basis"],
-  beschrijving: "Franse yoghurtcake — maten met één potje yoghurt.",
+  beschrijving: "Franse yoghurtcake — simpel en altijd goed.",
   markdown: `# Yoghurtcake (gâteau au yaourt)
 
 **Tijd:** 1u · **Oven:** 175°C · **Porties:** 10 plakken
 
 ## Ingrediënten
-- 1 potje volle yoghurt (150 g; het potje = je maatbeker)
-- 2 potjes suiker
-- 3 potjes bloem
-- 1/2 potje zonnebloemolie
+- 150 g volle yoghurt
+- 200 g suiker
+- 240 g bloem
+- 75 ml zonnebloemolie
 - 1 tl bakpoeder
 - 3 eieren
 - 1 tl vanille-extract
 - Rasp van 1 citroen (optioneel)
 
 ## Bereiding
-1. Verwarm de oven voor op 175°C.
-2. Giet yoghurt in een kom, bewaar het lege potje als maat.
+1. Verwarm de oven voor op 175°C en vet een cakeblik in.
+2. Doe yoghurt in een kom.
 3. Voeg suiker, bloem, olie, bakpoeder, eieren, vanille en citroenrasp toe.
 4. Klop tot glad beslag.
-5. In cakeblik, bak 40-45 min.
+5. Schep in cakeblik en bak 40-45 min.
 
 ## Tips
-- Franse kinderen leren bakken met dit recept — alles wordt in hetzelfde potje gemeten.`
+- Franse kinderen leren bakken met dit recept — eenvoudig en altijd gelukt.`
 },
 {
   id: "courgettecake", naam: "Courgettecake", categorie: "cake", emoji: "🥒",
@@ -4156,6 +4156,296 @@ Afwerking:
 - Weinig gist + lange rijs = diepere smaak en beter verteerbaar.
 - Niet uitrollen met deegroller — dat perst de lucht eruit.
 - Bakken op pizzasteen of omgekeerde hete bakplaat = beste bodem.`
-}
+},
+{
+  id: "wentelteefjes", naam: "Wentelteefjes", categorie: "dessert", emoji: "🍞",
+  tags: ["dessert","wentelteefjes","hollands","oudbrood","klassiek","ontbijt"],
+  beschrijving: "Hollands dessert van oud brood in ei en melk — perfect om restjes op te maken.",
+  markdown: `# Wentelteefjes
 
+**Tijd:** 20 min · **Oven:** geen · **Porties:** 4
+
+## Ingrediënten
+- 8 plakken wit brood (van gisteren)
+- 3 eieren
+- 250 ml melk
+- 50 g suiker
+- 1 tl kaneel
+- 1 tl vanille-extract
+- 25 g boter
+- Kaneelsuiker voor afwerken (50 g suiker + 1 tl kaneel)
+
+## Bereiding
+1. Klop eieren, melk, suiker, kaneel en vanille in een platte schaal.
+2. Dip elke boterham 10 seconden per kant in het mengsel.
+3. Verhit 25 g boter in een koekenpan op middelhoog vuur.
+4. Bak elke boterham 2 minuten per kant goudbruin.
+5. Wentel direct in de kaneelsuiker.
+
+## Tips
+- Oud brood werkt het best — vers brood zuigt te veel vocht op en wordt papperig.
+- Lekker met appelmoes of vers fruit.`
+},
+{
+  id: "apfelstrudel", naam: "Apfelstrudel", categorie: "taart", emoji: "🍎",
+  tags: ["taart","oostenrijks","appel","filodeeg","strudel","klassiek","winter"],
+  beschrijving: "Oostenrijkse klassieker: dun deeg gevuld met appel, rozijnen en kaneel.",
+  markdown: `# Apfelstrudel
+
+**Tijd:** 1u 15min · **Oven:** 190°C · **Porties:** 8 stukken
+
+## Ingrediënten
+- 1 pak filodeeg (10 vellen) — of klassiek strudeldeeg
+- 1 kg appels (Boskoop of Elstar)
+- 100 g rozijnen (30 min in warm water geweekt, uitgelekt)
+- 75 g suiker
+- 50 g bruine basterdsuiker
+- 2 tl kaneel
+- 50 g geraspte amandelen
+- 75 g paneermeel
+- Rasp van 1 citroen
+- 100 g gesmolten boter
+- Poedersuiker voor afwerken
+
+## Bereiding
+1. Verwarm de oven voor op 190°C.
+2. Schil appels en snijd in blokjes. Meng met rozijnen, suikers, kaneel, amandelen en citroenrasp.
+3. Rooster paneermeel kort in 25 g boter in een pan.
+4. Leg 2 vellen filodeeg op een vochtige doek. Kwast met gesmolten boter. Herhaal — 10 vellen totaal, elk met boter.
+5. Strooi geroosterd paneermeel over de onderste 1/3.
+6. Verdeel appelmengsel erop.
+7. Rol strak op met behulp van de doek.
+8. Leg met naad onder op bakpapier. Bestrijk met rest van de boter.
+9. Bak 35-40 minuten goudbruin.
+10. Bestuif met poedersuiker.
+
+## Tips
+- Paneermeel vangt het appelsap op — essentieel.
+- Lekker met vanille-ijs of slagroom.`
+},
+{
+  id: "pindakaas-koekjes-chocolade", naam: "Pindakaas-chocolade koekjes", categorie: "koekjes", emoji: "🥜",
+  tags: ["koekjes","pindakaas","chocolade","amerikaans"],
+  beschrijving: "Pindakaaskoekjes met stukjes chocolade erdoor.",
+  markdown: `# Pindakaas-chocolade koekjes
+
+**Tijd:** 30 min · **Oven:** 175°C · **Porties:** 18 koekjes
+
+## Ingrediënten
+- 200 g pindakaas
+- 150 g bruine basterdsuiker
+- 1 ei
+- 1 tl vanille-extract
+- 100 g bloem
+- 1/2 tl bakpoeder
+- 1/4 tl zout
+- 150 g pure chocolade in stukjes
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Meng pindakaas, suiker, ei en vanille.
+3. Spatel bloem, bakpoeder en zout erdoor.
+4. Meng chocoladestukjes erdoor.
+5. Rol bolletjes (1 el) en leg op bakpapier.
+6. Druk licht plat met een vork (kruispatroon).
+7. Bak 10-12 minuten.
+
+## Tips
+- Haal iets te vroeg uit de oven — ze zetten door tijdens afkoelen.`
+},
+{
+  id: "chocolade-brownies-fudgy", naam: "Fudgy chocoladebrownies", categorie: "taart", emoji: "🍫",
+  tags: ["brownies","chocolade","fudgy","amerikaans","smeuïg"],
+  beschrijving: "Extra smeuïge brownies met veel chocolade.",
+  markdown: `# Fudgy chocoladebrownies
+
+**Tijd:** 45 min · **Oven:** 170°C · **Porties:** 16 stukken
+
+## Ingrediënten
+- 250 g pure chocolade (70%)
+- 200 g roomboter
+- 250 g suiker
+- 3 eieren
+- 1 tl vanille-extract
+- 100 g bloem
+- 25 g cacaopoeder
+- Snufje zout
+- 100 g pure chocolade in brokken (extra)
+
+## Bereiding
+1. Verwarm de oven voor op 170°C. Bekleed een vierkante vorm (23x23 cm) met bakpapier.
+2. Smelt 250 g chocolade met boter au bain-marie.
+3. Klop suiker en eieren 3 min luchtig.
+4. Roer de gesmolten chocolade en vanille erdoor.
+5. Spatel bloem, cacao en zout erdoor.
+6. Meng de extra chocoladebrokken erdoor.
+7. Giet in de vorm.
+8. Bak 25-28 minuten. Satéprikker moet met kruimels eruit komen, NIET schoon.
+9. Volledig laten afkoelen.
+
+## Tips
+- Niet overbakken! Fudgy = iets onderbakken midden.
+- Nacht laten rusten = beste resultaat.`
+},
+{
+  id: "red-velvet-cake", naam: "Red velvet cake", categorie: "cake", emoji: "❤️",
+  tags: ["cake","red-velvet","chocolade","amerikaans","roomkaas","verjaardag"],
+  beschrijving: "Rode fluweelzachte cake met roomkaas-glazuur.",
+  markdown: `# Red velvet cake
+
+**Tijd:** 1u 30min · **Oven:** 175°C · **Porties:** 12 stukken
+
+## Ingrediënten
+Cake:
+- 300 g bloem
+- 30 g cacaopoeder
+- 1 tl bakpoeder
+- 1 tl bakingsoda
+- 1 tl zout
+- 200 g zachte boter
+- 300 g suiker
+- 3 eieren
+- 250 ml karnemelk
+- 1 el witte wijnazijn
+- 2 tl vanille-extract
+- Rode voedingskleurstof (gel)
+
+Roomkaas-glazuur:
+- 400 g koude roomkaas
+- 150 g zachte boter
+- 300 g poedersuiker
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Vet 2 ronde vormen van 22 cm in.
+2. Zeef bloem, cacao, bakpoeder, bakingsoda en zout.
+3. Klop boter en suiker romig. Voeg eieren toe.
+4. Meng karnemelk, azijn, vanille en kleurstof.
+5. Spatel afwisselend droog en nat erdoor.
+6. Verdeel over 2 vormen. Bak 30-35 minuten.
+7. Volledig laten afkoelen.
+8. Glazuur: klop boter, poedersuiker en vanille romig. Voeg roomkaas toe en klop kort.
+9. Smeer tussen beide bodems en erbovenop.
+
+## Tips
+- Gel-kleurstof geeft diepste rood. Vloeibaar kan ook maar meer nodig.
+- Roomkaas koud houden tot gebruik voor stevig glazuur.`
+},
+{
+  id: "limburgse-vlaai", naam: "Limburgse kersenvlaai", categorie: "taart", emoji: "🍒",
+  tags: ["vlaai","limburgs","kers","hollands","klassiek","gistdeeg"],
+  beschrijving: "Limburgse kersenvlaai met gistdeeg en kersen.",
+  markdown: `# Limburgse kersenvlaai
+
+**Tijd:** 2u · **Oven:** 200°C · **Porties:** 10 stukken
+
+## Ingrediënten
+Deeg:
+- 300 g tarwebloem
+- 7 g instant gist
+- 50 g suiker
+- 1/2 tl zout
+- 150 ml lauwe melk
+- 1 ei
+- 50 g zachte boter
+
+Vulling:
+- 700 g ontpitte kersen (uit pot, uitgelekt — bewaar 200 ml sap)
+- 200 ml kersensap
+- 40 g maïzena
+- 50 g suiker
+- 1 tl kaneel
+
+## Bereiding
+1. Meng bloem, gist, suiker en zout.
+2. Voeg melk, ei en boter toe. Kneed 10 min.
+3. Laat 1 uur rijzen.
+4. Verwarm de oven voor op 200°C. Vet een vlaaivorm (28 cm) in.
+5. Vulling: meng kersensap, maïzena, suiker en kaneel in een pan. Breng aan de kook onder roeren tot dik.
+6. Haal van het vuur, meng kersen erdoor. Laat afkoelen.
+7. Rol deeg uit en bekleed de vorm (bodem en randen).
+8. Vul met kersenmengsel.
+9. Rol rest van het deeg uit en snijd in repen. Leg in ruitpatroon over de vulling.
+10. Bak 25-30 minuten goudbruin.
+
+## Tips
+- Ook lekker met abrikozen, pruimen of appels.
+- Rijzen niet overslaan — vlaaideeg hoort licht te zijn.`
+},
+{
+  id: "bananenmuffins-chocolade", naam: "Banaan-chocolademuffins", categorie: "muffins", emoji: "🍌",
+  tags: ["muffins","banaan","chocolade","ontbijt","rijpe-bananen"],
+  beschrijving: "Zachte muffins met rijpe banaan en chocoladestukjes.",
+  markdown: `# Banaan-chocolademuffins
+
+**Tijd:** 35 min · **Oven:** 180°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 3 rijpe bananen
+- 100 g bruine basterdsuiker
+- 1 ei
+- 80 ml zonnebloemolie
+- 100 ml melk
+- 250 g bloem
+- 2 tl bakpoeder
+- 1 tl kaneel
+- Snufje zout
+- 150 g chocoladestukjes
+
+## Bereiding
+1. Verwarm de oven voor op 180°C.
+2. Prak bananen. Meng met suiker, ei, olie en melk.
+3. Combineer bloem, bakpoeder, kaneel en zout.
+4. Spatel bij het natte, kort mengen.
+5. Chocolade erdoor.
+6. Verdeel over 12 muffinvormpjes.
+7. Bak 20-22 minuten.
+
+## Tips
+- Hoe rijper de banaan, hoe zoeter.
+- Walnoten ook lekker erbij.`
+},
+{
+  id: "frangipane-taart", naam: "Peren-frangipane taart", categorie: "taart", emoji: "🍐",
+  tags: ["taart","peer","frangipane","amandel","frans","elegant"],
+  beschrijving: "Franse taart met peren op amandelcrème.",
+  markdown: `# Peren-frangipane taart
+
+**Tijd:** 1u 30min · **Oven:** 180°C · **Porties:** 10 stukken
+
+## Ingrediënten
+Deeg:
+- 250 g bloem
+- 125 g koude boter
+- 75 g suiker
+- 1 ei
+- Snufje zout
+
+Frangipane:
+- 150 g zachte boter
+- 150 g suiker
+- 3 eieren
+- 150 g amandelmeel
+- 30 g bloem
+- 1 tl vanille-extract
+
+Topping:
+- 4 peren (Conference of Doyenné)
+- 2 el abrikozenjam (voor glans)
+
+## Bereiding
+1. Kneed deeg. 30 min koelen.
+2. Verwarm de oven voor op 180°C. Vet een taartvorm (26 cm) in.
+3. Rol deeg uit, bekleed de vorm. Prik met vork.
+4. Frangipane: klop boter en suiker. Voeg eieren toe. Spatel amandelmeel, bloem en vanille erdoor.
+5. Smeer op de bodem.
+6. Schil peren, halveer en verwijder klokhuis. Snijd insnijdingen in de bolle kant (voor sier).
+7. Leg peren op de frangipane.
+8. Bak 35-40 minuten.
+9. Verwarm jam, kwast over de lauwe taart voor glans.
+
+## Tips
+- Perenhelften uit blik werken ook (uitlekken!).
+- Variatie: pruimen, abrikozen of appels.`
+}
 ];
