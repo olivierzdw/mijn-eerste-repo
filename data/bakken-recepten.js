@@ -1216,6 +1216,222 @@ Topping:
 - Blijft 3 dagen vers in een trommel; invriezen kan ook.`
 },
 
+{
+  id: "ananascake", naam: "Ananascake (upside-down)", categorie: "cake", emoji: "🍍",
+  tags: ["cake","ananas","upside-down","tropisch","karamel"],
+  beschrijving: "Omgekeerde cake met karamel en ananasringen.",
+  markdown: `# Ananascake (upside-down)
+
+**Tijd:** 1u 15min · **Oven:** 175°C · **Porties:** 10 plakken
+
+## Ingrediënten
+Karamel-bodem:
+- 100 g roomboter
+- 150 g bruine basterdsuiker
+- 1 blik ananasschijven (uitgelekt)
+- 8 maraschinokersen (optioneel)
+
+Cake:
+- 200 g zachte boter
+- 200 g suiker
+- 4 eieren
+- 200 g zelfrijzend bakmeel
+- 1 tl vanille-extract
+- 3 el ananassap (uit het blik)
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Vet een ronde vorm (24 cm) in.
+2. Smelt boter en bruine suiker in een pan tot een gladde karamel.
+3. Giet in de bodem van de vorm en verdeel de ananasschijven en kersen erop.
+4. Klop boter en suiker luchtig. Voeg eieren één voor één toe.
+5. Spatel bakmeel, vanille en ananassap erdoor.
+6. Verdeel beslag over de ananas.
+7. Bak 40-45 minuten.
+8. Laat 10 min staan, keer dan om op een schaal.
+
+## Tips
+- Keer de cake om als hij nog warm is — anders plakt de karamel in de vorm.`
+},
+{
+  id: "kokoscake", naam: "Kokoscake", categorie: "cake", emoji: "🥥",
+  tags: ["cake","kokos","tropisch"],
+  beschrijving: "Vochtige cake met geraspte kokos.",
+  markdown: `# Kokoscake
+
+**Tijd:** 1u · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 200 g zachte boter
+- 200 g suiker
+- 4 eieren
+- 200 g zelfrijzend bakmeel
+- 100 g kokosrasp
+- 100 ml kokosmelk
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 170°C en vet een cakeblik in.
+2. Klop boter en suiker luchtig. Voeg eieren één voor één toe.
+3. Spatel bakmeel, kokosrasp, kokosmelk en vanille erdoor.
+4. Schep in het blik en bak 45-50 minuten.
+
+## Tips
+- Bestrooi warm met kokosrasp of besmeer met een dun laagje glazuur van limoensap.`
+},
+{
+  id: "gembercake", naam: "Gembercake", categorie: "cake", emoji: "🫚",
+  tags: ["cake","gember","pittig","winter","engelse"],
+  beschrijving: "Engelse gembercake met stembeetgember en melasse.",
+  markdown: `# Gembercake
+
+**Tijd:** 1u 10min · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 200 g zachte boter
+- 150 g bruine basterdsuiker
+- 100 g schenkstroop (of melasse)
+- 3 eieren
+- 250 g zelfrijzend bakmeel
+- 2 tl gemberpoeder
+- 1 tl kaneel
+- 100 g stem-beet-gember in blokjes
+- 100 ml melk
+
+## Bereiding
+1. Verwarm de oven voor op 170°C.
+2. Klop boter, suiker en stroop romig.
+3. Voeg eieren toe.
+4. Meng bakmeel, gember en kaneel.
+5. Spatel afwisselend bloemmengsel en melk erdoor.
+6. Meng gemberblokjes erdoor.
+7. In cakeblik, bak 50-55 min.
+
+## Tips
+- Verse gember raspt er ook heerlijk doorheen (1 el) voor extra pit.`
+},
+{
+  id: "honingcake", naam: "Honingcake", categorie: "cake", emoji: "🍯",
+  tags: ["cake","honing","klassiek","warm"],
+  beschrijving: "Zoete cake met honing en kaneel.",
+  markdown: `# Honingcake
+
+**Tijd:** 1u · **Oven:** 170°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 200 g bloem
+- 1 tl bakpoeder
+- 1 tl kaneel
+- 1/2 tl gemberpoeder
+- Snufje zout
+- 150 g zachte boter
+- 100 g bruine basterdsuiker
+- 150 g honing
+- 2 eieren
+- 100 ml melk
+
+## Bereiding
+1. Verwarm de oven voor op 170°C.
+2. Meng bloem, bakpoeder, kaneel, gember en zout.
+3. Klop boter, suiker en honing romig.
+4. Voeg eieren erdoor.
+5. Spatel bloemmengsel en melk afwisselend erdoor.
+6. In cakeblik, bak 45-50 min.
+
+## Tips
+- Smeer 1 el extra honing op de warme cake voor glans.`
+},
+{
+  id: "yoghurtcake", naam: "Yoghurtcake", categorie: "cake", emoji: "🧁",
+  tags: ["cake","yoghurt","frans","eenvoudig","basis"],
+  beschrijving: "Franse yoghurtcake — maten met één potje yoghurt.",
+  markdown: `# Yoghurtcake (gâteau au yaourt)
+
+**Tijd:** 1u · **Oven:** 175°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 1 potje volle yoghurt (150 g; het potje = je maatbeker)
+- 2 potjes suiker
+- 3 potjes bloem
+- 1/2 potje zonnebloemolie
+- 1 tl bakpoeder
+- 3 eieren
+- 1 tl vanille-extract
+- Rasp van 1 citroen (optioneel)
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Giet yoghurt in een kom, bewaar het lege potje als maat.
+3. Voeg suiker, bloem, olie, bakpoeder, eieren, vanille en citroenrasp toe.
+4. Klop tot glad beslag.
+5. In cakeblik, bak 40-45 min.
+
+## Tips
+- Franse kinderen leren bakken met dit recept — alles wordt in hetzelfde potje gemeten.`
+},
+{
+  id: "courgettecake", naam: "Courgettecake", categorie: "cake", emoji: "🥒",
+  tags: ["cake","courgette","groente","kaneel","vochtig"],
+  beschrijving: "Zoete cake met geraspte courgette — vochtig en luchtig.",
+  markdown: `# Courgettecake
+
+**Tijd:** 1u 10min · **Oven:** 175°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 2 middelgrote courgettes (ongeveer 300 g geraspt)
+- 250 g bloem
+- 2 tl bakpoeder
+- 2 tl kaneel
+- 1/2 tl zout
+- 3 eieren
+- 200 g suiker
+- 200 ml zonnebloemolie
+- 1 tl vanille-extract
+- Optioneel: 75 g walnoten
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Rasp de courgette grof. Knijp overtollig vocht eruit.
+3. Meng bloem, bakpoeder, kaneel en zout.
+4. Klop eieren, suiker, olie en vanille.
+5. Spatel bloemmengsel erdoor, dan courgette (en walnoten).
+6. In cakeblik, bak 50-55 min.
+
+## Tips
+- Courgette maakt de cake vochtig; de smaak merk je niet.
+- Blijft dagen zacht in een trommel.`
+},
+{
+  id: "pompoencake", naam: "Pompoencake", categorie: "cake", emoji: "🎃",
+  tags: ["cake","pompoen","herfst","halloween","kaneel"],
+  beschrijving: "Herfstachtige cake met pompoen en warme kruiden.",
+  markdown: `# Pompoencake
+
+**Tijd:** 1u 15min · **Oven:** 175°C · **Porties:** 10 plakken
+
+## Ingrediënten
+- 400 g pompoenpuree (gekookt en geprakt, of uit blik)
+- 250 g bloem
+- 2 tl bakpoeder
+- 2 tl pompoen-spice (kaneel, gember, nootmuskaat, kruidnagel)
+- 1/2 tl zout
+- 3 eieren
+- 200 g bruine basterdsuiker
+- 150 ml zonnebloemolie
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Meng bloem, bakpoeder, kruiden en zout.
+3. Klop eieren, suiker, olie en vanille.
+4. Roer pompoenpuree erdoor.
+5. Spatel bloemmengsel erdoor.
+6. In cakeblik, bak 55-60 min.
+
+## Tips
+- Verse pompoen: in de oven roosteren (30 min op 200°C), vel verwijderen, prakken.
+- Lekker met roomkaas-glazuur.`
+},
+
 // ─── TAART ───────────────────────────────────────────
 {
   id: "appeltaart", naam: "Hollandse appeltaart", categorie: "taart", emoji: "🥧",
@@ -1537,6 +1753,149 @@ Glazuur:
 - Banketbakkersroom moet echt koud en stevig zijn voor je stapelt.
 - Spuitzak gebruiken = nettere afwerking.
 - Oranje glazuur op Koningsdag!`
+},
+
+{
+  id: "pavlova", naam: "Pavlova met rood fruit", categorie: "taart", emoji: "☁️",
+  tags: ["taart","pavlova","meringue","slagroom","fruit","glutenvrij","zomer","kerst"],
+  beschrijving: "Luchtige meringue-bodem met slagroom en vers fruit.",
+  markdown: `# Pavlova met rood fruit
+
+**Tijd:** 2u (+ 1 nacht oven uit) · **Oven:** 120°C · **Porties:** 8 stukken
+
+## Ingrediënten
+Meringue:
+- 4 eiwitten (kamertemperatuur)
+- 200 g witte kristalsuiker
+- 1 tl maïzena
+- 1 tl witte wijnazijn
+- 1 tl vanille-extract
+
+Topping:
+- 300 ml slagroom
+- 2 el poedersuiker
+- 1 tl vanille-extract
+- 300 g rood fruit (aardbei, framboos, bosbes)
+
+## Bereiding
+1. Verwarm de oven voor op 120°C. Bekleed een bakplaat met bakpapier.
+2. Klop eiwitten schuimig. Voeg beetje bij beetje de suiker toe tot heel glanzend en stijf.
+3. Zeef maïzena erboven, voeg azijn en vanille toe. Spatel kort.
+4. Spuit of schep een cirkel van 22 cm met opstaande randen.
+5. Bak 1 uur 15 min. Zet oven uit en laat 's nachts afkoelen in de oven.
+6. Topping: klop slagroom met poedersuiker en vanille stijf.
+7. Schep op de pavlova en versier met fruit.
+
+## Tips
+- Niet bijvullen met vulling eerder dan 1 uur voor serveren — meringue wordt anders zacht.
+- In de winter met granaatappelpitjes en vijgen = kerstversie.`
+},
+{
+  id: "tarte-tatin", naam: "Tarte Tatin", categorie: "taart", emoji: "🍎",
+  tags: ["taart","frans","appel","karamel","upside-down"],
+  beschrijving: "Franse omgekeerde appeltaart met karamel.",
+  markdown: `# Tarte Tatin
+
+**Tijd:** 1u · **Oven:** 200°C · **Porties:** 8 stukken
+
+## Ingrediënten
+- 8 stevige appels (Elstar of Boskoop)
+- 150 g suiker
+- 100 g boter
+- 1 rol vers bladerdeeg (of 6 plakjes diepvries, ontdooid en aan elkaar gerold)
+- Snufje kaneel
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Schil appels, snijd in kwarten, haal klokhuis eruit.
+3. Smelt suiker in een ovenvaste pan (24 cm) tot karamel.
+4. Voeg boter toe en roer glad.
+5. Leg appelkwarten dicht opeen in de karamel. Bak 10 min op middelhoog vuur.
+6. Haal van het vuur. Leg het bladerdeeg erover en duw de randen naar binnen.
+7. Prik gaatjes in het deeg met een vork.
+8. Bak 25-30 minuten goudbruin.
+9. Laat 5 min staan, keer dan om op een schaal.
+
+## Tips
+- Appels mogen veel vocht verliezen; dat gaat in de karamel.
+- Lekker met vanille-ijs of crème fraîche.`
+},
+{
+  id: "frambozentaart", naam: "Frambozentaart", categorie: "taart", emoji: "🍓",
+  tags: ["taart","framboos","banketbakkersroom","vochtig","zomer"],
+  beschrijving: "Zandbodem met banketbakkersroom en frambozen.",
+  markdown: `# Frambozentaart
+
+**Tijd:** 1u 30min · **Oven:** 180°C · **Porties:** 10 stukken
+
+## Ingrediënten
+Bodem:
+- 250 g bloem
+- 125 g koude boter
+- 100 g suiker
+- 1 ei
+- Snufje zout
+
+Banketbakkersroom:
+- 500 ml melk
+- 1 vanillestokje
+- 4 eidooiers
+- 100 g suiker
+- 40 g maïzena
+
+Topping:
+- 500 g verse frambozen
+- 2 el frambozenjam
+
+## Bereiding
+1. Kneed bodemingrediënten tot een deegbal. 30 min koelen.
+2. Verwarm de oven voor op 180°C. Vet een taartvorm (26 cm) in.
+3. Rol deeg uit, bekleed de vorm. Prik met vork gaatjes.
+4. Blind bakken: bakpapier + bonen, 15 min.
+5. Verwijder bonen, bak nog 10 min tot goudbruin. Laat afkoelen.
+6. Banketbakkersroom: breng melk met vanille aan de kook. Klop dooiers, suiker en maïzena. Giet langzaam melk erbij. Terug in pan, dik laten worden onder roeren. Volledig koelen.
+7. Smeer banketbakkersroom op de bodem.
+8. Verdeel frambozen cirkelvormig erover.
+9. Verwarm de jam en kwast over de frambozen voor glans.
+
+## Tips
+- Banketbakkersroom moet echt koud en stevig zijn voor je smeert.`
+},
+{
+  id: "monchoutaart", naam: "Monchoutaart", categorie: "taart", emoji: "🧁",
+  tags: ["taart","monchou","roomkaas","kerst","geen-oven","hollands"],
+  beschrijving: "Hollandse klassieker zonder oven: bastognebodem, roomkaas en fruit.",
+  markdown: `# Monchoutaart
+
+**Tijd:** 30 min (+ 4u koelen) · **Oven:** geen · **Porties:** 10 stukken
+
+## Ingrediënten
+Bodem:
+- 250 g bastognekoeken
+- 100 g gesmolten boter
+
+Vulling:
+- 400 g roomkaas (MonChou of Philadelphia)
+- 200 ml slagroom
+- 100 g poedersuiker
+- 1 tl vanille-extract
+
+Topping:
+- 1 blikje kersen op siroop (of verse aardbeien)
+- 2 el maïzena (met 2 el kersensap)
+
+## Bereiding
+1. Verkruimel de bastognekoeken en meng met gesmolten boter.
+2. Druk stevig in een springvorm (24 cm). 30 min in de koelkast.
+3. Klop slagroom met poedersuiker en vanille stijf.
+4. Klop roomkaas los en spatel erdoor.
+5. Smeer op de bodem en strijk glad.
+6. Giet kersensap in een pan, kook met maïzena tot dik. Laat afkoelen. Meng de kersen erdoor.
+7. Giet over de taart en laat minstens 4 uur opstijven.
+
+## Tips
+- Varianten: met mango, met aardbeien, met passievrucht.
+- Op kerstavond: granaatappelpitjes + munt bovenop.`
 },
 
 // ─── MUFFINS ─────────────────────────────────────────
@@ -1954,6 +2313,441 @@ Vulling:
 ## Tips
 - Pittige mosterd geeft een fijne bite.
 - Blikjes tonijn, zalmsnippers of spinazie + prei werkt ook als vulling.`
+},
+
+// ─── KERST DINER ─────────────────────────────────────
+// Pescetarische aanraders voor een gezellig kerstdiner.
+{
+  id: "zalm-in-bladerdeeg", naam: "Zalm in bladerdeeg (saumon en croûte)", categorie: "kerst", emoji: "🎄",
+  tags: ["kerst","diner","zalm","vis","bladerdeeg","feestelijk","hoofdgerecht","pescetarisch"],
+  beschrijving: "Hele zalmfilet in bladerdeeg — het pescetarische kerstklassieker.",
+  markdown: `# Zalm in bladerdeeg (saumon en croûte)
+
+**Tijd:** 1u · **Oven:** 200°C · **Porties:** 6
+
+## Ingrediënten
+- 1 hele zalmfilet zonder vel (600-800 g)
+- 200 g spinazieblad
+- 1 teen knoflook
+- 150 g roomkaas
+- 1 el dille, fijngehakt
+- Rasp van 1 citroen
+- Zout en peper
+- 2 rollen vers bladerdeeg (of 10 plakjes diepvries, aan elkaar gerold)
+- 1 ei voor insmeren
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Smoor de spinazie met knoflook kort in een pan tot geslonken. Laat afkoelen en knijp vocht eruit.
+3. Meng roomkaas, dille, citroenrasp, zout en peper.
+4. Rol bladerdeeg uit tot een rechthoek groter dan de zalm.
+5. Verdeel spinazie als bedje op het midden van het deeg.
+6. Leg de zalm erop. Smeer roomkaasmengsel over de zalm.
+7. Vouw het bladerdeeg strak dicht. Keer om zodat de naad onder zit.
+8. Bestrijk met ei. Maak eventueel diagonale sneetjes bovenop voor sier.
+9. Bak 30-35 minuten tot goudbruin.
+10. Laat 5 min rusten, snijd in dikke plakken.
+
+## Tips
+- Niet overbakken — zalm moet net doorgegaard zijn (54°C kern).
+- Lekker met hollandaisesaus en gebakken krieltjes.`
+},
+{
+  id: "camembert-bladerdeeg", naam: "Camembert in bladerdeeg", categorie: "kerst", emoji: "🧀",
+  tags: ["kerst","diner","kaas","camembert","brie","bladerdeeg","voorgerecht"],
+  beschrijving: "Hele camembert in bladerdeeg — knapperige buitenkant, smeltende kaas.",
+  markdown: `# Camembert in bladerdeeg
+
+**Tijd:** 40 min · **Oven:** 200°C · **Porties:** 4-6 (voorgerecht)
+
+## Ingrediënten
+- 1 hele camembert of brie (250 g)
+- 2 rollen vers bladerdeeg (of 6 plakjes diepvries)
+- 2 el vijgenjam (of cranberryconfit)
+- 1 tl verse tijm
+- 25 g walnoten, grof gehakt
+- 1 ei voor insmeren
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Rol het bladerdeeg uit tot een cirkel groter dan de camembert.
+3. Leg de camembert in het midden. Smeer jam bovenop. Strooi tijm en walnoten.
+4. Vouw het deeg strak om de kaas. Keer om.
+5. Leg op bakpapier, bestrijk met ei.
+6. Bak 20-25 minuten tot goudbruin.
+7. Laat 5 min rusten. Snijd open — kaas loopt eruit.
+
+## Tips
+- Serveer met stokbroodjes, druiven en vijgen als deelgerecht.
+- Honing in plaats van jam werkt ook heerlijk.`
+},
+{
+  id: "spanakopita", naam: "Spanakopita (spinazie-feta filotaart)", categorie: "kerst", emoji: "🌿",
+  tags: ["kerst","diner","grieks","spinazie","feta","filodeeg","vegetarisch","hoofdgerecht"],
+  beschrijving: "Griekse filotaart met spinazie en feta — feestelijke vegetarische optie.",
+  markdown: `# Spanakopita (spinazie-feta filotaart)
+
+**Tijd:** 1u · **Oven:** 180°C · **Porties:** 8 stukken
+
+## Ingrediënten
+- 500 g diepvriesspinazie (ontdooid en uitgeknepen)
+- 300 g feta, verkruimeld
+- 1 ui, fijngesneden
+- 2 tenen knoflook
+- 3 eieren
+- 1 tl nootmuskaat
+- 1 el verse dille
+- 1 el verse munt
+- Zout en peper
+- 1 pak filodeeg (ongeveer 10 vellen)
+- 150 g gesmolten boter
+
+## Bereiding
+1. Verwarm de oven voor op 180°C. Vet een ovenschaal (25x30 cm) in.
+2. Fruit ui en knoflook glazig.
+3. Meng met spinazie, feta, eieren en kruiden.
+4. Leg 5 vellen filodeeg in de schaal, bestrijk elk vel met boter. Laat randen hangen.
+5. Verdeel de vulling.
+6. Vouw de overhangende randen naar binnen.
+7. Leg 5 vellen filodeeg bovenop, elk met boter bestreken.
+8. Snijd vooraf in 8 stukken met een scherp mes.
+9. Bak 35-40 minuten goudbruin.
+
+## Tips
+- Filodeeg droogt razendsnel uit — hou het afgedekt met een vochtige doek.
+- Lauwwarm smaakt het best.`
+},
+{
+  id: "garnalentaartjes", naam: "Garnalentaartjes", categorie: "kerst", emoji: "🦐",
+  tags: ["kerst","voorgerecht","garnaal","vis","bladerdeeg","feestelijk"],
+  beschrijving: "Elegante garnalentaartjes voor als voorgerecht.",
+  markdown: `# Garnalentaartjes
+
+**Tijd:** 45 min · **Oven:** 200°C · **Porties:** 8 taartjes
+
+## Ingrediënten
+- 1 rol vers bladerdeeg (of 6 plakjes diepvries)
+- 200 g Hollandse garnalen
+- 100 g roomkaas
+- 100 ml crème fraîche
+- 2 eieren
+- 1 el citroensap
+- 1 el verse dille
+- Zout, witte peper, nootmuskaat
+- 1 ei voor insmeren
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Vet 8 muffinvormpjes in.
+3. Snijd rondjes uit het bladerdeeg (10 cm) en bekleed de vormpjes.
+4. Meng roomkaas, crème fraîche, eieren, citroensap, dille en kruiden.
+5. Spatel de garnalen erdoor (bewaar wat voor garnering).
+6. Verdeel over de vormpjes.
+7. Bak 20-25 minuten goudbruin.
+8. Garneer met een garnaal en een takje dille.
+
+## Tips
+- Noorse garnalen werken ook, dan iets grover van structuur.
+- Lauwwarm of koud te serveren.`
+},
+{
+  id: "zalm-mini-quiches", naam: "Mini quiches met zalm", categorie: "kerst", emoji: "🧁",
+  tags: ["kerst","voorgerecht","zalm","vis","kleine-hapjes","party"],
+  beschrijving: "Hapjesformaat quiches met gerookte zalm en dille.",
+  markdown: `# Mini quiches met zalm
+
+**Tijd:** 45 min · **Oven:** 180°C · **Porties:** 12 mini-taartjes
+
+## Ingrediënten
+- 1 rol vers bladerdeeg
+- 150 g gerookte zalm, in stukjes
+- 3 eieren
+- 150 ml slagroom
+- 50 ml melk
+- 1 el verse dille
+- Rasp van 1/2 citroen
+- Zout en peper
+- 50 g geraspte kaas
+
+## Bereiding
+1. Verwarm de oven voor op 180°C. Vet 12 muffinvormpjes in.
+2. Steek rondjes uit het bladerdeeg (8 cm) en bekleed de vormpjes.
+3. Verdeel zalmsnippers over de bodem.
+4. Klop eieren, slagroom, melk, dille, citroenrasp, zout en peper.
+5. Vul elk vormpje tot 3/4 met het eimengsel.
+6. Strooi geraspte kaas eroverheen.
+7. Bak 18-22 minuten tot gestold en goudbruin.
+
+## Tips
+- Perfect als onderdeel van een borrelplank.
+- Ook koud lekker, dus prima vooruit te maken.`
+},
+{
+  id: "kerststol", naam: "Kerststol", categorie: "kerst", emoji: "🎄",
+  tags: ["kerst","brood","stol","spijs","hollands","klassiek","amandelspijs"],
+  beschrijving: "Hollandse kerststol met amandelspijs, rozijnen en krenten.",
+  markdown: `# Kerststol
+
+**Tijd:** 3u · **Oven:** 180°C · **Porties:** 1 stol
+
+## Ingrediënten
+Deeg:
+- 500 g tarwebloem
+- 7 g instant gist
+- 60 g suiker
+- 1 tl zout
+- 2 tl kaneel
+- 250 ml lauwe melk
+- 1 ei
+- 100 g zachte boter
+
+Vulling:
+- 150 g rozijnen (30 min geweekt)
+- 100 g krenten
+- 75 g sukade (optioneel)
+- 50 g geblancheerde amandelen, gehakt
+- Rasp van 1 citroen
+
+Spijsrol:
+- 250 g amandelspijs
+- 1 el melk
+
+Afwerking:
+- 50 g gesmolten boter
+- Poedersuiker
+
+## Bereiding
+1. Meng bloem, gist, suiker, zout en kaneel.
+2. Voeg melk, ei en boter toe. Kneed 10 min.
+3. Meng rozijnen, krenten, sukade, amandelen en citroenrasp erdoor.
+4. Laat 1,5 uur rijzen.
+5. Rol amandelspijs met melk tot zachte rol (25 cm).
+6. Rol het deeg uit tot een ovaal. Leg de spijsrol in het midden.
+7. Vouw het deeg over de spijs (als een gesloten envelop).
+8. Leg op bakpapier, naad onder. 45 min narijzen.
+9. Verwarm de oven voor op 180°C. Bak 35-40 min.
+10. Direct na het bakken: bestrijk royaal met gesmolten boter.
+11. Afgekoeld: dik bestrooien met poedersuiker.
+
+## Tips
+- Amandelspijs zelf maken: 200 g amandelmeel + 200 g suiker + 1 ei, een nacht laten rusten.
+- Stol wordt lekkerder na een dag — smaken trekken erin.`
+},
+{
+  id: "buche-de-noel", naam: "Bûche de Noël (kerststronk)", categorie: "kerst", emoji: "🪵",
+  tags: ["kerst","chocolade","rol","frans","klassiek","boomstam","dessert"],
+  beschrijving: "Franse kerststronk: biscuitrol met chocolade-ganache.",
+  markdown: `# Bûche de Noël
+
+**Tijd:** 2u · **Oven:** 200°C · **Porties:** 10 plakken
+
+## Ingrediënten
+Biscuit:
+- 4 eieren
+- 120 g suiker
+- 100 g bloem
+- 20 g cacaopoeder
+- 1 tl vanille-extract
+- Snufje zout
+
+Botercrème-ganache:
+- 200 g pure chocolade
+- 200 ml slagroom
+- 150 g zachte boter
+
+Afwerking:
+- Poedersuiker
+- Rode bessen of amandelen voor sier
+
+## Bereiding
+1. Verwarm de oven voor op 200°C. Bekleed een bakplaat (30x40 cm) met bakpapier.
+2. Klop eieren met suiker 8 min tot bleek en dik.
+3. Zeef bloem, cacao en zout. Spatel voorzichtig erdoor met vanille.
+4. Verdeel op de bakplaat en strijk glad.
+5. Bak 10-12 minuten tot veerkrachtig.
+6. Keer direct om op een theedoek bestrooid met poedersuiker. Verwijder bakpapier.
+7. Rol voorzichtig op met de theedoek. Laat afkoelen.
+8. Ganache: verwarm slagroom, giet over gehakte chocolade. Roer glad. Laat afkoelen. Klop met boter romig.
+9. Rol de biscuit open, smeer ganache erop, rol weer op.
+10. Bedek de buitenkant met ganache. Trek met vork strepen (boomstambast).
+11. Afwerken met poedersuiker en bessen.
+
+## Tips
+- Warm oprollen = geen barsten. Afgekoeld rollen scheurt.
+- Hele avond in de koelkast = beste snijresultaat.`
+},
+{
+  id: "mince-pies", naam: "Mince pies", categorie: "kerst", emoji: "🥮",
+  tags: ["kerst","engels","taartjes","rozijnen","kruidig","mincemeat","klassiek"],
+  beschrijving: "Engelse minitaartjes met kruidige rozijnen-vulling.",
+  markdown: `# Mince pies
+
+**Tijd:** 1u · **Oven:** 200°C · **Porties:** 12 taartjes
+
+## Ingrediënten
+Deeg:
+- 300 g bloem
+- 150 g koude boter
+- 75 g poedersuiker
+- 1 ei
+- Snufje zout
+
+Mincemeat vulling:
+- 200 g rozijnen
+- 100 g krenten
+- 100 g gehakte sukade of gekonfijte vruchten
+- 1 appel, geraspt
+- 50 g bruine suiker
+- 50 g gesmolten boter
+- 1 tl kaneel
+- 1/2 tl piment
+- 1/2 tl gember
+- Rasp van 1 sinaasappel
+- 2 el sinaasappelsap of appelsap
+
+Afwerking:
+- 1 ei voor insmeren
+- Poedersuiker
+
+## Bereiding
+1. Mincemeat: meng alle vulling-ingrediënten. Laat minstens 1 uur trekken (liefst een dag).
+2. Kneed deegingrediënten tot een bal. 30 min koelen.
+3. Verwarm de oven voor op 200°C. Vet een 12-gaats muffinvorm in.
+4. Rol deeg uit (5 mm). Steek rondjes (8 cm) uit en bekleed de vormpjes.
+5. Vul elk met een royale lepel mincemeat.
+6. Steek kleinere rondjes (5 cm) of sterretjes uit voor bovenop.
+7. Druk randen aan, prik een gaatje.
+8. Bestrijk met ei.
+9. Bak 18-22 minuten goudbruin.
+10. Bestrooi met poedersuiker.
+
+## Tips
+- Mincemeat maakt in blik of pot kopen mag ook — scheelt veel werk.
+- Varianten: met cognac of rum in de vulling (volwassenen).`
+},
+{
+  id: "kerstkransjes", naam: "Kerstkransjes", categorie: "kerst", emoji: "🎀",
+  tags: ["kerst","koekjes","boter","glazuur","hollands","klassiek","in-de-boom"],
+  beschrijving: "Hollandse boterkoekjes aan een lintje voor in de kerstboom.",
+  markdown: `# Kerstkransjes
+
+**Tijd:** 1u (+ 2u koelen) · **Oven:** 170°C · **Porties:** 30 kransjes
+
+## Ingrediënten
+Deeg:
+- 300 g bloem
+- 200 g zachte roomboter
+- 150 g poedersuiker
+- 1 ei
+- Rasp van 1 citroen
+- Snufje zout
+
+Glazuur:
+- 200 g poedersuiker
+- 2-3 el citroensap
+- Voedingskleurstof (rood, groen, wit)
+- Zilveren suikerparels
+
+Afwerking:
+- Smal rood lint
+
+## Bereiding
+1. Kneed deegingrediënten tot een bal. 2 uur koelen.
+2. Verwarm de oven voor op 170°C.
+3. Rol deeg uit tot 4 mm dik.
+4. Steek kransjes uit (met gat in het midden voor het lint — gebruik een rietje).
+5. Leg op bakpapier.
+6. Bak 10-12 minuten tot bleekgoud.
+7. Volledig laten afkoelen.
+8. Meng poedersuiker met citroensap. Verdeel in kommetjes en kleur.
+9. Besmeer kransjes met glazuur. Versier met suikerparels.
+10. Als het glazuur hard is: lint door het gat.
+
+## Tips
+- Een nacht laten uitharden voor je ze ophangt.
+- Ook heerlijk zonder glazuur, met gaatjes vol kaneelsuiker.`
+},
+{
+  id: "speculaastaart", naam: "Speculaastaart", categorie: "kerst", emoji: "🎁",
+  tags: ["kerst","sinterklaas","speculaas","cheesecake","geen-oven","hollands","winter"],
+  beschrijving: "Hollandse winter-klassieker: bodem van speculaas met roomkaasvulling.",
+  markdown: `# Speculaastaart
+
+**Tijd:** 30 min (+ 4u koelen) · **Oven:** geen · **Porties:** 10 stukken
+
+## Ingrediënten
+Bodem:
+- 250 g speculaaskoekjes
+- 100 g gesmolten boter
+
+Vulling:
+- 400 g roomkaas
+- 200 ml slagroom
+- 100 g poedersuiker
+- 1 tl speculaaskruiden
+- 1 tl vanille-extract
+
+Topping:
+- Peperkoekjes of extra speculaas, verkruimeld
+- Kaneelpoeder
+
+## Bereiding
+1. Verkruimel speculaaskoekjes en meng met gesmolten boter.
+2. Druk in een springvorm (24 cm). Koelen.
+3. Klop slagroom met poedersuiker, speculaaskruiden en vanille stijf.
+4. Klop roomkaas los, spatel erdoor.
+5. Smeer op de bodem.
+6. Strooi kruimels en kaneel over.
+7. Minstens 4 uur koelen (liefst een nacht).
+
+## Tips
+- Gember of chocolade door de vulling werkt ook geweldig.
+- Sinterklaas-versie: pepernoten in plaats van speculaas-topping.`
+},
+{
+  id: "kaneelbroodjes", naam: "Kaneelbroodjes (cinnamon rolls)", categorie: "kerst", emoji: "🌀",
+  tags: ["kerst","cinnamon-roll","kaneel","amerikaans","ontbijt","zweedse","kaneelbol"],
+  beschrijving: "Zachte gerolde broodjes met kaneelsuiker en glazuur.",
+  markdown: `# Kaneelbroodjes (cinnamon rolls)
+
+**Tijd:** 2u 30min · **Oven:** 180°C · **Porties:** 12 broodjes
+
+## Ingrediënten
+Deeg:
+- 500 g tarwebloem
+- 7 g instant gist
+- 50 g suiker
+- 1 tl zout
+- 250 ml lauwe melk
+- 1 ei
+- 75 g zachte boter
+
+Vulling:
+- 100 g zachte boter
+- 150 g bruine basterdsuiker
+- 2 el kaneel
+
+Glazuur:
+- 100 g poedersuiker
+- 50 g roomkaas (of 50 ml melk voor dun glazuur)
+- 1 tl vanille-extract
+
+## Bereiding
+1. Meng bloem, gist, suiker en zout.
+2. Voeg melk, ei en boter toe. Kneed 10 min.
+3. Laat 1 uur rijzen.
+4. Rol deeg uit tot rechthoek (30x40 cm).
+5. Smeer zachte boter uit. Strooi bruine suiker en kaneel over.
+6. Rol strak op vanaf de lange kant.
+7. Snijd in 12 schijven. Leg in een beboterde ovenschaal.
+8. Laat 45 min narijzen.
+9. Verwarm de oven voor op 180°C.
+10. Bak 25-30 minuten goudbruin.
+11. Meng glazuur-ingrediënten. Smeer op lauwwarme broodjes.
+
+## Tips
+- Nog lauw smaken ze het best.
+- Flossdraad gebruiken om de rol in schijven te snijden = nettere spiralen.`
 }
 
 ];
