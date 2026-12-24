@@ -127,6 +127,79 @@ window.BAKKEN_BIBLIOTHEEK = [
 - Niet te dun uitrollen, anders wordt hij hard.
 - De pan goed heet laten worden — dat geeft de typische bubbels.`
 },
+{
+  id: "stokbrood", naam: "Stokbrood (baguette)", categorie: "brood", emoji: "🥖",
+  tags: ["brood","frans","baguette","stokbrood","krokant"],
+  beschrijving: "Frans stokbrood met knapperige korst en luchtig kruim.",
+  markdown: `# Stokbrood (baguette)
+
+**Tijd:** 3u (met lange rijstijd) · **Oven:** 230°C · **Porties:** 2 stokbroden
+
+## Ingrediënten
+- 500 g tarwebloem (type 55 of pizzabloem)
+- 10 g zout
+- 5 g instant gist
+- 350 ml koud water
+
+## Bereiding
+1. Meng bloem, zout en gist. Voeg het water toe en roer tot een plakkerig deeg.
+2. Kneed slechts 2 minuten (niet lang kneden!). Dek af en laat 15 min rusten.
+3. Vouw het deeg in de kom (van 4 kanten naar het midden). Herhaal 3 keer met 30 min rust ertussen.
+4. Laat daarna 1 uur verder rijzen.
+5. Stort op een met bloem bestoven werkblad en verdeel in 2 stukken.
+6. Vorm elk voorzichtig tot een stokje van ongeveer 35 cm.
+7. Leg op bakpapier (of in een baguettevorm). Dek af en laat 45 min narijzen.
+8. Verwarm de oven voor op 230°C met een lege bakplaat op de bodem.
+9. Snijd met een scherp mes 3-4 diagonale sneetjes bovenop het brood.
+10. Gooi vlak voor het bakken een glas water op de hete plaat onderin (voor stoom).
+11. Bak 20-25 minuten goudbruin.
+
+## Tips
+- Stoom in de oven = krokante korst. Niet overslaan.
+- Niet overkneden — dat is het geheim van het luchtige kruim.
+- Vers smaakt stokbrood het beste op dezelfde dag; opbakken: 3 min in de oven op 180°C.`
+},
+{
+  id: "croissants", naam: "Croissants", categorie: "brood", emoji: "🥐",
+  tags: ["brood","frans","croissant","viennoiserie","ontbijt","boter"],
+  beschrijving: "Franse croissants met bladerdeeg-techniek — tijd nemen loont.",
+  markdown: `# Croissants
+
+**Tijd:** 1 dag (veel rust) · **Oven:** 200°C · **Porties:** 8 croissants
+
+## Ingrediënten
+Deeg:
+- 500 g tarwebloem
+- 50 g suiker
+- 10 g zout
+- 10 g instant gist
+- 250 ml koude melk
+- 50 ml water
+
+Boterlaag:
+- 250 g koude roomboter
+
+Afwerking:
+- 1 ei, losgeklopt
+
+## Bereiding
+1. Meng alle deegingrediënten en kneed 5 min tot een soepel deeg. Platdrukken, in folie, 1 uur koelkast.
+2. Leg de boter tussen 2 vellen bakpapier. Klop plat tot een vierkant van 20x20 cm. Terug in de koelkast.
+3. Rol het deeg uit tot een vierkant van 30x30 cm. Leg de boter diagonaal in het midden. Vouw de 4 hoeken over de boter dicht (als een enveloppe).
+4. Rol uit tot rechthoek van 60x20 cm. Vouw in 3 (als een brief). Koelkast 30 min.
+5. Herhaal stap 4 nog 2 keer, telkens met 30 min koeling tussen.
+6. Rol het deeg uit tot 50x30 cm, 4 mm dik.
+7. Snijd in lange driehoeken (basis 10 cm).
+8. Rol elke driehoek op vanaf de brede kant tot een croissant. Leg op bakpapier.
+9. Dek af en laat 1,5-2 uur rijzen op kamertemperatuur.
+10. Verwarm de oven voor op 200°C. Bestrijk de croissants met ei.
+11. Bak 18-22 minuten goudbruin.
+
+## Tips
+- Boter moet KOUD maar buigzaam zijn — op kamertemperatuur niet werkbaar.
+- Werk in een koele keuken, anders smelt de boter uit het deeg.
+- Vers uit de oven = top. Invriezen (ongebakken, na vormen) werkt goed.`
+},
 
 // ─── KOEKJES ─────────────────────────────────────────
 {
@@ -668,6 +741,118 @@ Vulling & afwerking:
 ## Tips
 - Biscuit een dag van tevoren bakken = beter te snijden.
 - Spuitzak geeft nettere afwerking dan paletmes.`
+},
+{
+  id: "brownies", naam: "Brownies", categorie: "taart", emoji: "🍫",
+  tags: ["brownies","chocolade","amerikaans","fudgy","vierkant"],
+  beschrijving: "Smeuïge chocolade brownies — buiten knapperig, binnen fudgy.",
+  markdown: `# Brownies
+
+**Tijd:** 45 min · **Oven:** 175°C · **Porties:** 16 stukken
+
+## Ingrediënten
+- 200 g pure chocolade (70%)
+- 200 g roomboter
+- 300 g suiker
+- 4 eieren
+- 1 tl vanille-extract
+- 150 g bloem
+- 30 g cacaopoeder
+- 1/2 tl zout
+- Optioneel: 100 g walnoten of chocoladestukjes
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Bekleed een vierkante vorm (24x24 cm) met bakpapier.
+2. Smelt chocolade en boter au bain-marie (of in korte stoten in de magnetron). Laat iets afkoelen.
+3. Klop suiker, eieren en vanille 3 min luchtig.
+4. Roer de gesmolten chocolade erdoor.
+5. Spatel bloem, cacao en zout erdoor. Niet te lang mengen.
+6. Optioneel: walnoten of extra chocolade.
+7. Giet in de vorm en bak 25-30 minuten. Satéprikker moet nog met een paar kruimels eruit komen — niet schoon!
+8. Volledig laten afkoelen voor je ze snijdt.
+
+## Tips
+- Niet overbakken = smeuïg midden. Oven iets te vroeg uit.
+- Nacht laten rusten in de koelkast = nog beter van smaak.
+- Warm serveren met vanille-ijs: killer.`
+},
+{
+  id: "oliebollen", naam: "Oliebollen", categorie: "hartig", emoji: "🎆",
+  tags: ["oliebollen","oudjaar","gefrituurd","hollands","rozijnen"],
+  beschrijving: "Hollandse oliebollen voor oudjaarsavond — gefrituurd en luchtig.",
+  markdown: `# Oliebollen
+
+**Tijd:** 2u (met rijstijd) · **Pan:** frituur 180°C · **Porties:** ~20 oliebollen
+
+## Ingrediënten
+- 500 g tarwebloem
+- 7 g instant gist
+- 1 tl zout
+- 2 el suiker
+- 500 ml lauwe melk
+- 1 ei
+- 150 g rozijnen (30 min in warm water geweekt, uitgelekt)
+- 2 appels, in blokjes (optioneel)
+- Zonnebloemolie om te frituren
+- Poedersuiker
+
+## Bereiding
+1. Meng bloem, gist, zout en suiker in een grote kom.
+2. Klop ei en melk los, giet erbij. Roer tot een glad dik beslag (dikker dan pannenkoekbeslag).
+3. Roer rozijnen en appelblokjes erdoor.
+4. Dek af en laat 1,5 uur rijzen tot verdubbeld in volume.
+5. Verhit de olie tot 180°C.
+6. Schep met 2 lepels (nat gemaakt) balletjes beslag in de olie.
+7. Frituur 4-5 minuten, draai halverwege, tot ze goudbruin en doorgaar zijn.
+8. Op keukenpapier laten uitlekken.
+9. Royaal bestrooien met poedersuiker.
+
+## Tips
+- Lepels nat maken = beslag laat gemakkelijker los.
+- Olie op temperatuur houden: te koud = vet, te heet = bruin buiten en rauw binnen.
+- Verse rozijnen zijn beter dan oude harde.`
+},
+{
+  id: "tompoes", naam: "Tompoes", categorie: "taart", emoji: "🇳🇱",
+  tags: ["tompoes","hollands","banketbakker","roze","bladerdeeg","banketbakkersroom"],
+  beschrijving: "Hollandse klassieker — bladerdeeg met banketbakkersroom en roze glazuur.",
+  markdown: `# Tompoes
+
+**Tijd:** 1u 30min (+ koelen) · **Oven:** 200°C · **Porties:** 8 tompoezen
+
+## Ingrediënten
+- 2 rollen vers roombladerdeeg (of 8 plakjes diepvries)
+
+Banketbakkersroom:
+- 500 ml volle melk
+- 1 vanillestokje (of 1 tl vanille-extract)
+- 4 eidooiers
+- 100 g suiker
+- 40 g maïzena
+- 20 g roomboter
+
+Glazuur:
+- 150 g poedersuiker
+- 2-3 el water
+- Roze (of oranje) voedingskleurstof
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Prik het bladerdeeg flink in met een vork en bak 15 min tussen 2 bakplaten (anders rijst het te hoog).
+3. Laat afkoelen en snijd in gelijke rechthoeken (8x4 cm).
+4. Banketbakkersroom: breng melk met vanille aan de kook.
+5. Klop dooiers, suiker en maïzena in een kom.
+6. Giet geleidelijk de hete melk erbij, al kloppend.
+7. Terug in de pan, op laag vuur al roerend aan de kook brengen tot het dik wordt (~3 min).
+8. Haal van het vuur, roer de boter erdoor. Dek af met plastic op het oppervlak. Volledig koelen.
+9. Beleg een bladerdeegrechthoek dik met banketbakkersroom. Leg een tweede erop.
+10. Glazuur: meng poedersuiker met water tot een dikke pasta. Kleur roze.
+11. Bestrijk de bovenkant met glazuur. Laat uitharden.
+
+## Tips
+- Banketbakkersroom moet echt koud en stevig zijn voor je stapelt.
+- Spuitzak gebruiken = nettere afwerking.
+- Oranje glazuur op Koningsdag!`
 },
 
 // ─── MUFFINS ─────────────────────────────────────────

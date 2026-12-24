@@ -3991,9 +3991,13 @@ function doeZoekSuggesties() {
 
   if (!treffers.length) {
     resEl.innerHTML = `
-      <p style="color:#fde4b0;text-align:center;margin-top:1.5rem;text-shadow:0 1px 4px rgba(0,0,0,0.85);">
-        Niks gevonden voor "${escHtml(zoek)}". Probeer bv. "cake", "brood", "pizza" of "koekjes".
-      </p>
+      <div style="text-align:center;margin-top:1.5rem;color:#fde4b0;text-shadow:0 1px 4px rgba(0,0,0,0.85);">
+        <p style="font-size:1.1rem;">Nog geen recept voor "${escHtml(zoek)}" 😕</p>
+        <p style="margin-top:0.5rem;">Probeer bijvoorbeeld:</p>
+        <div class="bakken-knop-rij" style="justify-content:center;margin-top:0.8rem;">
+          ${["cake","brood","koekjes","taart","pizza","muffins","pannenkoek","appel","chocolade"].map(t => `<button class="bakken-knop" onclick="document.getElementById('bakken-zoek-input').value='${t}'; doeZoekSuggesties();">${t}</button>`).join('')}
+        </div>
+      </div>
     `;
     return;
   }
