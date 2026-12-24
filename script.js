@@ -3837,12 +3837,12 @@ function toonBakkenSchermNaInloggen() {
   const userNaam = document.getElementById("bakken-user-naam");
   if (!auth || !inhoud) return;
 
-  const naam = sessionStorage.getItem("boek-gebruiker-naam");
-  if (naam) {
+  const u = huidigeBoekGebruiker();
+  if (u) {
     auth.classList.add("hidden");
     inhoud.classList.remove("hidden");
-    if (sub) sub.textContent = `Lekker bakken, ${naam}!`;
-    if (userBalk && userNaam) { userNaam.textContent = `👤 ${naam}`; userBalk.classList.remove("hidden"); }
+    if (sub) sub.textContent = `Lekker bakken, ${u.naam}!`;
+    if (userBalk && userNaam) { userNaam.textContent = `👤 ${u.naam}`; userBalk.classList.remove("hidden"); }
     huidigBakken = null;
     renderBakkenWelkom();
   } else {
@@ -3896,18 +3896,18 @@ async function doeBakkenRegister() {
   if (naam.length < 2) return bakkenAuthFout("Vul een gebruikersnaam in (min. 2 tekens).");
   if (ww.length < 4)   return bakkenAuthFout("Wachtwoord moet minimaal 4 tekens zijn.");
   if (ww !== ww2)      return bakkenAuthFout("De wachtwoorden komen niet overeen.");
-  const sleutel = boekGebruikerSleutel(naam);
+  const sleutel = boekNaamSleutel(naam);
   if (!sleutel) return bakkenAuthFout("Ongeldige gebruikersnaam — gebruik letters/cijfers.");
   try {
-    const bestaand = await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}.json`).then(r => r.json());
+    const res = await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}.json`);
+    const bestaand = await res.json();
     if (bestaand) return bakkenAuthFout("Deze gebruikersnaam bestaat al — kies een andere of log in.");
-    const hash = await hashBoekWachtwoord(ww, sleutel);
-    await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}.json`, {
-      method: "PUT", headers: { "Content-Type": "application/json" },
+    const hash = await hashWachtwoord(ww);
+    await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}.json`, {
+      method: "PUT",
       body: JSON.stringify({ naam, hash, aangemaakt: Date.now() })
     });
-    sessionStorage.setItem("boek-gebruiker", sleutel);
-    sessionStorage.setItem("boek-gebruiker-naam", naam);
+    slaBoekGebruikerOp({ naam, sleutel });
     toonBakkenSchermNaInloggen();
   } catch (e) {
     bakkenAuthFout("Er ging iets mis — probeer het nog eens.");
@@ -3918,14 +3918,15 @@ async function doeBakkenLogin() {
   const naam = (document.getElementById("bakken-auth-naam")?.value || "").trim();
   const ww   = document.getElementById("bakken-auth-ww")?.value || "";
   if (!naam || !ww) return bakkenAuthFout("Vul gebruikersnaam en wachtwoord in.");
-  const sleutel = boekGebruikerSleutel(naam);
+  const sleutel = boekNaamSleutel(naam);
+  if (!sleutel) return bakkenAuthFout("Ongeldige gebruikersnaam.");
   try {
-    const data = await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}.json`).then(r => r.json());
+    const res = await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}.json`);
+    const data = await res.json();
     if (!data || !data.hash) return bakkenAuthFout("Gebruikersnaam of wachtwoord klopt niet.");
-    const hash = await hashBoekWachtwoord(ww, sleutel);
+    const hash = await hashWachtwoord(ww);
     if (hash !== data.hash) return bakkenAuthFout("Gebruikersnaam of wachtwoord klopt niet.");
-    sessionStorage.setItem("boek-gebruiker", sleutel);
-    sessionStorage.setItem("boek-gebruiker-naam", data.naam || naam);
+    slaBoekGebruikerOp({ naam: data.naam || naam, sleutel });
     toonBakkenSchermNaInloggen();
   } catch (e) {
     bakkenAuthFout("Er ging iets mis — probeer het nog eens.");
@@ -4111,12 +4112,12 @@ function printRecept() {
 }
 
 async function slaReceptOp(markdown, soortNaam) {
-  const sleutel = sessionStorage.getItem("boek-gebruiker");
+  const sleutel = (huidigeBoekGebruiker()?.sleutel);
   if (!sleutel) return alert("Log eerst in om op te slaan.");
   const titelMatch = /^#\s+(.+)$/m.exec(markdown);
   const titel = titelMatch ? titelMatch[1].trim() : `${soortNaam} recept`;
   try {
-    await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}/recepten.json`, {
+    await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}/recepten.json`, {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ titel, soort: soortNaam, markdown, opgeslagen: Date.now() })
     });
@@ -4127,12 +4128,12 @@ async function slaReceptOp(markdown, soortNaam) {
 }
 
 async function ladenMijnRecepten() {
-  const sleutel = sessionStorage.getItem("boek-gebruiker");
+  const sleutel = (huidigeBoekGebruiker()?.sleutel);
   const lijst = document.getElementById("bakken-mijn-lijst");
   const aantal = document.getElementById("bakken-mijn-aantal");
   if (!sleutel || !lijst) return;
   try {
-    const data = await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}/recepten.json`).then(r => r.json());
+    const data = await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}/recepten.json`).then(r => r.json());
     if (!data) { lijst.innerHTML = `<p class="boeken-mijn-leeg">Nog geen opgeslagen recepten.</p>`; if (aantal) aantal.textContent = ""; return; }
     const items = Object.entries(data).map(([k,v]) => ({ id: k, ...v })).sort((a,b) => (b.opgeslagen||0) - (a.opgeslagen||0));
     if (aantal) aantal.textContent = `(${items.length})`;
@@ -4151,21 +4152,21 @@ async function ladenMijnRecepten() {
 }
 
 async function openOpgeslagenRecept(id) {
-  const sleutel = sessionStorage.getItem("boek-gebruiker");
+  const sleutel = (huidigeBoekGebruiker()?.sleutel);
   if (!sleutel) return;
   try {
-    const data = await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}/recepten/${id}.json`).then(r => r.json());
+    const data = await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}/recepten/${id}.json`).then(r => r.json());
     if (!data) return;
     toonRecept(data.markdown || "", { soort: { naam: data.soort || "" } });
   } catch (e) {}
 }
 
 async function verwijderOpgeslagenRecept(id) {
-  const sleutel = sessionStorage.getItem("boek-gebruiker");
+  const sleutel = (huidigeBoekGebruiker()?.sleutel);
   if (!sleutel) return;
   if (!confirm("Dit recept verwijderen?")) return;
   try {
-    await fetch(`${BOEK_FB}/boek-gebruikers/${sleutel}/recepten/${id}.json`, { method: "DELETE" });
+    await fetch(`${FIREBASE_URL}/boek-gebruikers/${sleutel}/recepten/${id}.json`, { method: "DELETE" });
     ladenMijnRecepten();
   } catch (e) {}
 }
