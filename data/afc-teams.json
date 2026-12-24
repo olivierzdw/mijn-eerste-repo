@@ -136,6 +136,38 @@
     "aantalMatches": 12
   },
   {
+    "slug": "afc-vr1",
+    "naam": "AFC VR1",
+    "soort": "Vrouwen",
+    "pouleId": "826375",
+    "heeftStand": true,
+    "aantalMatches": 11
+  },
+  {
+    "slug": "afc-mo10-1",
+    "naam": "AFC MO10-1",
+    "soort": "Meisjes",
+    "pouleId": null,
+    "heeftStand": false,
+    "aantalMatches": 0
+  },
+  {
+    "slug": "afc-mo11-2",
+    "naam": "AFC MO11-2",
+    "soort": "Meisjes",
+    "pouleId": "843810",
+    "heeftStand": true,
+    "aantalMatches": 0
+  },
+  {
+    "slug": "afc-mo15-1",
+    "naam": "AFC MO15-1",
+    "soort": "Meisjes",
+    "pouleId": "845263",
+    "heeftStand": true,
+    "aantalMatches": 1
+  },
+  {
     "slug": "afc-mo15-2",
     "naam": "AFC MO15-2",
     "soort": "Meisjes",
