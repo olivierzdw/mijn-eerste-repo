@@ -1998,6 +1998,126 @@ Topping:
 - Rijpere banaan = zoeter resultaat, minder suiker nodig.`
 },
 
+{
+  id: "vanille-cupcakes", naam: "Vanille cupcakes", categorie: "muffins", emoji: "🧁",
+  tags: ["cupcakes","vanille","feestelijk","kinderfeestje","basis"],
+  beschrijving: "Zachte vanille cupcakes met luchtige botercrème.",
+  markdown: `# Vanille cupcakes
+
+**Tijd:** 45 min · **Oven:** 175°C · **Porties:** 12 cupcakes
+
+## Ingrediënten
+Cake:
+- 150 g zachte boter
+- 150 g suiker
+- 3 eieren
+- 150 g zelfrijzend bakmeel
+- 2 tl vanille-extract
+- 3 el melk
+
+Botercrème:
+- 200 g zachte boter
+- 400 g poedersuiker
+- 2 tl vanille-extract
+- 2 el melk
+- Voedingskleurstof naar keuze
+- Sprinkles
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Zet 12 cupcakepapiertjes klaar.
+2. Klop boter en suiker luchtig. Voeg eieren één voor één toe.
+3. Spatel bakmeel, vanille en melk erdoor.
+4. Verdeel over de vormpjes (3/4 vol).
+5. Bak 18-20 minuten.
+6. Volledig laten afkoelen.
+7. Botercrème: klop boter 5 min romig, voeg poedersuiker in delen toe. Vanille en melk erdoor.
+8. Doe in spuitzak en spuit rozetten.
+9. Versier met sprinkles.
+
+## Tips
+- Boter MOET zacht zijn maar niet gesmolten.
+- Kleur in kleine beetjes toevoegen tot gewenste tint.`
+},
+{
+  id: "red-velvet-cupcakes", naam: "Red velvet cupcakes", categorie: "muffins", emoji: "❤️",
+  tags: ["cupcakes","red-velvet","cacao","roomkaas","amerikaans"],
+  beschrijving: "Rode fluweelzachte cupcakes met roomkaas-topping.",
+  markdown: `# Red velvet cupcakes
+
+**Tijd:** 45 min · **Oven:** 175°C · **Porties:** 12 cupcakes
+
+## Ingrediënten
+Cake:
+- 200 g bloem
+- 15 g cacaopoeder
+- 1 tl bakpoeder
+- 1/2 tl zout
+- 125 g zachte boter
+- 150 g suiker
+- 2 eieren
+- 125 ml karnemelk
+- 1 tl vanille-extract
+- 1 tl witte wijnazijn
+- Rode voedingskleurstof (vloeibaar of gel)
+
+Topping:
+- 250 g koude roomkaas
+- 100 g zachte boter
+- 150 g poedersuiker
+- 1 tl vanille-extract
+
+## Bereiding
+1. Verwarm de oven voor op 175°C.
+2. Meng bloem, cacao, bakpoeder en zout.
+3. Klop boter en suiker romig. Voeg eieren toe.
+4. Meng karnemelk, vanille, azijn en kleurstof.
+5. Spatel afwisselend droge en natte ingrediënten erdoor.
+6. Verdeel over cupcakepapiertjes (3/4 vol).
+7. Bak 18-20 minuten.
+8. Volledig laten afkoelen.
+9. Topping: klop boter, poedersuiker en vanille. Spatel roomkaas erdoor (niet te lang).
+10. Spuit op de cupcakes.
+
+## Tips
+- Gel-kleurstof geeft intensere kleur dan vloeibaar.
+- Roomkaas niet te lang kloppen, anders wordt het dun.`
+},
+{
+  id: "citroen-muffins", naam: "Citroen muffins", categorie: "muffins", emoji: "🍋",
+  tags: ["muffins","citroen","fris","zomer"],
+  beschrijving: "Frisse citroenmuffins met glazuur.",
+  markdown: `# Citroen muffins
+
+**Tijd:** 35 min · **Oven:** 190°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 250 g bloem
+- 150 g suiker
+- 2 tl bakpoeder
+- Snufje zout
+- Rasp van 2 citroenen
+- 1 ei
+- 240 ml melk
+- 100 ml zonnebloemolie
+- 3 el citroensap
+
+Glazuur:
+- 100 g poedersuiker
+- 2 el citroensap
+
+## Bereiding
+1. Verwarm de oven voor op 190°C.
+2. Meng bloem, suiker, bakpoeder, zout en citroenrasp.
+3. Klop ei, melk, olie en citroensap.
+4. Combineer kort, klontjes mogen.
+5. Verdeel over 12 muffinvormpjes.
+6. Bak 20-22 minuten.
+7. Meng glazuur, besprenkel over lauwe muffins.
+
+## Tips
+- Alleen de gele schil raspen, niet het witte (bitter).`
+},
+
 // ─── PIZZA ───────────────────────────────────────────
 {
   id: "pizza-margherita", naam: "Pizza margherita", categorie: "pizza", emoji: "🍕",
@@ -2748,6 +2868,376 @@ Glazuur:
 ## Tips
 - Nog lauw smaken ze het best.
 - Flossdraad gebruiken om de rol in schijven te snijden = nettere spiralen.`
+},
+
+// ─── DESSERT ─────────────────────────────────────────
+// Klassieke lepel-desserts en afsluiters.
+{
+  id: "tiramisu", naam: "Tiramisu", categorie: "dessert", emoji: "☕",
+  tags: ["dessert","italiaans","mascarpone","koffie","lange-vingers","klassiek","geen-oven"],
+  beschrijving: "Italiaanse klassieker met koffie, mascarpone en cacao.",
+  markdown: `# Tiramisu
+
+**Tijd:** 30 min (+ 4u koelen) · **Oven:** geen · **Porties:** 8
+
+## Ingrediënten
+- 4 verse eieren (gescheiden)
+- 100 g suiker
+- 500 g mascarpone
+- 1 tl vanille-extract
+- 300 ml sterke koffie, afgekoeld
+- 2 el amaretto (optioneel)
+- 250 g lange vingers
+- 2 el cacaopoeder
+
+## Bereiding
+1. Klop eiwitten met snufje zout stijf.
+2. Klop dooiers met suiker in andere kom luchtig.
+3. Roer mascarpone en vanille door de dooiers.
+4. Spatel voorzichtig de eiwitten erdoor.
+5. Meng koffie met amaretto.
+6. Dip lange vingers kort (1 sec!) in de koffie en leg in een schaal.
+7. Bedek met de helft van de mascarponecrème.
+8. Nog een laag gedipte lange vingers.
+9. Rest van de crème erbovenop.
+10. Minstens 4 uur in de koelkast (liefst een nacht).
+11. Vlak voor serveren bestuiven met cacao.
+
+## Tips
+- Gebruik verse eieren uit vertrouwde bron — rauw.
+- Lange vingers maar even dippen, anders worden ze pap.`
+},
+{
+  id: "panna-cotta", naam: "Panna cotta", categorie: "dessert", emoji: "🥛",
+  tags: ["dessert","italiaans","room","vanille","geen-oven","elegant"],
+  beschrijving: "Italiaans romig vanilledessert met fruitcoulis.",
+  markdown: `# Panna cotta
+
+**Tijd:** 20 min (+ 4u koelen) · **Pan:** geen oven · **Porties:** 6
+
+## Ingrediënten
+- 500 ml slagroom
+- 200 ml volle melk
+- 100 g suiker
+- 1 vanillestokje (of 2 tl vanille-extract)
+- 4 g agar-agar (plantaardig, i.p.v. gelatine)
+
+Coulis:
+- 300 g frambozen
+- 50 g poedersuiker
+- 1 el citroensap
+
+## Bereiding
+1. Snijd vanillestokje open en schraap merg eruit.
+2. Verwarm slagroom, melk, suiker, vanille en agar-agar in een pan.
+3. Breng aan de kook terwijl je roert. Laat 2 min zacht koken (agar heeft koking nodig!).
+4. Verdeel over 6 vormpjes of glaasjes.
+5. Laat 4 uur stollen in de koelkast.
+6. Coulis: mix frambozen met poedersuiker en citroen. Zeef voor gladde saus.
+7. Keer de panna cotta om (dip vormpje even in warm water) en schep coulis eromheen.
+
+## Tips
+- Agar-agar MOET aan de kook — anders stolt het niet (anders dan gelatine).
+- Werkt ook met aardbeien of mango coulis.`
+},
+{
+  id: "creme-brulee", naam: "Crème brûlée", categorie: "dessert", emoji: "🔥",
+  tags: ["dessert","frans","custard","vanille","karamel","klassiek"],
+  beschrijving: "Franse custard met knapperige gekarameliseerde suikerlaag.",
+  markdown: `# Crème brûlée
+
+**Tijd:** 1u (+ 4u koelen) · **Oven:** 140°C · **Porties:** 6
+
+## Ingrediënten
+- 500 ml slagroom
+- 1 vanillestokje
+- 6 eidooiers
+- 100 g suiker
+- Rietsuiker voor afwerken
+
+## Bereiding
+1. Verwarm de oven voor op 140°C.
+2. Snijd vanillestokje, schraap merg. Doe stokje + merg in slagroom.
+3. Verwarm de slagroom tot net tegen de kook. Laat 10 min trekken.
+4. Klop dooiers met suiker tot bleek.
+5. Giet langzaam de warme slagroom erbij, al roerend.
+6. Zeef in 6 lage vormpjes.
+7. Zet in een ovenschaal, giet heet water in de schaal (tot halverwege de vormpjes).
+8. Bak 35-40 minuten tot net gestold (nog iets wiebelend in het midden).
+9. Afkoelen, 4 uur in de koelkast.
+10. Voor serveren: bestrooi met rietsuiker. Brand met een crème brûlée brander tot karamel.
+
+## Tips
+- Au bain-marie is essentieel — anders wordt het schifterig.
+- Geen brander? Even onder de grill (hou het in de gaten!).`
+},
+{
+  id: "chocolade-mousse", naam: "Chocolademousse", categorie: "dessert", emoji: "🍫",
+  tags: ["dessert","frans","chocolade","mousse","luchtig","klassiek"],
+  beschrijving: "Franse chocolademousse van 3 ingrediënten.",
+  markdown: `# Chocolademousse
+
+**Tijd:** 20 min (+ 2u koelen) · **Oven:** geen · **Porties:** 6
+
+## Ingrediënten
+- 200 g pure chocolade (70%)
+- 4 verse eieren (gescheiden)
+- 50 g suiker
+- Snufje zout
+- 1 tl vanille-extract (optioneel)
+
+## Bereiding
+1. Smelt de chocolade au bain-marie. Laat iets afkoelen.
+2. Roer dooiers één voor één door de chocolade.
+3. Klop eiwitten met zout stijf. Voeg suiker toe en klop glanzend.
+4. Spatel een kwart van het eiwit door de chocolade (losser maken).
+5. Spatel voorzichtig de rest erdoor.
+6. Verdeel over 6 glaasjes.
+7. Minstens 2 uur in de koelkast.
+
+## Tips
+- Chocolade moet lauw zijn als je eiwit toevoegt — anders klopt het.
+- Topping: slagroom, cacao, geschaafde chocolade.`
+},
+{
+  id: "ile-flottante", naam: "Île flottante (drijvend eiland)", categorie: "dessert", emoji: "🏝️",
+  tags: ["dessert","frans","eiwit","custard","klassiek","elegant"],
+  beschrijving: "Pochée eiwit-wolken op vanillecustard.",
+  markdown: `# Île flottante
+
+**Tijd:** 1u · **Pan:** geen oven · **Porties:** 4
+
+## Ingrediënten
+Custard (crème anglaise):
+- 500 ml melk
+- 1 vanillestokje
+- 5 eidooiers
+- 100 g suiker
+
+Eiwit:
+- 4 eiwitten
+- 60 g suiker
+
+Karamel:
+- 100 g suiker
+- 2 el water
+
+## Bereiding
+1. Custard: verwarm melk met vanille. Klop dooiers met suiker.
+2. Giet warme melk erbij. Terug in pan, op laag vuur tot 82°C (niet koken!).
+3. Zeef, koel.
+4. Eiwit: klop stijf. Voeg suiker toe tot glanzend.
+5. Verhit een laag melk of water in een pan.
+6. Schep bollen eiwit erin met 2 lepels. Poche 1 min per kant.
+7. Haal eruit op keukenpapier.
+8. Karamel: smelt suiker met water tot goudbruin.
+9. Giet custard in glaasjes, leg eiwitwolk erop, besprenkel met karamel.
+
+## Tips
+- Custard mag niet koken, anders wordt het rauw-eier-smaak.
+- Klassiek Frans — ook heerlijk met geschaafde amandelen.`
+},
+{
+  id: "appel-crumble", naam: "Appelcrumble", categorie: "dessert", emoji: "🍎",
+  tags: ["dessert","engels","appel","crumble","havermout","kaneel","snel"],
+  beschrijving: "Engels dessert: gebakken appels met knapperige crumble-laag.",
+  markdown: `# Appelcrumble
+
+**Tijd:** 1u · **Oven:** 180°C · **Porties:** 6
+
+## Ingrediënten
+Vulling:
+- 6 appels (Elstar, Boskoop)
+- 50 g bruine suiker
+- 1 tl kaneel
+- 1 el citroensap
+- 50 g rozijnen (optioneel)
+
+Crumble:
+- 150 g bloem
+- 100 g koude boter in blokjes
+- 100 g bruine suiker
+- 50 g havermout
+- 1/2 tl kaneel
+- Snufje zout
+
+## Bereiding
+1. Verwarm de oven voor op 180°C. Vet een ovenschaal (24 cm) in.
+2. Schil appels, snijd in blokjes.
+3. Meng met suiker, kaneel, citroensap en rozijnen.
+4. Doe in de schaal.
+5. Kneed crumble-ingrediënten met vingertoppen tot grof kruimelig.
+6. Strooi over de appels.
+7. Bak 30-35 minuten tot goudbruin en pruttelend.
+
+## Tips
+- Varianten: met peren, pruimen, rabarber of bessen.
+- Lekker met vanille-ijs of custard.`
+},
+{
+  id: "baklava", naam: "Baklava", categorie: "dessert", emoji: "🧆",
+  tags: ["dessert","grieks","turks","filodeeg","noten","honing","mediterraans"],
+  beschrijving: "Turkse/Griekse klassieker: laagjes filodeeg, noten en honingsiroop.",
+  markdown: `# Baklava
+
+**Tijd:** 1u 30min · **Oven:** 175°C · **Porties:** 24 stukken
+
+## Ingrediënten
+- 1 pak filodeeg (ongeveer 450 g, 20 vellen)
+- 200 g gesmolten boter
+- 400 g gehakte walnoten, amandelen of pistache
+- 100 g suiker
+- 2 tl kaneel
+
+Siroop:
+- 300 g suiker
+- 200 ml water
+- 150 g honing
+- 1 el citroensap
+- Enkele druppels rozenwater (optioneel)
+
+## Bereiding
+1. Verwarm de oven voor op 175°C. Vet een ovenschaal (24x30 cm) in.
+2. Meng noten met suiker en kaneel.
+3. Leg 1 vel filo in de schaal, kwast met boter. Herhaal — 8 lagen totaal.
+4. Strooi 1/3 van de notenmix.
+5. 4 lagen filodeeg met boter.
+6. Nog 1/3 noten.
+7. 4 lagen filodeeg met boter.
+8. Rest noten.
+9. 8 lagen filodeeg met boter — eindig met boter.
+10. Snijd vóór bakken in ruiten met scherp mes.
+11. Bak 40-45 minuten tot goudbruin.
+12. Siroop: kook suiker, water en citroen 5 min. Voeg honing en rozenwater toe.
+13. Giet lauwe siroop over de hete baklava. Volledig laten afkoelen.
+
+## Tips
+- Hete baklava + koude siroop (of andersom) = beste opname.
+- Een nacht laten intrekken = beter van smaak.`
+},
+{
+  id: "churros", naam: "Churros", categorie: "dessert", emoji: "🥖",
+  tags: ["dessert","spaans","gefrituurd","chocolade","kaneelsuiker","snel"],
+  beschrijving: "Spaanse gefrituurde deegstaafjes met kaneelsuiker en chocoladesaus.",
+  markdown: `# Churros
+
+**Tijd:** 30 min · **Pan:** frituur 180°C · **Porties:** 20 stuks
+
+## Ingrediënten
+Deeg:
+- 250 ml water
+- 50 g boter
+- 1 el suiker
+- Snufje zout
+- 150 g bloem
+- 1 ei
+
+Afwerking:
+- 100 g suiker
+- 2 tl kaneel
+- Zonnebloemolie om te frituren
+
+Chocoladesaus:
+- 100 g pure chocolade
+- 100 ml slagroom
+
+## Bereiding
+1. Breng water, boter, suiker en zout aan de kook.
+2. Voeg bloem in één keer toe. Roer tot een deegbal.
+3. Haal van het vuur, laat 2 min afkoelen.
+4. Klop het ei erdoor.
+5. Doe het deeg in een spuitzak met stertule.
+6. Verhit olie tot 180°C.
+7. Spuit 10 cm lange staafjes in de olie (snijd af met een schaar).
+8. Frituur 3-4 min goudbruin. Draai halverwege.
+9. Op keukenpapier uit laten lekken.
+10. Rol door kaneelsuiker.
+11. Saus: verwarm slagroom, giet over gehakte chocolade. Roer glad.
+
+## Tips
+- Stertule geeft de typische ribbels — gewone tule geeft gladde staafjes.
+- Olie op temperatuur houden met een frituurthermometer.`
+},
+{
+  id: "cannoli", naam: "Cannoli", categorie: "dessert", emoji: "🥐",
+  tags: ["dessert","italiaans","ricotta","gefrituurd","siciliaans","chocolade"],
+  beschrijving: "Siciliaanse gefrituurde deegbuisjes met ricotta-vulling.",
+  markdown: `# Cannoli
+
+**Tijd:** 1u 30min · **Pan:** frituur 180°C · **Porties:** 12 cannoli
+
+## Ingrediënten
+Deeg:
+- 250 g bloem
+- 25 g suiker
+- Snufje zout
+- 2 el witte wijnazijn
+- 1 ei
+- 1 el boter, zacht
+- 2-3 el water (indien nodig)
+
+Vulling:
+- 500 g ricotta (gezeefd)
+- 100 g poedersuiker
+- 1 tl vanille-extract
+- Rasp van 1 sinaasappel
+- 75 g mini-chocoladechips
+
+Afwerking:
+- Zonnebloemolie om te frituren
+- 50 g gehakte pistache
+- Poedersuiker
+
+## Bereiding
+1. Kneed deegingrediënten tot een gladde bal. 30 min rust.
+2. Rol uit tot 2 mm dik. Steek ovalen van 10 cm uit.
+3. Vouw rond cannolibuisjes (kan ook met aluminiumrol).
+4. Bestrijk de rand met eiwit om te sluiten.
+5. Frituur 2 min goudbruin op 180°C. Laat afkoelen.
+6. Trek voorzichtig van de buisjes.
+7. Vulling: meng ricotta, poedersuiker, vanille en sinaasappelrasp. Spatel chocolade erdoor.
+8. Vul een spuitzak. Spuit in de cannolibuisjes.
+9. Dip beide uiteinden in pistache.
+10. Bestrooi met poedersuiker.
+
+## Tips
+- Ricotta goed uitlekken in een zeef (minimaal 1 uur) voor stevige vulling.
+- Vulling pas aanbrengen vlak voor serveren — anders worden de buisjes slap.`
+},
+{
+  id: "scones", naam: "Scones", categorie: "brood", emoji: "☕",
+  tags: ["brood","engels","scones","high-tea","clotted-cream","jam","rozijn"],
+  beschrijving: "Engelse theebroodjes voor bij de high tea.",
+  markdown: `# Scones
+
+**Tijd:** 30 min · **Oven:** 220°C · **Porties:** 8 scones
+
+## Ingrediënten
+- 400 g zelfrijzend bakmeel
+- 1 tl bakpoeder
+- 1 tl zout
+- 50 g suiker
+- 100 g koude boter in blokjes
+- 2 eieren
+- 150 ml karnemelk (of melk)
+- 100 g rozijnen (optioneel)
+- 1 ei voor insmeren
+
+## Bereiding
+1. Verwarm de oven voor op 220°C.
+2. Meng bakmeel, bakpoeder, zout en suiker.
+3. Wrijf de boter tussen je vingers door het meel tot kruimelig.
+4. Klop 2 eieren met karnemelk.
+5. Giet bij het meel, meng kort tot een deeg. Niet kneden!
+6. Voeg optioneel rozijnen toe.
+7. Druk uit op een werkblad tot 3 cm dik.
+8. Steek rondjes uit (6 cm). Niet draaien tijdens uitsteken — druk recht omlaag.
+9. Leg op bakpapier. Bestrijk de bovenkant (niet de zijkanten) met ei.
+10. Bak 12-15 minuten goudbruin.
+
+## Tips
+- Niet draaien bij het uitsteken: anders rijzen ze scheef op.
+- Serveer lauw met clotted cream (of mascarpone) en aardbeienjam.`
 }
 
 ];
