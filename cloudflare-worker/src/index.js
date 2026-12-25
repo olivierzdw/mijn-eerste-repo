@@ -13,6 +13,7 @@ const ALLOWED_ORIGINS = [
 ];
 
 const CLAUDE_MODEL = "claude-sonnet-4-5";
+const GEMINI_MODEL = "gemini-3.5-flash-lite";
 
 function corsHeaders(origin) {
   const allow = ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0];
@@ -58,7 +59,7 @@ export default {
         return jsonResp({ error: "Server mist GEMINI_API_KEY" }, 500, origin);
       }
       try {
-        const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${env.GEMINI_API_KEY}`;
+        const geminiUrl = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${env.GEMINI_API_KEY}`;
         const geminiResp = await fetch(geminiUrl, {
           method: "POST",
           headers: { "content-type": "application/json" },
@@ -71,7 +72,7 @@ export default {
               parts: [{ text: String(m.content || "").slice(0, 2000) }],
             })),
             generationConfig: {
-              maxOutputTokens: 1024,
+              maxOutputTokens: 4096, // ruim, want denkstappen kunnen meetellen
               temperature: 0.7,
             },
           }),
