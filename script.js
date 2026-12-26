@@ -4238,7 +4238,7 @@ function toonBakkenOverOns() {
 let hulpBegroet = false;
 var hulpOpenRecept = null; // recept dat na het inloggen open moet
 
-const HULP_SNELKNOPPEN = ["Verras me", "Maak een menu", "Iets snels", "Iets met chocolade", "Vertel een grapje"];
+const HULP_SNELKNOPPEN = ["Verras me", "Maak een menu", "Menu uit een land", "Iets snels", "Iets met chocolade", "Vertel een grapje"];
 
 // Zelf aanpassen mag! Zet elk grapje tussen aanhalingstekens, met een komma erachter.
 const HULP_GRAPJES = [
@@ -4337,6 +4337,35 @@ function hulpZoek(vraag) {
   return { recepten: treffers.map(t => t.r), zonder: niet.length > 0 };
 }
 
+// Menu uit één land: per gang een paar recepten (id's uit data/bakken-recepten.js).
+const HULP_LANDEN = {
+  "Italië": { vlag: "🇮🇹", woorden: /\bital/, voor: ["burrata-tomaat", "bruschetta-tomaat", "caprese", "minestrone"],
+    hoofd: ["groentelasagne", "champignonrisotto", "cannelloni-spinazie-ricotta", "pasta-pesto", "linzenbolognese"], na: ["tiramisu", "panna-cotta", "cannoli"] },
+  "Frankrijk": { vlag: "🇫🇷", woorden: /\b(frankrijk|frans)/, voor: ["franse-uiensoep", "olijventapenade"],
+    hoofd: ["ratatouille", "aardappelgratin"], na: ["creme-brulee", "chocolade-mousse", "ile-flottante", "clafoutis", "tarte-tatin"] },
+  "Spanje": { vlag: "🇪🇸", woorden: /\bspa(nje|ans)/, voor: ["gazpacho", "knoflookgarnalen"],
+    hoofd: ["paella-garnalen", "spaanse-tortilla"], na: ["churros"] },
+  "Griekenland": { vlag: "🇬🇷", woorden: /\bgriek/, voor: ["tzatziki", "griekse-salade"],
+    hoofd: ["moussaka-linzen", "spanakopita"], na: ["baklava"] },
+  "Nederland": { vlag: "🇳🇱", woorden: /\b(nederland|holland)/, voor: ["mosterdsoep"],
+    hoofd: ["hutspot", "boerenkoolstamppot", "andijviestamppot", "zuurkoolschotel", "kabeljauw-mosterdsaus"], na: ["poffertjes", "appeltaart", "wentelteefjes"] },
+  "Engeland": { vlag: "🇬🇧", woorden: /\b(engels|engeland|brits)/, voor: ["makreelpate"],
+    hoofd: ["fish-and-chips-oven", "vispastei-aardappel"], na: ["eton-mess", "appel-crumble", "broodpudding"] },
+  "Mexico": { vlag: "🇲🇽", woorden: /\bmexic/, voor: ["guacamole"],
+    hoofd: ["vistacos", "quesadillas-bonen", "burrito-bowl"], na: ["tres-leches"] },
+  "Indonesië": { vlag: "🇮🇩", woorden: /\bindones/, voor: ["loempiaatjes-oven"],
+    hoofd: ["groente-nasi", "groentebami"], na: ["pisang-goreng-oven"] },
+  "India": { vlag: "🇮🇳", woorden: /\bindia/, voor: ["samosas-oven"],
+    hoofd: ["kikkererwtencurry"], na: ["mangolassi"] },
+};
+
+function hulpLandMenu(land) {
+  const l = HULP_LANDEN[land];
+  const gang = ids => hulpKies(hulpBib().filter(r => ids.includes(r.id)), 1);
+  return { tekst: `${l.vlag} Jouw menu uit ${land}: een voorgerecht, een hoofdgerecht en een toetje.`,
+    recepten: [...gang(l.voor), ...gang(l.hoofd), ...gang(l.na)], keuzes: [`Nog een menu uit ${land}`, "Menu uit een ander land"] };
+}
+
 function hulpAntwoord(vraag) {
   const v = hulpNormaal(vraag);
   if (/allergi|gluten|lactose/.test(v)) {
@@ -4346,7 +4375,13 @@ function hulpAntwoord(vraag) {
   if (/verras|random|willekeurig|weet (ik )?niet/.test(v)) {
     return { tekst: "Wat dacht je van deze?", recepten: hulpKies(hulpBib(), 1) };
   }
-  if (/\bmenu\b|driegangen/.test(v)) {
+  const land = Object.keys(HULP_LANDEN).find(l => HULP_LANDEN[l].woorden.test(v));
+  const wilMenu = /menu|driegangen|gangen/.test(v);
+  if (land && (wilMenu || v.split(" ").includes(hulpNormaal(land)))) return hulpLandMenu(land);
+  if (/\bland(en)?\b/.test(v)) {
+    return { tekst: "Uit welk land wil je een menu?", keuzes: Object.keys(HULP_LANDEN).map(l => `${HULP_LANDEN[l].vlag} ${l}`) };
+  }
+  if (wilMenu) {
     const gang = c => hulpKies(hulpBib().filter(r => r.categorie === c), 1);
     return { tekst: "Jouw menu: een voorgerecht, een hoofdgerecht en een toetje. Eet smakelijk!",
       recepten: [...gang("voorgerecht"), ...gang("hoofdgerecht"), ...gang("dessert")] };
@@ -4354,7 +4389,7 @@ function hulpAntwoord(vraag) {
   if (/^(hoi|hallo|hey|hai|hee|goede\w*)( |$)/.test(v) && v.split(" ").length <= 2) return { tekst: "Hoi! Waar heb je zin in?" };
   if (/dank|bedankt|thanks/.test(v)) return { tekst: "Graag gedaan! Veel plezier in de keuken. 👩‍🍳" };
   if (/^help$|wat kun je|wat kan je|wie ben je/.test(v)) {
-    return { tekst: "Ik ben een robotje dat zoekt in alle recepten van Olliebet. Typ bijvoorbeeld \"soep met tomaat\", \"snel toetje\" of \"koekjes zonder noten\"." };
+    return { tekst: "Ik ben een robotje dat zoekt in alle recepten van Olliebet. Typ bijvoorbeeld \"soep met tomaat\", \"snel toetje\", \"menu uit Italië\" of \"koekjes zonder noten\"." };
   }
   const uitslag = hulpZoek(vraag);
   if (!uitslag) return { tekst: "Dat snap ik niet helemaal. Noem een ingrediënt of gerecht, zoals \"iets met zalm\"." };
@@ -4399,6 +4434,20 @@ function hulpToonRecepten(recepten) {
   toonMeer();
 }
 
+function hulpToonKeuzes(keuzes) {
+  const lijst = document.getElementById("chatbot-berichten");
+  if (!lijst || !keuzes || !keuzes.length) return;
+  const vak = document.createElement("div");
+  vak.className = "hulp-snel hulp-keuzes";
+  for (const k of keuzes) {
+    const knop = document.createElement("button");
+    knop.textContent = k;
+    knop.onclick = () => hulpVraag(k);
+    vak.appendChild(knop);
+  }
+  lijst.appendChild(vak);
+}
+
 function chatbotToggle() {
   const wrap = document.getElementById("chatbot");
   const paneel = document.getElementById("chatbot-paneel");
@@ -4436,6 +4485,7 @@ function hulpVraag(vraag) {
   const a = hulpAntwoord(vraag);
   chatbotRenderBericht("bot", a.tekst);
   hulpToonRecepten(a.recepten);
+  hulpToonKeuzes(a.keuzes);
   const lijst = document.getElementById("chatbot-berichten");
   if (lijst && eigen) lijst.scrollTop = eigen.offsetTop - lijst.offsetTop - 10;
 }

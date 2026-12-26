@@ -7785,5 +7785,155 @@ Topping:
 ## Tips
 - Verse munt maakt het af.
 - Ook koud lekker als lunch.`
+},
+{
+  id: "burrata-tomaat", naam: "Burrata met tomaat en basilicum", categorie: "voorgerecht", emoji: "🧀",
+  tags: ["voorgerechten","burrata","kaas","tomaat","italiaans","snel","vegetarisch"],
+  beschrijving: "Zachte romige kaas op zoete tomaatjes.",
+  markdown: `# Burrata met tomaat en basilicum
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 2 bollen burrata
+- 500 g gekleurde cherrytomaten, gehalveerd
+- 3 el goede olijfolie
+- 1 el balsamicoazijn
+- Handje verse basilicum
+- Zout en peper
+- 4 sneetjes geroosterde ciabatta
+
+## Bereiding
+1. Haal de burrata 20 minuten van tevoren uit de koelkast en laat uitlekken.
+2. Meng tomaten met 2 el olie, balsamico, zout en peper.
+3. Verdeel over een schaal en leg de burrata erop.
+4. Snijd de bollen open, zodat de romige binnenkant eruit loopt.
+5. Besprenkel met de rest van de olie, bestrooi met basilicum en serveer met ciabatta.
+
+## Tips
+- Geen burrata? Gebruik buffelmozzarella.
+- Kijk op de verpakking of de kaas van gepasteuriseerde melk is als je zwanger bent.`
+},
+{
+  id: "mosterdsoep", naam: "Groningse mosterdsoep", categorie: "voorgerecht", emoji: "🍲",
+  tags: ["voorgerechten","soep","mosterd","hollands","prei","vegetarisch"],
+  beschrijving: "Romige Hollandse soep met prei.",
+  markdown: `# Groningse mosterdsoep
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 prei, in dunne ringen
+- 50 g boter
+- 50 g bloem
+- 1 liter groentebouillon
+- 3 el grove mosterd
+- 125 ml kookroom
+- Peper
+- Bieslook
+
+## Bereiding
+1. Was de prei goed en bak hem 5 minuten zacht in de boter.
+2. Roer de bloem erdoor en gaar 2 minuten.
+3. Giet beetje bij beetje de bouillon erbij en blijf roeren tot de soep glad is.
+4. Kook 10 minuten zacht.
+5. Roer mosterd en room erdoor, verwarm nog even en breng op smaak met peper en bieslook.
+
+## Tips
+- Voeg de mosterd pas op het einde toe, dan blijft de smaak fris.
+- Lekker met roggebrood.`
+},
+{
+  id: "tres-leches", naam: "Tres leches cake", categorie: "dessert", emoji: "🥛",
+  tags: ["dessert","toetje","cake","mexicaans","melk","feest"],
+  beschrijving: "Luchtige Mexicaanse cake, doordrenkt met drie soorten melk.",
+  markdown: `# Tres leches cake
+
+**Tijd:** 1u + 4u koelen · **Oven:** 175°C · **Porties:** 12 stukken
+
+## Ingrediënten
+- 5 eieren, gesplitst
+- 200 g suiker
+- 1 tl vanille-extract
+- 80 ml melk
+- 150 g bloem
+- 2 tl bakpoeder
+- Snufje zout
+- 1 blikje gecondenseerde melk (ongeveer 400 g)
+- 300 ml koffiemelk (volle)
+- 100 ml volle melk
+- 300 ml slagroom
+- 2 el poedersuiker
+- Kaneel
+
+## Bereiding
+1. Verwarm de oven voor op 175°C en vet een schaal van ongeveer 23 x 33 cm in.
+2. Klop de eidooiers met 150 g suiker dik en licht. Roer vanille en 80 ml melk erdoor.
+3. Spatel bloem, bakpoeder en zout erdoor.
+4. Klop de eiwitten met de rest van de suiker stijf en spatel ze voorzichtig door het beslag.
+5. Bak 25-30 minuten en laat afkoelen. Prik met een vork overal gaatjes.
+6. Meng gecondenseerde melk, koffiemelk en volle melk en giet langzaam over de cake.
+7. Zet minstens 4 uur in de koelkast.
+8. Klop slagroom met poedersuiker stijf, verdeel erover en bestrooi met kaneel.
+
+## Tips
+- De cake lijkt eerst te nat, maar zuigt alles op.
+- Een dag van tevoren maken kan heel goed.`
+},
+{
+  id: "pisang-goreng-oven", naam: "Pisang goreng uit de oven", categorie: "dessert", emoji: "🍌",
+  tags: ["dessert","toetje","banaan","indonesisch","snel"],
+  beschrijving: "Krokante gebakken banaan zonder frituurpan.",
+  markdown: `# Pisang goreng uit de oven
+
+**Tijd:** 30min · **Oven:** 210°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 stevige bananen
+- 60 g bloem
+- 1 ei, losgeklopt
+- 75 g panko
+- 25 g kokosrasp
+- 1 el suiker
+- 3 el zonnebloemolie
+- Poedersuiker of honing
+
+## Bereiding
+1. Verwarm de oven voor op 210°C en bekleed een bakplaat met bakpapier.
+2. Meng panko, kokos, suiker en olie.
+3. Snijd elke banaan in 3 stukken.
+4. Haal ze door de bloem, dan door het ei en dan door de panko.
+5. Bak 15-18 minuten goudbruin en keer halverwege om.
+6. Serveer warm met poedersuiker of honing.
+
+## Tips
+- Neem bananen die net rijp zijn, anders worden ze papperig.
+- Lekker met een bolletje vanille-ijs.`
+},
+{
+  id: "mangolassi", naam: "Mangolassi", categorie: "dessert", emoji: "🥭",
+  tags: ["dessert","toetje","drankje","mango","yoghurt","indiaas","snel","vegetarisch"],
+  beschrijving: "Dik en fris yoghurttoetje om te drinken.",
+  markdown: `# Mangolassi
+
+**Tijd:** 10min · **Oven:** niet nodig · **Porties:** 4 glazen
+
+## Ingrediënten
+- 2 rijpe mango's
+- 500 g volle yoghurt
+- 150 ml koude melk
+- 1 el honing
+- 1/4 tl gemalen kardemom
+- IJsblokjes
+
+## Bereiding
+1. Schil de mango's en snijd het vruchtvlees van de pit.
+2. Pureer met yoghurt, melk, honing en kardemom tot alles glad is.
+3. Proef en voeg eventueel extra honing toe.
+4. Serveer meteen met ijsblokjes.
+
+## Tips
+- Mango uit de diepvries werkt ook goed.
+- Geef geen honing aan kinderen onder de 1 jaar.`
 }
 ];

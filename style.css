@@ -3950,6 +3950,9 @@ button:hover {
 }
 .hulp-snel button:hover { background: rgba(255,255,255,0.12); }
 
+.hulp-keuzes { padding: 0; background: none; }
+.hulp-keuzes button { font-size: 0.88rem; padding: 7px 12px; }
+
 /* Paneel open: wolk weg */
 #chatbot.open .chatbot-wolk {
   display: none;
