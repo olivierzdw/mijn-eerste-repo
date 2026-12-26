@@ -6215,6 +6215,579 @@ Topping:
 - Eieren van een week oud pellen makkelijker dan heel verse.
 - Eet ze dezelfde dag op.`
 },
+{
+  id: "courgettesoep", naam: "Courgettesoep", categorie: "voorgerecht", emoji: "🥒",
+  tags: ["voorgerechten","soep","courgette","vegetarisch"],
+  beschrijving: "Lichte groene soep met kruidenkaas.",
+  markdown: `# Courgettesoep
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 1 teen knoflook, fijngehakt
+- 2 el olijfolie
+- 3 courgettes, in stukken
+- 750 ml groentebouillon
+- 100 g kruidenroomkaas
+- Zout en peper
+
+## Bereiding
+1. Bak de ui 5 minuten in de olie en de knoflook 1 minuut mee.
+2. Voeg courgette en bouillon toe en kook 12 minuten zacht.
+3. Haal van het vuur, voeg de roomkaas toe en pureer glad.
+4. Breng op smaak met zout en peper.
+
+## Tips
+- Laat de schil eraan voor een mooie groene kleur.
+- Lekker met croutons.`
+},
+{
+  id: "linzensoep", naam: "Rode linzensoep", categorie: "voorgerecht", emoji: "🍲",
+  tags: ["voorgerechten","soep","linzen","turks","vegan","vegetarisch"],
+  beschrijving: "Turkse soep met komijn en citroen.",
+  markdown: `# Rode linzensoep
+
+**Tijd:** 35min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 2 wortels, in blokjes
+- 2 tenen knoflook, fijngehakt
+- 2 el olijfolie
+- 2 tl gemalen komijn
+- 1 tl paprikapoeder
+- 2 el tomatenpuree
+- 250 g rode linzen, afgespoeld
+- 1,25 liter groentebouillon
+- 1 citroen
+
+## Bereiding
+1. Bak ui en wortel 6 minuten in de olie.
+2. Bak knoflook, specerijen en tomatenpuree 1 minuut mee.
+3. Voeg linzen en bouillon toe en kook 20 minuten zacht. Roer af en toe.
+4. Pureer glad en voeg water toe als de soep te dik is.
+5. Serveer met partjes citroen.
+
+## Tips
+- Rode linzen hoef je niet te weken.
+- Lekker met pitabrood.`
+},
+{
+  id: "broccolisoep", naam: "Broccolisoep met kaas", categorie: "voorgerecht", emoji: "🥦",
+  tags: ["voorgerechten","soep","broccoli","kaas","vegetarisch"],
+  beschrijving: "Romige soep die je hele broccoli gebruikt.",
+  markdown: `# Broccolisoep met kaas
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 broccoli (ongeveer 500 g)
+- 1 ui, gesnipperd
+- 1 aardappel, in blokjes
+- 25 g boter
+- 900 ml groentebouillon
+- 100 g geraspte belegen kaas
+- Zout, peper en nootmuskaat
+
+## Bereiding
+1. Snijd de broccoli in roosjes en de geschilde stronk in blokjes.
+2. Bak de ui 5 minuten in de boter.
+3. Voeg aardappel, stronk en bouillon toe en kook 8 minuten. Voeg de roosjes toe en kook nog 7 minuten.
+4. Pureer glad en roer van het vuur af de kaas erdoor.
+5. Breng op smaak met peper, nootmuskaat en eventueel zout.
+
+## Tips
+- Proef voor je zout toevoegt, want kaas is al zout.
+- Houd een paar roosjes apart als garnering.`
+},
+{
+  id: "aardappel-preisoep", naam: "Aardappel-preisoep", categorie: "voorgerecht", emoji: "🥔",
+  tags: ["voorgerechten","soep","aardappel","prei","winter","vegetarisch"],
+  beschrijving: "Zachte vullende soep voor koude dagen.",
+  markdown: `# Aardappel-preisoep
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 3 preien, in ringen
+- 40 g boter
+- 400 g kruimige aardappels, in blokjes
+- 1 liter groentebouillon
+- 100 ml kookroom
+- Bieslook
+- Zout en peper
+
+## Bereiding
+1. Was de prei goed en bak hem 8 minuten zacht in de boter, zonder te bruinen.
+2. Voeg aardappels en bouillon toe en kook 18 minuten.
+3. Pureer kort tot de soep glad is.
+4. Roer de room erdoor en breng op smaak.
+5. Bestrooi met bieslook.
+
+## Tips
+- Niet te lang pureren, anders wordt de aardappel plakkerig.
+- Ook lekker met reepjes gerookte zalm.`
+},
+{
+  id: "champignonsoep", naam: "Champignonsoep", categorie: "voorgerecht", emoji: "🍄",
+  tags: ["voorgerechten","soep","champignons","vegetarisch"],
+  beschrijving: "Ouderwetse romige soep van gebakken champignons.",
+  markdown: `# Champignonsoep
+
+**Tijd:** 35min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 500 g champignons, in plakjes
+- 1 ui, gesnipperd
+- 50 g boter
+- 1 tl tijm
+- 40 g bloem
+- 1 liter groentebouillon
+- 100 ml kookroom
+- Zout, peper en peterselie
+
+## Bereiding
+1. Bak de champignons in de boter tot het vocht weg is en ze bruin worden.
+2. Bak ui en tijm 4 minuten mee.
+3. Roer de bloem erdoor en gaar 2 minuten.
+4. Giet beetje bij beetje de bouillon erbij en kook 10 minuten zacht.
+5. Roer de room erdoor, breng op smaak en bestrooi met peterselie.
+
+## Tips
+- Neem verschillende soorten paddenstoelen uit de winkel.
+- Pureer de helft voor een dikkere soep.`
+},
+{
+  id: "gazpacho", naam: "Gazpacho", categorie: "voorgerecht", emoji: "🍅",
+  tags: ["voorgerechten","soep","koud","tomaat","spaans","zomer","vegan","vegetarisch"],
+  beschrijving: "Koude Spaanse soep voor warme dagen.",
+  markdown: `# Gazpacho
+
+**Tijd:** 15min + 2u koelen · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg rijpe tomaten, in stukken
+- 1 komkommer, geschild en in stukken
+- 1 rode paprika, in stukken
+- 1 kleine teen knoflook
+- 1 sneetje oud witbrood, zonder korst
+- 3 el olijfolie
+- 1 el rodewijnazijn of citroensap
+- Zout en peper
+
+## Bereiding
+1. Doe alles in een blender en pureer heel glad.
+2. Zeef de soep als je geen velletjes wilt.
+3. Breng op smaak met zout en peper.
+4. Zet minstens 2 uur in de koelkast.
+5. Roer door en serveer goed koud.
+
+## Tips
+- Strooi er kleine blokjes komkommer en paprika over.
+- Hoe rijper de tomaten, hoe lekkerder.`
+},
+{
+  id: "minestrone", naam: "Minestrone", categorie: "voorgerecht", emoji: "🥣",
+  tags: ["voorgerechten","soep","italiaans","groente","bonen","pasta","vegetarisch"],
+  beschrijving: "Italiaanse soep vol groente, bonen en pasta.",
+  markdown: `# Minestrone
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 6 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 2 wortels, in blokjes
+- 2 stengels bleekselderij, in plakjes
+- 2 el olijfolie
+- 2 tenen knoflook, fijngehakt
+- 400 g tomatenblokjes (blik)
+- 1,5 liter groentebouillon
+- 1 courgette, in blokjes
+- 400 g witte bonen (blik), uitgelekt
+- 100 g kleine soeppasta
+- Zout, peper en basilicum
+
+## Bereiding
+1. Bak ui, wortel en selderij 8 minuten in de olie. Bak de knoflook 1 minuut mee.
+2. Voeg tomaten en bouillon toe en kook 15 minuten zacht.
+3. Voeg courgette, bonen en pasta toe en kook tot de pasta gaar is, ongeveer 10 minuten.
+4. Breng op smaak en bestrooi met basilicum.
+
+## Tips
+- Kook de pasta apart als je soep wilt bewaren.
+- Een lepel pesto erop maakt hem extra lekker.`
+},
+{
+  id: "guacamole", naam: "Guacamole", categorie: "voorgerecht", emoji: "🥑",
+  tags: ["voorgerechten","dip","avocado","mexicaans","snel","vegan","vegetarisch"],
+  beschrijving: "Verse dip van avocado en limoen.",
+  markdown: `# Guacamole
+
+**Tijd:** 10min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 3 rijpe avocado's
+- 1 limoen, het sap
+- 1 tomaat, zonder zaadjes, in blokjes
+- 1/2 rode ui, heel fijngesnipperd
+- 1 el koriander, fijngehakt
+- Zout en peper
+- Tortillachips
+
+## Bereiding
+1. Halveer de avocado's, haal de pit eruit en schep het vruchtvlees in een kom.
+2. Prak grof met het limoensap.
+3. Schep tomaat, ui en koriander erdoor.
+4. Breng op smaak en serveer meteen met tortillachips.
+
+## Tips
+- Leg folie direct op de dip, dan wordt hij minder snel bruin.
+- Peterselie kan in plaats van koriander.`
+},
+{
+  id: "tzatziki", naam: "Tzatziki", categorie: "voorgerecht", emoji: "🥒",
+  tags: ["voorgerechten","dip","komkommer","yoghurt","grieks","snel","vegetarisch"],
+  beschrijving: "Frisse Griekse dip met knoflook.",
+  markdown: `# Tzatziki
+
+**Tijd:** 15min + 30min koelen · **Oven:** niet nodig · **Porties:** 6 personen
+
+## Ingrediënten
+- 1 komkommer
+- 1/2 tl zout
+- 400 g Griekse yoghurt
+- 1 teen knoflook, geperst
+- 1 el olijfolie
+- 1 el citroensap
+- 1 el verse dille of munt, fijngehakt
+
+## Bereiding
+1. Rasp de komkommer, meng met het zout en laat 10 minuten staan.
+2. Knijp het vocht er goed uit.
+3. Meng met yoghurt, knoflook, olie, citroensap en kruiden.
+4. Zet 30 minuten in de koelkast.
+
+## Tips
+- Knijp de komkommer echt droog, anders wordt de dip waterig.
+- Lekker met warm brood of falafel.`
+},
+{
+  id: "tonijnsalade", naam: "Tonijnsalade op toast", categorie: "voorgerecht", emoji: "🐟",
+  tags: ["voorgerechten","tonijn","vis","salade","toast","snel"],
+  beschrijving: "Frisse tonijnsalade met een knapperig toastje.",
+  markdown: `# Tonijnsalade op toast
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 16 toastjes
+
+## Ingrediënten
+- 2 blikjes tonijn op water, uitgelekt
+- 3 el mayonaise
+- 1 el yoghurt
+- 1 kleine rode ui, fijngesnipperd
+- 2 augurken, in kleine blokjes
+- 1 tl citroensap
+- Peper
+- 16 toastjes
+
+## Bereiding
+1. Prak de tonijn los met een vork.
+2. Meng met mayonaise, yoghurt, ui, augurk en citroensap.
+3. Breng op smaak met peper.
+4. Schep vlak voor het serveren op de toastjes.
+
+## Tips
+- Laat de tonijn goed uitlekken.
+- In de koelkast blijft de salade 2 dagen goed.`
+},
+{
+  id: "griekse-salade", naam: "Griekse salade", categorie: "voorgerecht", emoji: "🥗",
+  tags: ["voorgerechten","salade","grieks","feta","olijven","snel","vegetarisch"],
+  beschrijving: "Knapperige salade met feta en olijven.",
+  markdown: `# Griekse salade
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 tomaten, in partjes
+- 1 komkommer, in halve plakken
+- 1 groene paprika, in reepjes
+- 1 rode ui, in dunne ringen
+- 100 g zwarte olijven zonder pit
+- 200 g feta
+- 4 el olijfolie
+- 1 el rodewijnazijn of citroensap
+- 1 tl gedroogde oregano
+
+## Bereiding
+1. Leg de groente en olijven in een schaal.
+2. Klop olie, azijn en de helft van de oregano door elkaar en schep erdoor.
+3. Leg de feta in plakken of blokjes erop.
+4. Bestrooi met de rest van de oregano.
+
+## Tips
+- Zout is meestal niet nodig, want feta is al zout.
+- Leg de ui 10 minuten in koud water voor een zachtere smaak.`
+},
+{
+  id: "makreelpate", naam: "Makreelpaté", categorie: "voorgerecht", emoji: "🐟",
+  tags: ["voorgerechten","makreel","vis","smeersel","snel"],
+  beschrijving: "Smeuïg smeersel van gerookte makreel.",
+  markdown: `# Makreelpaté
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 6 personen
+
+## Ingrediënten
+- 250 g gerookte makreelfilet
+- 150 g roomkaas
+- 2 el crème fraîche
+- 1 el citroensap
+- 1 tl mosterd
+- 1 el bieslook, fijngeknipt
+- Peper
+
+## Bereiding
+1. Verwijder het vel en alle graatjes van de makreel.
+2. Prak de vis fijn met een vork.
+3. Roer roomkaas, crème fraîche, citroensap en mosterd erdoor.
+4. Breng op smaak met bieslook en peper.
+
+## Tips
+- Lekker op geroosterd roggebrood.
+- Bewaar gekoeld en eet binnen 2 dagen op.`
+},
+{
+  id: "knoflookgarnalen", naam: "Knoflookgarnalen", categorie: "voorgerecht", emoji: "🍤",
+  tags: ["voorgerechten","garnalen","knoflook","vis","tapas","spaans","snel"],
+  beschrijving: "Spaanse tapas die in een kwartier klaar is.",
+  markdown: `# Knoflookgarnalen
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g rauwe gepelde garnalen, ontdooid
+- 4 tenen knoflook, in dunne plakjes
+- 5 el olijfolie
+- 1/2 tl paprikapoeder
+- 1 el citroensap
+- 1 el peterselie, fijngehakt
+- Zout
+- Stokbrood
+
+## Bereiding
+1. Dep de garnalen goed droog.
+2. Verwarm de olie met de knoflook op laag vuur tot die lichtgeel is.
+3. Zet het vuur hoger, voeg garnalen en paprikapoeder toe en bak 3-4 minuten, tot ze roze zijn.
+4. Voeg citroensap, zout en peterselie toe en serveer met brood.
+
+## Tips
+- Natte garnalen laten de olie spatten, dus dep ze droog.
+- Bruine knoflook smaakt bitter.`
+},
+{
+  id: "loempiaatjes-oven", naam: "Groenteloempiaatjes uit de oven", categorie: "voorgerecht", emoji: "🥢",
+  tags: ["voorgerechten","loempia","groente","aziatisch","oven","vegetarisch"],
+  beschrijving: "Krokante rolletjes zonder frituren.",
+  markdown: `# Groenteloempiaatjes uit de oven
+
+**Tijd:** 45min · **Oven:** 200°C · **Porties:** 12 stuks
+
+## Ingrediënten
+- 250 g spitskool, in dunne reepjes
+- 2 wortels, geraspt
+- 100 g taugé
+- 3 lente-uitjes, in ringetjes
+- 1 teen knoflook, fijngehakt
+- 2 cm gember, geraspt
+- 4 el zonnebloemolie
+- 2 el sojasaus
+- 6 vellen filodeeg
+- Zoete chilisaus
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Roerbak kool en wortel 4 minuten in 2 el olie. Bak taugé, lente-ui, knoflook en gember 2 minuten mee.
+3. Roer de sojasaus erdoor, laat uitlekken en afkoelen.
+4. Snijd de vellen filodeeg doormidden en bestrijk met olie.
+5. Leg op elk stuk een lepel vulling, vouw de zijkanten in en rol op.
+6. Bestrijk met olie en bak 18-20 minuten goudbruin. Serveer met chilisaus.
+
+## Tips
+- Een natte vulling maakt de rolletjes slap.
+- Dek het filodeeg af met een vochtige doek.`
+},
+{
+  id: "gevulde-tomaten", naam: "Tomaten gevuld met tonijn", categorie: "voorgerecht", emoji: "🍅",
+  tags: ["voorgerechten","tomaat","tonijn","vis","zomer","snel"],
+  beschrijving: "Kleurige gevulde tomaten, zonder oven.",
+  markdown: `# Tomaten gevuld met tonijn
+
+**Tijd:** 20min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 grote tomaten
+- 1 blikje tonijn, uitgelekt
+- 2 el mayonaise
+- 1 hardgekookt ei, fijngehakt
+- 2 el maïs
+- 1 el bieslook, fijngeknipt
+- Zout en peper
+
+## Bereiding
+1. Snijd de kapjes van de tomaten en lepel ze uit.
+2. Bestrooi de binnenkant met zout en laat 10 minuten ondersteboven uitlekken.
+3. Meng tonijn, mayonaise, ei, maïs, bieslook en peper.
+4. Vul de tomaten en zet de kapjes erop.
+
+## Tips
+- Gebruik het vruchtvlees in soep of saus.
+- Snijd een dun plakje van de onderkant, dan blijven ze staan.`
+},
+{
+  id: "halloumispiesjes", naam: "Halloumispiesjes met groente", categorie: "voorgerecht", emoji: "🍢",
+  tags: ["voorgerechten","halloumi","kaas","grill","zomer","vegetarisch"],
+  beschrijving: "Gegrilde kaas die niet smelt.",
+  markdown: `# Halloumispiesjes met groente
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 8 spiesjes
+
+## Ingrediënten
+- 225 g halloumi, in blokjes
+- 1 courgette, in dikke plakken
+- 1 rode paprika, in stukken
+- 8 cherrytomaten
+- 2 el olijfolie
+- 1 tl oregano
+- 1 el citroensap
+- 8 satéprikkers
+
+## Bereiding
+1. Week houten prikkers 15 minuten in water.
+2. Meng halloumi en groente met olie en oregano.
+3. Rijg alles om en om aan de prikkers.
+4. Bak in een hete grillpan 8-10 minuten en keer regelmatig.
+5. Besprenkel met citroensap en serveer warm.
+
+## Tips
+- Halloumi wordt stug als hij koud is, dus eet ze meteen.
+- Kan ook op de barbecue.`
+},
+{
+  id: "rivierkreeftsalade", naam: "Salade met rivierkreeftjes", categorie: "voorgerecht", emoji: "🦞",
+  tags: ["voorgerechten","salade","rivierkreeft","vis","avocado","feest","snel"],
+  beschrijving: "Feestelijke salade met avocado en limoen.",
+  markdown: `# Salade met rivierkreeftjes
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 250 g gekookte rivierkreeftjes
+- 100 g gemengde sla
+- 1 avocado, in plakjes
+- 1/2 komkommer, in blokjes
+- 1 mango, in blokjes
+- 3 el yoghurt
+- 1 el mayonaise
+- 1 limoen, het sap
+- Zout en peper
+
+## Bereiding
+1. Laat de rivierkreeftjes uitlekken en dep droog.
+2. Roer yoghurt, mayonaise en limoensap tot een dressing en breng op smaak.
+3. Verdeel sla, komkommer, mango en avocado over 4 borden.
+4. Leg de rivierkreeftjes erop en druppel de dressing erover.
+
+## Tips
+- Rivierkreeft bevat schaaldieren: vraag gasten naar allergieën.
+- Houd de salade gekoeld tot je hem serveert.`
+},
+{
+  id: "couscoussalade", naam: "Couscoussalade met munt", categorie: "voorgerecht", emoji: "🥗",
+  tags: ["voorgerechten","salade","couscous","munt","picknick","vegetarisch"],
+  beschrijving: "Frisse salade om mee te nemen.",
+  markdown: `# Couscoussalade met munt
+
+**Tijd:** 20min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 200 g couscous
+- 250 ml hete groentebouillon
+- 1 komkommer, in blokjes
+- 250 g cherrytomaten, gehalveerd
+- 4 lente-uitjes, in ringetjes
+- 3 el munt of peterselie, fijngehakt
+- 3 el olijfolie
+- 1 citroen, het sap
+- 100 g feta
+- Zout en peper
+
+## Bereiding
+1. Giet de bouillon over de couscous, dek af en laat 5 minuten staan.
+2. Roer los met een vork en laat afkoelen.
+3. Meng met groente, kruiden, olie en citroensap.
+4. Verkruimel de feta erover en breng op smaak.
+
+## Tips
+- Granaatappelpitjes staan er feestelijk op.
+- Een dag later is hij ook nog lekker.`
+},
+{
+  id: "bloemkoolhapjes", naam: "Krokante bloemkoolhapjes", categorie: "voorgerecht", emoji: "🥦",
+  tags: ["voorgerechten","bloemkool","snack","oven","vegetarisch"],
+  beschrijving: "Bloemkool met een knapperig jasje.",
+  markdown: `# Krokante bloemkoolhapjes
+
+**Tijd:** 45min · **Oven:** 210°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 bloemkool, in kleine roosjes
+- 100 g bloem
+- 150 ml melk
+- 1 tl paprikapoeder
+- 1/2 tl knoflookpoeder
+- 1/2 tl zout
+- 125 g panko
+- 2 el olijfolie
+- Dipsaus
+
+## Bereiding
+1. Verwarm de oven voor op 210°C en bekleed een bakplaat met bakpapier.
+2. Klop bloem, melk, kruiden en zout tot een dik beslag.
+3. Meng de panko met de olie.
+4. Haal de roosjes door het beslag, laat uitdruipen en rol door de panko.
+5. Bak 25-30 minuten goudbruin en keer halverwege om.
+
+## Tips
+- Leg ze niet te dicht op elkaar, dan worden ze krokanter.
+- Lekker met yoghurt-knoflooksaus.`
+},
+{
+  id: "olijventapenade", naam: "Olijventapenade", categorie: "voorgerecht", emoji: "🫒",
+  tags: ["voorgerechten","olijven","smeersel","frans","snel","vegan","vegetarisch"],
+  beschrijving: "Zout smeersel voor op geroosterd brood.",
+  markdown: `# Olijventapenade
+
+**Tijd:** 10min · **Oven:** niet nodig · **Porties:** 6 personen
+
+## Ingrediënten
+- 200 g zwarte olijven zonder pit
+- 1 el kappertjes, uitgelekt
+- 1 kleine teen knoflook
+- 1 el citroensap
+- 4 el olijfolie
+- Peper
+- Stokbrood
+
+## Bereiding
+1. Controleer of er geen pitten in de olijven zitten.
+2. Maal olijven, kappertjes, knoflook en citroensap grof in een keukenmachine.
+3. Voeg de olie toe en maal kort tot een smeersel.
+4. Breng op smaak met peper en serveer met brood.
+
+## Tips
+- Extra zout is niet nodig.
+- Ook lekker door de pasta.`
+},
 
 // ─── HOOFDGERECHTEN ──────────────────────────────────────────
 {
@@ -6599,5 +7172,618 @@ Topping:
 ## Tips
 - Zet alles in schaaltjes op tafel, dan maakt iedereen zijn eigen taco.
 - Lust je geen koriander? Neem peterselie.`
+},
+{
+  id: "linzenbolognese", naam: "Spaghetti met linzenbolognese", categorie: "hoofdgerecht", emoji: "🍝",
+  tags: ["hoofdgerechten","pasta","spaghetti","linzen","italiaans","vegan","vegetarisch","avondeten"],
+  beschrijving: "Stevige rode saus zonder vlees.",
+  markdown: `# Spaghetti met linzenbolognese
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g spaghetti
+- 1 ui, gesnipperd
+- 2 wortels, in kleine blokjes
+- 2 stengels bleekselderij, in blokjes
+- 2 el olijfolie
+- 2 tenen knoflook, fijngehakt
+- 2 el tomatenpuree
+- 800 g tomatenblokjes (blik)
+- 400 g linzen (blik), uitgelekt
+- 2 tl Italiaanse kruiden
+- Zout en peper
+
+## Bereiding
+1. Bak ui, wortel en selderij 10 minuten zacht in de olie.
+2. Bak knoflook en tomatenpuree 1 minuut mee.
+3. Voeg tomaten, linzen en kruiden toe en kook 20 minuten zacht.
+4. Kook intussen de spaghetti volgens het pak.
+5. Breng de saus op smaak en serveer over de pasta.
+
+## Tips
+- Maak dubbel en vries de helft in.
+- Lekker met geraspte kaas.`
+},
+{
+  id: "pasta-pesto", naam: "Pasta met zelfgemaakte pesto", categorie: "hoofdgerecht", emoji: "🌿",
+  tags: ["hoofdgerechten","pasta","pesto","basilicum","italiaans","snel","vegetarisch","avondeten"],
+  beschrijving: "Groene pasta die in twintig minuten klaar is.",
+  markdown: `# Pasta met zelfgemaakte pesto
+
+**Tijd:** 20min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g pasta
+- 50 g verse basilicum
+- 40 g pijnboompitten
+- 1 kleine teen knoflook
+- 50 g vegetarische Italiaanse harde kaas, geraspt
+- 100 ml olijfolie
+- 250 g cherrytomaten, gehalveerd
+- Zout en peper
+
+## Bereiding
+1. Kook de pasta volgens het pak en bewaar een kopje kookwater.
+2. Rooster de pijnboompitten kort in een droge pan.
+3. Maal basilicum, pitten, knoflook, kaas en olie tot pesto en breng op smaak.
+4. Meng de pasta van het vuur af met pesto, tomaten en een scheutje kookwater.
+
+## Tips
+- Blijf bij de pijnboompitten, ze verbranden snel.
+- Walnoten zijn een goedkoper alternatief.`
+},
+{
+  id: "pasta-garnalen", naam: "Pasta met garnalen en citroen", categorie: "hoofdgerecht", emoji: "🍤",
+  tags: ["hoofdgerechten","pasta","garnalen","vis","citroen","snel","avondeten"],
+  beschrijving: "Frisse pasta met knoflook en garnalen.",
+  markdown: `# Pasta met garnalen en citroen
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g linguine
+- 400 g rauwe gepelde garnalen, ontdooid
+- 3 tenen knoflook, in plakjes
+- 4 el olijfolie
+- 250 g cherrytomaten, gehalveerd
+- 1 citroen, rasp en sap
+- 75 g rucola
+- Zout en peper
+
+## Bereiding
+1. Kook de linguine volgens het pak en bewaar een kopje kookwater.
+2. Dep de garnalen droog en bak ze 3-4 minuten in de helft van de olie, tot ze roze zijn. Leg apart.
+3. Bak knoflook en tomaten 4 minuten in de rest van de olie.
+4. Meng met pasta, citroenrasp, 2 el sap en wat kookwater.
+5. Schep garnalen en rucola erdoor en breng op smaak.
+
+## Tips
+- Te lang gebakken garnalen worden taai.
+- Houd je van pittig? Voeg chilivlokken toe.`
+},
+{
+  id: "pasta-zalm-spinazie", naam: "Romige pasta met zalm en spinazie", categorie: "hoofdgerecht", emoji: "🍝",
+  tags: ["hoofdgerechten","pasta","zalm","spinazie","vis","snel","avondeten"],
+  beschrijving: "Snelle pasta met zachte roomsaus.",
+  markdown: `# Romige pasta met zalm en spinazie
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g penne
+- 1 ui, gesnipperd
+- 1 teen knoflook, fijngehakt
+- 1 el olijfolie
+- 400 g zalmfilet zonder vel, in blokjes
+- 200 g roomkaas
+- 300 g verse spinazie
+- 1 el citroensap
+- Zout en peper
+
+## Bereiding
+1. Kook de penne volgens het pak en bewaar een kop kookwater.
+2. Bak de ui 5 minuten in de olie en de knoflook 1 minuut mee.
+3. Voeg roomkaas en 150 ml kookwater toe en roer glad.
+4. Controleer de zalm op graatjes en gaar 5-6 minuten in de saus, tot hij gaar is.
+5. Laat de spinazie erin slinken, schep de pasta erdoor en breng op smaak met citroen, zout en peper.
+
+## Tips
+- Roer voorzichtig, dan blijft de zalm heel.
+- Broccoli in plaats van spinazie kan ook.`
+},
+{
+  id: "gevulde-paprika", naam: "Gevulde paprika met rijst en feta", categorie: "hoofdgerecht", emoji: "🫑",
+  tags: ["hoofdgerechten","paprika","rijst","feta","oven","vegetarisch","avondeten"],
+  beschrijving: "Kleurige paprika's uit de oven.",
+  markdown: `# Gevulde paprika met rijst en feta
+
+**Tijd:** 1u 5min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 grote paprika's
+- 150 g rijst
+- 1 ui, gesnipperd
+- 1 courgette, in kleine blokjes
+- 2 el olijfolie
+- 1 teen knoflook, fijngehakt
+- 400 g tomatenblokjes (blik)
+- 1 tl oregano
+- 150 g feta
+- 50 g geraspte kaas
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en kook de rijst volgens het pak.
+2. Halveer de paprika's in de lengte, verwijder de zaadjes en bak ze 15 minuten in een ovenschaal.
+3. Bak ui en courgette 6 minuten in de olie en de knoflook 1 minuut mee. Voeg tomaten en oregano toe en kook 8 minuten.
+4. Roer rijst en verkruimelde feta erdoor.
+5. Vul de paprika's, bestrooi met kaas en bak 20 minuten.
+
+## Tips
+- Rode en gele paprika's zijn het zoetst.
+- Een restje rijst kan ook, als het gekoeld is bewaard.`
+},
+{
+  id: "kabeljauw-mosterdsaus", naam: "Kabeljauw met mosterdsaus", categorie: "hoofdgerecht", emoji: "🐟",
+  tags: ["hoofdgerechten","kabeljauw","vis","mosterd","hollands","avondeten"],
+  beschrijving: "Hollandse vis met zachte mosterdsaus.",
+  markdown: `# Kabeljauw met mosterdsaus
+
+**Tijd:** 35min · **Oven:** 190°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 kabeljauwfilets (ongeveer 150 g per stuk)
+- 1 el olijfolie
+- 800 g aardappels, geschild
+- 30 g boter
+- 30 g bloem
+- 350 ml melk
+- 2 el grove mosterd
+- 400 g sperziebonen
+- Zout en peper
+
+## Bereiding
+1. Verwarm de oven voor op 190°C en kook de aardappels in 20 minuten gaar.
+2. Controleer de vis op graatjes, bestrijk met olie, bestrooi met zout en peper en bak 12-15 minuten in de oven.
+3. Kook de sperziebonen in 8-10 minuten gaar.
+4. Smelt de boter, roer de bloem erdoor en gaar 2 minuten. Giet al kloppend de melk erbij en kook tot een saus.
+5. Roer de mosterd erdoor en serveer over de vis.
+
+## Tips
+- De vis is gaar als hij makkelijk in vlokken uit elkaar valt.
+- Eet sperziebonen nooit rauw.`
+},
+{
+  id: "fish-and-chips-oven", naam: "Fish and chips uit de oven", categorie: "hoofdgerecht", emoji: "🍟",
+  tags: ["hoofdgerechten","vis","friet","engels","oven","avondeten"],
+  beschrijving: "Engelse klassieker zonder frituurpan.",
+  markdown: `# Fish and chips uit de oven
+
+**Tijd:** 1u · **Oven:** 220°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg vastkokende aardappels, in frieten
+- 4 el zonnebloemolie
+- 600 g kabeljauw- of schelvisfilet
+- 60 g bloem
+- 2 eieren, losgeklopt
+- 100 g panko
+- 1 tl paprikapoeder
+- 300 g doperwten (diepvries)
+- 1 citroen
+- Zout
+
+## Bereiding
+1. Verwarm de oven voor op 220°C. Spoel de frieten af en dep heel goed droog.
+2. Meng met 2 el olie en zout en bak 20 minuten op een bakplaat.
+3. Meng panko, paprikapoeder en de rest van de olie. Controleer de vis op graatjes en haal door bloem, ei en panko.
+4. Schep de frieten om, zet de vis op een tweede bakplaat erbij en bak 15-18 minuten.
+5. Kook de doperwten volgens het pak en serveer met citroen.
+
+## Tips
+- Verdeel de friet in één laag, dan wordt hij krokant.
+- Lekker met ravigotesaus.`
+},
+{
+  id: "zoete-aardappelcurry", naam: "Zoete-aardappelcurry met pinda", categorie: "hoofdgerecht", emoji: "🍠",
+  tags: ["hoofdgerechten","curry","zoete aardappel","pinda","vegan","vegetarisch","avondeten"],
+  beschrijving: "Milde curry met een vleugje pindakaas.",
+  markdown: `# Zoete-aardappelcurry met pinda
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g rijst
+- 1 ui, gesnipperd
+- 2 tenen knoflook, fijngehakt
+- 2 cm gember, geraspt
+- 2 el zonnebloemolie
+- 2 el milde kerriepoeder
+- 800 g zoete aardappel, in blokjes
+- 400 ml kokosmelk
+- 250 ml groentebouillon
+- 3 el pindakaas
+- 200 g sperziebonen, in stukjes
+- 1 limoen
+
+## Bereiding
+1. Kook de rijst volgens het pak.
+2. Bak de ui 5 minuten in de olie. Bak knoflook, gember en kerrie 1 minuut mee.
+3. Voeg zoete aardappel, bonen, kokosmelk en bouillon toe en kook 18-20 minuten, tot alles gaar is.
+4. Roer de pindakaas erdoor en breng op smaak met limoensap.
+5. Serveer met de rijst.
+
+## Tips
+- Let op bij een pinda-allergie: laat de pindakaas dan weg.
+- Lekker met verse koriander.`
+},
+{
+  id: "groentebami", naam: "Bami met groente", categorie: "hoofdgerecht", emoji: "🍜",
+  tags: ["hoofdgerechten","bami","noedels","indonesisch","groente","vegetarisch","avondeten","snel"],
+  beschrijving: "Gebakken noedels met knapperige groente.",
+  markdown: `# Bami met groente
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g mie
+- 3 eieren, losgeklopt
+- 3 el zonnebloemolie
+- 1 ui, in ringen
+- 2 tenen knoflook, fijngehakt
+- 2 wortels, in dunne reepjes
+- 300 g Chinese kool, in reepjes
+- 150 g taugé
+- 3 el ketjap manis
+- 2 el sojasaus
+
+## Bereiding
+1. Kook de mie volgens het pak, giet af en spoel koud.
+2. Bak van het ei een dun omelet in 1 el olie en snijd in reepjes.
+3. Bak ui en wortel 4 minuten in de rest van de olie op hoog vuur. Bak de knoflook 1 minuut mee.
+4. Voeg kool en taugé toe en bak 3 minuten.
+5. Schep mie, ketjap en sojasaus erdoor en bak 3 minuten. Leg het omelet erop.
+
+## Tips
+- Snijd alles van tevoren, want het bakken gaat snel.
+- Lekker met satésaus en komkommer.`
+},
+{
+  id: "tofu-roerbak", naam: "Roerbak met krokante tofu", categorie: "hoofdgerecht", emoji: "🥡",
+  tags: ["hoofdgerechten","tofu","roerbak","aziatisch","broccoli","vegan","vegetarisch","avondeten"],
+  beschrijving: "Knapperige tofu met broccoli en sojasaus.",
+  markdown: `# Roerbak met krokante tofu
+
+**Tijd:** 35min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g rijst
+- 400 g stevige tofu
+- 3 el maïzena
+- 4 el zonnebloemolie
+- 1 broccoli, in kleine roosjes
+- 1 rode paprika, in reepjes
+- 2 tenen knoflook, fijngehakt
+- 2 cm gember, geraspt
+- 4 el sojasaus
+- 1 el honing of suiker
+- 1 el sesamzaad
+
+## Bereiding
+1. Kook de rijst volgens het pak.
+2. Wikkel de tofu in keukenpapier en druk 10 minuten uit. Snijd in blokjes en haal door de maïzena.
+3. Bak de tofu 8 minuten rondom bruin in 3 el olie en leg apart.
+4. Roerbak broccoli en paprika 5 minuten in de rest van de olie. Bak knoflook en gember 1 minuut mee.
+5. Voeg sojasaus, honing en 3 el water toe en schep de tofu erdoor.
+6. Bestrooi met sesamzaad en serveer met rijst.
+
+## Tips
+- Hoe droger de tofu, hoe krokanter.
+- Met suiker in plaats van honing is het vegan.`
+},
+{
+  id: "quesadillas-bonen", naam: "Quesadillas met bonen en kaas", categorie: "hoofdgerecht", emoji: "🫓",
+  tags: ["hoofdgerechten","quesadilla","mexicaans","bonen","kaas","snel","vegetarisch","avondeten"],
+  beschrijving: "Krokante gevouwen tortillas met gesmolten kaas.",
+  markdown: `# Quesadillas met bonen en kaas
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 8 tortillawraps
+- 400 g zwarte bonen (blik), uitgelekt
+- 150 g maïs
+- 1 rode paprika, in kleine blokjes
+- 3 lente-uitjes, in ringetjes
+- 1 tl gemalen komijn
+- 1 tl paprikapoeder
+- 200 g geraspte kaas
+- Zure room of salsa
+
+## Bereiding
+1. Prak de bonen grof en meng met maïs, paprika, lente-ui en specerijen.
+2. Verdeel vulling en kaas over de helft van elke wrap en vouw dicht.
+3. Bak ze in een droge koekenpan 2-3 minuten per kant, tot de kaas gesmolten is.
+4. Snijd in punten en serveer met zure room of salsa.
+
+## Tips
+- Druk ze tijdens het bakken licht aan met een spatel.
+- Houd ze warm in de oven op 100°C.`
+},
+{
+  id: "burrito-bowl", naam: "Burrito bowl", categorie: "hoofdgerecht", emoji: "🥙",
+  tags: ["hoofdgerechten","mexicaans","rijst","bonen","avocado","vegan","vegetarisch","avondeten"],
+  beschrijving: "Alles van een burrito, maar dan in een kom.",
+  markdown: `# Burrito bowl
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g rijst
+- 400 g zwarte bonen (blik), uitgelekt
+- 1 tl gemalen komijn
+- 1 tl paprikapoeder
+- 2 el olijfolie
+- 200 g maïs
+- 250 g cherrytomaten, in stukjes
+- 1/2 rode ui, fijngesnipperd
+- 2 limoenen
+- 1 krop romaine sla, in reepjes
+- 2 avocado's, in plakjes
+- Zout
+
+## Bereiding
+1. Kook de rijst volgens het pak en roer er het sap van 1 limoen door.
+2. Verwarm de bonen 5 minuten met olie, specerijen en 3 el water.
+3. Meng tomaat, ui, een snuf zout en het sap van een halve limoen tot salsa.
+4. Verdeel rijst, sla, bonen, maïs, salsa en avocado over 4 kommen.
+5. Serveer met partjes limoen.
+
+## Tips
+- Zet alles los op tafel, dan kiest iedereen zelf.
+- Tortillachips erbij geven een lekkere crunch.`
+},
+{
+  id: "spaanse-tortilla", naam: "Spaanse tortilla", categorie: "hoofdgerecht", emoji: "🥚",
+  tags: ["hoofdgerechten","ei","aardappel","spaans","tapas","vegetarisch"],
+  beschrijving: "Dikke omelet met aardappel en ui.",
+  markdown: `# Spaanse tortilla
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 700 g vastkokende aardappels
+- 1 grote ui, in dunne ringen
+- 6 el olijfolie
+- 7 eieren
+- 1/2 tl zout
+- Peper
+
+## Bereiding
+1. Schil de aardappels en snijd in dunne plakjes.
+2. Bak aardappel en ui met deksel 20 minuten zacht in de olie op laag vuur. Schep af en toe om en giet daarna de olie af.
+3. Klop eieren met zout en peper los en meng met de aardappel.
+4. Giet terug in een pan van 24 cm en gaar 8-10 minuten op laag vuur, tot de bovenkant bijna gestold is.
+5. Keer om met een groot bord en bak nog 4-5 minuten, tot het ei helemaal gestold is.
+
+## Tips
+- Laat iemand helpen bij het omkeren en gebruik ovenwanten.
+- Ook koud lekker.`
+},
+{
+  id: "hutspot", naam: "Vegetarische hutspot", categorie: "hoofdgerecht", emoji: "🥕",
+  tags: ["hoofdgerechten","stamppot","wortel","aardappel","hollands","winter","vegetarisch","avondeten"],
+  beschrijving: "Oranje stamppot met uien en kaas.",
+  markdown: `# Vegetarische hutspot
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg kruimige aardappels, in stukken
+- 750 g winterwortel, in kleine blokjes
+- 4 uien, in ringen
+- 60 g boter
+- 100 ml warme melk
+- 1 el mosterd
+- 150 g belegen kaas, in blokjes
+- Zout en peper
+
+## Bereiding
+1. Kook aardappels, wortel en de helft van de uien 20-25 minuten in water met zout.
+2. Bak de rest van de uien 15 minuten goudbruin in 30 g boter.
+3. Giet de groente af en stamp grof met melk, mosterd en de rest van de boter.
+4. Schep de kaas erdoor en leg de gebakken uien erop.
+
+## Tips
+- Snijd de wortel kleiner dan de aardappel, dan is alles tegelijk gaar.
+- Hutspot hoort bij Leidens Ontzet op 3 oktober.`
+},
+{
+  id: "zuurkoolschotel", naam: "Zuurkoolschotel met appel", categorie: "hoofdgerecht", emoji: "🍏",
+  tags: ["hoofdgerechten","zuurkool","appel","aardappel","hollands","ovenschotel","vegetarisch","avondeten"],
+  beschrijving: "Fris-zoete ovenschotel voor de winter.",
+  markdown: `# Zuurkoolschotel met appel
+
+**Tijd:** 1u 10min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg kruimige aardappels, in stukken
+- 100 ml warme melk
+- 50 g boter
+- 1 ui, gesnipperd
+- 500 g zuurkool, uitgelekt
+- 2 appels, in blokjes
+- 50 g rozijnen
+- 1 tl kerriepoeder
+- 125 g geraspte kaas
+- Peper
+
+## Bereiding
+1. Kook de aardappels in 20 minuten gaar en stamp ze met melk en 30 g boter.
+2. Verwarm de oven voor op 200°C.
+3. Bak de ui 5 minuten in de rest van de boter. Bak zuurkool, appel, rozijnen en kerrie 8 minuten mee.
+4. Schep de zuurkool in een ovenschaal en verdeel de puree erover.
+5. Bestrooi met kaas en bak 25-30 minuten goudbruin.
+
+## Tips
+- Spoel de zuurkool af als je hem te zuur vindt.
+- Ananas in plaats van appel is ook lekker.`
+},
+{
+  id: "andijviestamppot", naam: "Andijviestamppot met feta", categorie: "hoofdgerecht", emoji: "🥬",
+  tags: ["hoofdgerechten","stamppot","andijvie","aardappel","feta","hollands","vegetarisch","avondeten"],
+  beschrijving: "Frisse stamppot met rauwe andijvie.",
+  markdown: `# Andijviestamppot met feta
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1,2 kg kruimige aardappels, in stukken
+- 400 g gesneden andijvie
+- 100 ml warme melk
+- 40 g boter
+- 75 g zongedroogde tomaatjes, in reepjes
+- 150 g feta, verkruimeld
+- 50 g walnoten, grof gehakt
+- Peper
+
+## Bereiding
+1. Kook de aardappels in 20 minuten gaar en giet af.
+2. Stamp ze met melk en boter tot puree.
+3. Schep de andijvie in delen door de warme puree tot hij licht slinkt.
+4. Schep tomaatjes en feta erdoor en breng op smaak met peper.
+5. Bestrooi met walnoten.
+
+## Tips
+- Was de andijvie goed en laat hem uitlekken.
+- Feta is al zout, dus proef eerst.`
+},
+{
+  id: "falafel-oven", naam: "Falafel uit de oven", categorie: "hoofdgerecht", emoji: "🧆",
+  tags: ["hoofdgerechten","falafel","kikkererwten","pita","oven","vegetarisch","avondeten"],
+  beschrijving: "Kruidige balletjes in een pitabroodje.",
+  markdown: `# Falafel uit de oven
+
+**Tijd:** 45min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 800 g kikkererwten (blik), uitgelekt
+- 1 kleine ui, in stukken
+- 2 tenen knoflook
+- 20 g peterselie
+- 2 tl gemalen komijn
+- 1 tl gemalen koriander
+- 1/2 tl zout
+- 4 el bloem
+- 3 el olijfolie
+- 4 pitabroodjes
+- Sla, tomaat, komkommer en tzatziki
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en bekleed een bakplaat met bakpapier.
+2. Dep de kikkererwten goed droog.
+3. Maal met ui, knoflook, peterselie, specerijen en zout tot een grove massa. Roer de bloem erdoor.
+4. Vorm 16 balletjes, druk licht plat en bestrijk met olie.
+5. Bak 25 minuten en keer halverwege om.
+6. Vul de warme pitabroodjes met falafel, groente en tzatziki.
+
+## Tips
+- Plakt het mengsel? Voeg een lepel bloem toe.
+- Maal niet te fijn, anders wordt het papperig.`
+},
+{
+  id: "aardappelgratin", naam: "Aardappelgratin met broccoli", categorie: "hoofdgerecht", emoji: "🥔",
+  tags: ["hoofdgerechten","aardappel","broccoli","kaas","ovenschotel","vegetarisch","avondeten"],
+  beschrijving: "Romige laagjes aardappel met kaas.",
+  markdown: `# Aardappelgratin met broccoli
+
+**Tijd:** 1u 25min · **Oven:** 180°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg vastkokende aardappels
+- 400 g broccoli, in kleine roosjes
+- 1 teen knoflook
+- 250 ml kookroom
+- 200 ml melk
+- Snufje nootmuskaat
+- 150 g geraspte gruyère
+- Zout en peper
+- Boter om in te vetten
+
+## Bereiding
+1. Verwarm de oven voor op 180°C. Wrijf een ovenschaal in met knoflook en boter.
+2. Snijd de geschilde aardappels in heel dunne plakjes.
+3. Verwarm room, melk, nootmuskaat, zout en peper zonder te koken.
+4. Leg aardappel, broccoli en de helft van de kaas in lagen in de schaal en giet het roommengsel erover.
+5. Dek af met folie en bak 40 minuten.
+6. Haal de folie eraf, bestrooi met de rest van de kaas en bak nog 25-30 minuten, tot de aardappel zacht is.
+
+## Tips
+- Pas goed op je vingers bij het gebruik van een schaaf.
+- Laat hem 10 minuten rusten voor je opschept.`
+},
+{
+  id: "ratatouille", naam: "Ratatouille", categorie: "hoofdgerecht", emoji: "🍆",
+  tags: ["hoofdgerechten","aubergine","courgette","paprika","frans","vegan","vegetarisch","avondeten"],
+  beschrijving: "Franse groentestoof vol zomerse smaak.",
+  markdown: `# Ratatouille
+
+**Tijd:** 1u · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 aubergine, in blokjes
+- 2 courgettes, in blokjes
+- 2 paprika's, in stukken
+- 2 uien, in ringen
+- 5 el olijfolie
+- 3 tenen knoflook, fijngehakt
+- 800 g tomatenblokjes (blik)
+- 1 tl tijm
+- 1 laurierblad
+- Zout, peper en basilicum
+
+## Bereiding
+1. Bak de aubergine 8 minuten in 3 el olie en leg apart.
+2. Bak ui en paprika 8 minuten in de rest van de olie. Voeg courgette en knoflook toe en bak 3 minuten.
+3. Voeg tomaten, tijm, laurier en aubergine toe.
+4. Laat 25-30 minuten zacht stoven met het deksel schuin op de pan.
+5. Haal het laurierblad eruit en breng op smaak met zout, peper en basilicum.
+
+## Tips
+- Lekker met rijst, brood of een gebakken ei.
+- De volgende dag smaakt hij nog beter.`
+},
+{
+  id: "couscous-geroosterde-groente", naam: "Couscous met geroosterde groente", categorie: "hoofdgerecht", emoji: "🥘",
+  tags: ["hoofdgerechten","couscous","groente","kikkererwten","marokkaans","oven","vegetarisch","avondeten"],
+  beschrijving: "Warme couscous met zoete groente en yoghurt.",
+  markdown: `# Couscous met geroosterde groente
+
+**Tijd:** 50min · **Oven:** 210°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 500 g pompoen, in blokjes
+- 2 rode uien, in parten
+- 2 paprika's, in stukken
+- 400 g kikkererwten (blik), uitgelekt
+- 4 el olijfolie
+- 1 el ras el hanout
+- 300 g couscous
+- 375 ml hete groentebouillon
+- 50 g rozijnen
+- 200 g yoghurt
+- 1 citroen
+- Zout
+
+## Bereiding
+1. Verwarm de oven voor op 210°C.
+2. Meng groente en kikkererwten met 3 el olie, ras el hanout en zout. Rooster 30-35 minuten en schep halverwege om.
+3. Doe couscous en rozijnen in een kom, giet de bouillon erover en laat afgedekt 5 minuten staan.
+4. Roer los met de rest van de olie en 1 el citroensap.
+5. Schep de groente erop en serveer met yoghurt.
+
+## Tips
+- Verse munt maakt het af.
+- Ook koud lekker als lunch.`
 }
 ];
