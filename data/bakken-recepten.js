@@ -5863,5 +5863,356 @@ Topping:
 ## Tips
 - Maïs of olijven erdoor is ook lekker.
 - Je kunt hem een dag eerder klaarmaken.`
+},
+
+// ─── VOORGERECHTEN ──────────────────────────────────────────
+{
+  id: "tomatensoep", naam: "Romige tomatensoep", categorie: "voorgerecht", emoji: "🍅",
+  tags: ["voorgerechten","soep","tomaat","vegetarisch"],
+  beschrijving: "Zachte soep van tomaat met basilicum.",
+  markdown: `# Romige tomatensoep
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 1 wortel, in blokjes
+- 2 tenen knoflook, fijngehakt
+- 2 el olijfolie
+- 800 g tomatenblokjes (blik)
+- 500 ml groentebouillon
+- 1 tl suiker
+- 75 ml kookroom
+- Zout, peper en verse basilicum
+
+## Bereiding
+1. Bak ui en wortel 6 minuten zacht in de olie. Bak de knoflook 1 minuut mee.
+2. Voeg tomaten, bouillon en suiker toe en kook 20 minuten zacht.
+3. Haal van het vuur en pureer glad met een staafmixer.
+4. Roer de room erdoor en breng op smaak.
+5. Serveer met basilicum.
+
+## Tips
+- Houd de staafmixer goed onder de soep, dan spat het niet.
+- Lekker met zelfgebakken stokbrood.`
+},
+{
+  id: "pompoensoep", naam: "Pompoensoep met gember", categorie: "voorgerecht", emoji: "🎃",
+  tags: ["voorgerechten","soep","pompoen","gember","herfst","vegetarisch"],
+  beschrijving: "Fluweelzachte oranje soep met een beetje pit.",
+  markdown: `# Pompoensoep met gember
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 kg pompoen
+- 1 ui, gesnipperd
+- 2 cm verse gember, geraspt
+- 2 el olijfolie
+- 750 ml groentebouillon
+- 200 ml kokosmelk
+- Zout en peper
+- Pompoenpitten
+
+## Bereiding
+1. Verwijder de zaden en snijd de pompoen in blokjes. Schil hem als het geen hokkaido is.
+2. Bak de ui 5 minuten in de olie en bak de gember 1 minuut mee.
+3. Voeg pompoen en bouillon toe en kook 20 minuten, tot de pompoen zacht is.
+4. Pureer glad, roer de kokosmelk erdoor en verwarm nog even.
+5. Breng op smaak en bestrooi met pompoenpitten.
+
+## Tips
+- Pompoen is hard, dus vraag hulp bij het snijden.
+- Je kunt de soep goed invriezen.`
+},
+{
+  id: "franse-uiensoep", naam: "Franse uiensoep", categorie: "voorgerecht", emoji: "🧅",
+  tags: ["voorgerechten","soep","ui","kaas","frans","vegetarisch"],
+  beschrijving: "Zoete uiensoep met een gesmolten kaastoast.",
+  markdown: `# Franse uiensoep
+
+**Tijd:** 1u 15min · **Oven:** 220°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 750 g uien, in dunne ringen
+- 50 g boter
+- 1 tl suiker
+- 1 el bloem
+- 1 liter groentebouillon
+- 1 laurierblad
+- 1 tl tijm
+- 4 sneetjes stokbrood
+- 100 g geraspte gruyère
+- Zout en peper
+
+## Bereiding
+1. Bak de uien met boter en suiker 35 minuten op laag vuur goudbruin. Roer vaak.
+2. Roer de bloem erdoor en gaar 2 minuten.
+3. Voeg bouillon, laurier en tijm toe en kook 20 minuten zacht. Haal het laurierblad eruit.
+4. Verwarm intussen de oven voor op 220°C.
+5. Schep in ovenvaste kommen, leg op elke kom een sneetje brood en bestrooi met kaas.
+6. Zet 6-8 minuten in de oven, tot de kaas bruin wordt.
+
+## Tips
+- De kommen worden heel heet, zet ze op een bord.
+- Haast je niet met de uien, daar zit de smaak.`
+},
+{
+  id: "vissoep", naam: "Vissoep met tomaat", categorie: "voorgerecht", emoji: "🍲",
+  tags: ["voorgerechten","soep","vis","garnalen","tomaat"],
+  beschrijving: "Gevulde soep met witvis en garnalen.",
+  markdown: `# Vissoep met tomaat
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 1 venkel, in dunne reepjes
+- 2 tenen knoflook, fijngehakt
+- 2 el olijfolie
+- 400 g tomatenblokjes (blik)
+- 800 ml visbouillon
+- 1 tl paprikapoeder
+- 300 g kabeljauwfilet, in stukken
+- 150 g gepelde garnalen
+- Zout, peper en peterselie
+
+## Bereiding
+1. Bak ui en venkel 8 minuten zacht in de olie. Bak knoflook en paprikapoeder 1 minuut mee.
+2. Voeg tomaten en bouillon toe en kook 15 minuten zacht.
+3. Controleer de vis op graatjes.
+4. Leg vis en garnalen in de soep en gaar 4-5 minuten op laag vuur, tot de vis uit elkaar valt en de garnalen roze zijn.
+5. Breng op smaak en bestrooi met peterselie.
+
+## Tips
+- Laat de soep niet hard koken als de vis erin zit.
+- Lekker met brood en knoflooksaus.`
+},
+{
+  id: "bruschetta-tomaat", naam: "Bruschetta met tomaat", categorie: "voorgerecht", emoji: "🍞",
+  tags: ["voorgerechten","italiaans","tomaat","brood","snel","vegetarisch"],
+  beschrijving: "Geroosterd brood met frisse tomaat en basilicum.",
+  markdown: `# Bruschetta met tomaat
+
+**Tijd:** 20min · **Oven:** 220°C · **Porties:** 8 stuks
+
+## Ingrediënten
+- 8 sneetjes ciabatta of stokbrood
+- 4 rijpe tomaten
+- 1 teen knoflook
+- 3 el olijfolie
+- 1 tl balsamicoazijn
+- Handje verse basilicum
+- Zout en peper
+
+## Bereiding
+1. Verwarm de oven voor op 220°C.
+2. Verwijder de zaadjes uit de tomaten en snijd ze in kleine blokjes.
+3. Meng met 1 el olie, balsamico, gesneden basilicum, zout en peper.
+4. Bestrijk het brood met de rest van de olie en rooster 6-8 minuten.
+5. Wrijf het warme brood in met de knoflook en schep de tomaat erop.
+
+## Tips
+- Beleg vlak voor het eten, anders wordt het brood zacht.
+- Een beetje feta erop is ook lekker.`
+},
+{
+  id: "caprese", naam: "Caprese salade", categorie: "voorgerecht", emoji: "🥗",
+  tags: ["voorgerechten","salade","tomaat","mozzarella","italiaans","snel","vegetarisch"],
+  beschrijving: "Tomaat, mozzarella en basilicum: klaar in tien minuten.",
+  markdown: `# Caprese salade
+
+**Tijd:** 10min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 4 rijpe tomaten
+- 2 bollen mozzarella
+- Handje verse basilicum
+- 3 el goede olijfolie
+- 1 el balsamicoazijn
+- Zout en peper
+
+## Bereiding
+1. Laat de mozzarella uitlekken en dep droog.
+2. Snijd tomaten en mozzarella in even dikke plakken.
+3. Leg om en om op een schaal met de basilicumblaadjes ertussen.
+4. Besprenkel met olie en balsamico en bestrooi met zout en peper.
+
+## Tips
+- Haal de tomaten op tijd uit de koelkast, dan smaken ze beter.
+- Met kerstomaatjes op prikkers is het een leuk hapje.`
+},
+{
+  id: "garnalencocktail", naam: "Garnalencocktail", categorie: "voorgerecht", emoji: "🍤",
+  tags: ["voorgerechten","garnalen","vis","feest","kerst"],
+  beschrijving: "Feestelijke klassieker in een glas.",
+  markdown: `# Garnalencocktail
+
+**Tijd:** 20min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 250 g gekookte gepelde garnalen
+- 4 el mayonaise
+- 2 el ketchup
+- 1 tl citroensap
+- Snufje paprikapoeder
+- 1 krop little gem, in reepjes
+- 1/2 komkommer, in blokjes
+- 4 partjes citroen
+
+## Bereiding
+1. Dep de garnalen droog en houd ze gekoeld.
+2. Roer mayonaise, ketchup, citroensap en paprikapoeder tot een saus.
+3. Verdeel sla en komkommer over 4 glazen.
+4. Leg de garnalen erop en schep de saus erover.
+5. Versier met citroen en serveer meteen.
+
+## Tips
+- Laat garnalen niet lang buiten de koelkast staan.
+- Avocado erbij maakt hem extra romig.`
+},
+{
+  id: "zalmrolletjes-roomkaas", naam: "Zalmrolletjes met roomkaas", categorie: "voorgerecht", emoji: "🐟",
+  tags: ["voorgerechten","zalm","vis","wrap","snel","feest"],
+  beschrijving: "Kleurige rolletjes van gerookte zalm.",
+  markdown: `# Zalmrolletjes met roomkaas
+
+**Tijd:** 15min + 1u koelen · **Oven:** niet nodig · **Porties:** 20 rolletjes
+
+## Ingrediënten
+- 4 tortillawraps
+- 200 g roomkaas
+- 1 el verse dille of bieslook, fijngehakt
+- 1 tl citroensap
+- 200 g gerookte zalm
+- 50 g rucola
+- Peper
+
+## Bereiding
+1. Meng roomkaas, kruiden, citroensap en peper.
+2. Besmeer de wraps tot aan de rand.
+3. Verdeel zalm en rucola erover en rol strak op.
+4. Verpak in folie en leg 1 uur in de koelkast.
+5. Snijd de uiteinden eraf en elke rol in 5 stukken.
+
+## Tips
+- Een scherp mes geeft nette rolletjes.
+- Maak ze op de dag dat je ze eet.`
+},
+{
+  id: "gevulde-champignons", naam: "Gevulde champignons uit de oven", categorie: "voorgerecht", emoji: "🍄",
+  tags: ["voorgerechten","champignons","kaas","oven","vegetarisch"],
+  beschrijving: "Warme champignons met knoflook en roomkaas.",
+  markdown: `# Gevulde champignons uit de oven
+
+**Tijd:** 35min · **Oven:** 200°C · **Porties:** 12 stuks
+
+## Ingrediënten
+- 12 grote champignons
+- 1 el olijfolie
+- 1 teen knoflook, fijngehakt
+- 100 g roomkaas
+- 50 g geraspte kaas
+- 2 el paneermeel
+- 1 el peterselie, fijngehakt
+- Peper
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en vet een ovenschaal in.
+2. Draai de steeltjes uit de champignons en hak ze fijn.
+3. Bak de steeltjes met de knoflook 4 minuten in de olie.
+4. Meng met roomkaas, de helft van de kaas, peterselie en peper.
+5. Vul de champignons en bestrooi met paneermeel en de rest van de kaas.
+6. Bak 18-20 minuten goudbruin.
+
+## Tips
+- Veeg champignons schoon in plaats van ze te wassen.
+- Giet het vocht in de schaal af voor je ze serveert.`
+},
+{
+  id: "hummus", naam: "Hummus met groente om te dippen", categorie: "voorgerecht", emoji: "🥕",
+  tags: ["voorgerechten","dip","kikkererwten","snel","vegan","vegetarisch"],
+  beschrijving: "Romige dip van kikkererwten.",
+  markdown: `# Hummus met groente om te dippen
+
+**Tijd:** 15min · **Oven:** niet nodig · **Porties:** 6 personen
+
+## Ingrediënten
+- 400 g kikkererwten (blik), uitgelekt
+- 3 el tahin (sesampasta)
+- 3 el citroensap
+- 1 kleine teen knoflook
+- 2 el olijfolie
+- 1/2 tl gemalen komijn
+- 3-4 el koud water
+- Zout en paprikapoeder
+- Wortel, komkommer en paprika in reepjes
+
+## Bereiding
+1. Doe kikkererwten, tahin, citroensap, knoflook, olie, komijn en een snuf zout in een keukenmachine.
+2. Maal 2 minuten en voeg lepel voor lepel water toe, tot de hummus romig is.
+3. Proef en voeg eventueel meer citroen of zout toe.
+4. Schep in een kom met wat olie en paprikapoeder en serveer met de groente.
+
+## Tips
+- Ook lekker met warm pitabrood.
+- Afgedekt in de koelkast blijft hij 3 dagen goed.`
+},
+{
+  id: "bietensalade-geitenkaas", naam: "Bietensalade met geitenkaas", categorie: "voorgerecht", emoji: "🥗",
+  tags: ["voorgerechten","salade","biet","geitenkaas","walnoot","vegetarisch"],
+  beschrijving: "Zoete biet met warme romige geitenkaas.",
+  markdown: `# Bietensalade met geitenkaas
+
+**Tijd:** 25min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 500 g gekookte bieten, in partjes
+- 4 plakjes zachte geitenkaas
+- 4 sneetjes stokbrood
+- 2 tl honing
+- 75 g rucola
+- 40 g walnoten
+- 2 el olijfolie
+- 1 el balsamicoazijn
+- Zout en peper
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en bekleed een bakplaat met bakpapier.
+2. Leg de geitenkaas op het brood, druppel de honing erover en bak 8-10 minuten.
+3. Klop olie, balsamico, zout en peper tot een dressing.
+4. Verdeel rucola en bieten over 4 borden en giet de dressing erover.
+5. Leg de warme toast erop en bestrooi met walnoten.
+
+## Tips
+- Biet geeft af, dus draag een schort.
+- Lust je geen geitenkaas? Brie werkt ook.`
+},
+{
+  id: "gevulde-eieren", naam: "Gevulde eieren", categorie: "voorgerecht", emoji: "🥚",
+  tags: ["voorgerechten","ei","snack","pasen","feest","vegetarisch"],
+  beschrijving: "Ouderwets lekker hapje voor een verjaardag of Pasen.",
+  markdown: `# Gevulde eieren
+
+**Tijd:** 25min · **Oven:** niet nodig · **Porties:** 12 halve eieren
+
+## Ingrediënten
+- 6 eieren
+- 3 el mayonaise
+- 1 tl mosterd
+- 1 el bieslook, fijngeknipt
+- Zout en peper
+- Paprikapoeder
+
+## Bereiding
+1. Kook de eieren in 10 minuten hard en laat ze schrikken in koud water.
+2. Pel ze en snijd ze in de lengte doormidden.
+3. Haal de dooiers eruit en prak ze met mayonaise, mosterd, bieslook, zout en peper.
+4. Spuit of schep de vulling terug in de eieren.
+5. Bestrooi met paprikapoeder en zet koel weg tot je ze serveert.
+
+## Tips
+- Eieren van een week oud pellen makkelijker dan heel verse.
+- Eet ze dezelfde dag op.`
 }
 ];
