@@ -943,6 +943,7 @@ button:hover {
 .welkom-info h2 { color: #fff; font-size: 1.5rem; margin: 0 0 1.2rem; }
 .welkom-info h3 { color: #fff; font-size: 1.1rem; margin: 0 0 0.4rem; }
 .welkom-info p { line-height: 1.55; margin: 0; }
+.welkom-info a { color: #fbbf5c; }
 .welkom-blokken {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));

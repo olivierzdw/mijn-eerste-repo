@@ -2,3 +2,7 @@ node_modules/
 cloudflare-worker/.wrangler/
 cloudflare-worker/node_modules/
 cloudflare-worker/.dev.vars
+
+# Gemaakt bij elke deploy door scripts/maak-receptpaginas.js
+/recepten/
+/sitemap.xml

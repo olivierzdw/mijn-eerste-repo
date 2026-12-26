@@ -1,0 +1,22 @@
+/* Losse receptpagina's (gemaakt door scripts/maak-receptpaginas.js) */
+* { box-sizing: border-box; }
+body { margin: 0; background: #1a1a2e; color: #d9dcea; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; }
+nav { display: flex; gap: 1.5rem; padding: 1rem 1.25rem; max-width: 860px; margin: 0 auto; }
+a { color: #fbbf5c; }
+nav a { font-weight: 600; text-decoration: none; padding: 0.3rem 0; }
+nav a:hover, a:hover { text-decoration: underline; }
+main { max-width: 860px; margin: 0 auto; padding: 0 1.25rem 4rem; }
+h1 { color: #fff; font-size: 2rem; line-height: 1.2; margin: 1rem 0 0.5rem; }
+main > h2, section h2 { color: #fff; font-size: 1.3rem; margin: 2.2rem 0 0.8rem; }
+.intro { font-size: 1.1rem; margin: 0 0 1.2rem; }
+article { background: #fdfaf0; color: #222; border-radius: 8px; padding: 1.5rem 2rem 2rem; font-family: Georgia, "Times New Roman", serif; }
+article h1, article h2 { color: #7c2d12; }
+article h2 { font-size: 1.25rem; margin: 1.8rem 0 0.6rem; }
+article li { margin: 0.35rem 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.3rem 1.5rem; color: #555; margin: 0; }
+.kaarten { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.6rem; }
+.kaarten a { display: block; height: 100%; padding: 0.7rem 0.9rem; border: 1px solid #3a3a5c; border-radius: 8px; background: #22223a; color: #fff; text-decoration: none; }
+.kaarten a:hover { border-color: #fbbf5c; text-decoration: none; }
+.soorten { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; }
+@media (max-width: 500px) { article { padding: 1.1rem 1.1rem 1.5rem; } h1 { font-size: 1.6rem; } }
+@media print { nav, section { display: none; } body, article { background: #fff; color: #000; padding: 0; } }
