@@ -72,14 +72,6 @@
     "aantalMatches": 12
   },
   {
-    "slug": "afc-o23-1",
-    "naam": "AFC O23-1",
-    "soort": "Senioren zaterdag",
-    "pouleId": "829597",
-    "heeftStand": true,
-    "aantalMatches": 2
-  },
-  {
     "slug": "afc",
     "naam": "AFC",
     "soort": "Senioren zondag",
@@ -144,27 +136,11 @@
     "aantalMatches": 12
   },
   {
-    "slug": "afc-o21",
-    "naam": "AFC O21",
-    "soort": "Jeugd zaterdag",
-    "pouleId": "825498",
-    "heeftStand": true,
-    "aantalMatches": 15
-  },
-  {
-    "slug": "afc-vr1",
-    "naam": "AFC VR1",
-    "soort": "Vrouwen",
-    "pouleId": "826375",
-    "heeftStand": true,
-    "aantalMatches": 11
-  },
-  {
-    "slug": "afc-mo10-1",
-    "naam": "AFC MO10-1",
+    "slug": "afc-mo11-2",
+    "naam": "AFC MO11-2",
     "soort": "Meisjes",
-    "pouleId": null,
-    "heeftStand": false,
+    "pouleId": "843810",
+    "heeftStand": true,
     "aantalMatches": 0
   },
   {
