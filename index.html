@@ -3,26 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Olliebet</title>
-  <link rel="stylesheet" href="style.css?v=59" />
+  <title>Olliebet – recepten zonder vlees en menu's uit 9 landen</title>
+  <meta name="description" content="Meer dan 240 recepten in het Nederlands: bakken, soepen, pasta, vis en vegetarisch. Laat het robotje een heel menu kiezen, ook uit Italië, Spanje of India." />
+  <link rel="canonical" href="https://www.olliebet.nl/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Olliebet – recepten zonder vlees en menu's uit 9 landen" />
+  <meta property="og:description" content="Meer dan 240 recepten in het Nederlands, met een robotje dat je menu kiest." />
+  <meta property="og:url" content="https://www.olliebet.nl/" />
+  <meta property="og:image" content="https://www.olliebet.nl/tile-bakken.jpg" />
+  <meta property="og:locale" content="nl_NL" />
+  <link rel="stylesheet" href="style.css?v=60" />
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <meta http-equiv="Pragma" content="no-cache" />
   <meta http-equiv="Expires" content="0" />
 </head>
 <body>
 
-  <div class="code-gate" id="code-gate">
-    <div class="code-gate-box">
-      <h1>⚽ Olliebet</h1>
-      <p>Voer de toegangscode in</p>
-      <input type="password" inputmode="numeric" maxlength="4" id="code-input" autocomplete="off" />
-      <div class="code-fout hidden" id="code-fout">Onjuiste code</div>
-      <button onclick="controleerCode()">Ga verder</button>
-    </div>
-  </div>
-
-  <div class="app-chooser hidden" id="app-chooser">
-    <h1 class="app-chooser-titel">Kies een app</h1>
+  <div class="app-chooser" id="app-chooser">
+    <header class="welkom">
+      <h1>Welkom bij Olliebet</h1>
+      <p>Zin om te bakken of te koken? Hier vind je meer dan 240 recepten zonder vlees, van appeltaart en stroopwafels tot paella. Weet je niet wat je wilt eten? Vraag het robotje rechtsonder.</p>
+    </header>
     <div class="app-tiles">
       <button class="app-tile boeken" onclick="kiesApp('boeken')">
         <div class="app-tile-icoon">📖</div>
@@ -41,6 +42,23 @@
       </button>
       -->
     </div>
+    <section class="welkom-info">
+      <h2>Wat vind je op Olliebet?</h2>
+      <div class="welkom-blokken">
+        <div>
+          <h3>Bakken en koken</h3>
+          <p>Brood, koekjes, taart, soep, pasta, vis en vegetarische gerechten. Elk recept heeft een lijst met ingrediënten, duidelijke stappen en tips. Je maakt een gratis account om de recepten te openen en te bewaren.</p>
+        </div>
+        <div>
+          <h3>Een menu uit één land</h3>
+          <p>De receptenhulp kiest een voorgerecht, hoofdgerecht en toetje uit Italië, Frankrijk, Spanje, Griekenland, Nederland, Engeland, Mexico, Indonesië of India.</p>
+        </div>
+        <div>
+          <h3>Je eigen boek</h3>
+          <p>Bedenk de hoofdpersonen en het onderwerp, en laat de AI Boekenschrijver er een verhaal van maken.</p>
+        </div>
+      </div>
+    </section>
   </div>
 
   <div id="voetbal-app" class="hidden">
@@ -214,6 +232,6 @@
   </div>
 
   <script src="data/bakken-recepten.js?v=15"></script>
-  <script src="script.js?v=72"></script>
+  <script src="script.js?v=73"></script>
 </body>
 </html>

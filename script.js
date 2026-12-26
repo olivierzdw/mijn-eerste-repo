@@ -2152,24 +2152,6 @@ setInterval(updateLiveMinuten, 60000);
   }
 })();
 
-// ── Toegangscode ─────────────────────────────────────────────
-const TOEGANGSCODE = "1011";
-
-function controleerCode() {
-  const input = document.getElementById("code-input");
-  const fout  = document.getElementById("code-fout");
-  if (input.value === TOEGANGSCODE) {
-    sessionStorage.setItem("olliebet-toegang", "ja");
-    document.getElementById("code-gate").classList.add("hidden");
-    toonAppKeuze();
-    toonChatbot();
-  } else {
-    fout.classList.remove("hidden");
-    input.value = "";
-    input.focus();
-  }
-}
-
 function toonAppKeuze() {
   document.getElementById("app-chooser").classList.remove("hidden");
   document.getElementById("voetbal-app").classList.add("hidden");
@@ -4209,25 +4191,11 @@ function toonBakkenOverOns() {
 
 // ═════════════════════════════════════════════════════════════════
 
-(function initCodeGate() {
-  const gate = document.getElementById("code-gate");
-  if (!gate) return;
-  if (sessionStorage.getItem("olliebet-toegang") === "ja") {
-    gate.classList.add("hidden");
-    toonChatbot();
-    const app = sessionStorage.getItem("olliebet-app");
-    if (app === "voetbal" || app === "boeken" || app === "bakken") {
-      kiesApp(app);
-    } else {
-      toonAppKeuze();
-    }
-    return;
-  }
-  const input = document.getElementById("code-input");
-  input.focus();
-  input.addEventListener("keydown", e => {
-    if (e.key === "Enter") controleerCode();
-  });
+(function startOlliebet() {
+  const app = sessionStorage.getItem("olliebet-app");
+  if (app === "voetbal" || app === "boeken" || app === "bakken") kiesApp(app);
+  else toonAppKeuze();
+  toonChatbot();
 })();
 
 // ═════════════════════════════════════════════════════════════════
