@@ -3852,6 +3852,7 @@ function toonBakkenSchermNaInloggen() {
     if (userBalk && userNaam) { userNaam.textContent = `👤 ${u.naam}`; userBalk.classList.remove("hidden"); }
     huidigBakken = null;
     renderBakkenWelkom();
+    if (hulpOpenRecept) { const id = hulpOpenRecept; hulpOpenRecept = null; kiesSuggestie(id); }
   } else {
     auth.classList.remove("hidden");
     inhoud.classList.add("hidden");
@@ -4230,78 +4231,220 @@ function toonBakkenOverOns() {
 })();
 
 // ═════════════════════════════════════════════════════════════════
-// 🤖 CHATBOT — klein zwevend hulpje rechtsonder
+// 🤖 RECEPTENHULP — zwevend robotje rechtsonder
+// Zoekt alleen in BAKKEN_BIBLIOTHEEK: geen AI, geen key, geen kosten.
 // ═════════════════════════════════════════════════════════════════
 
-const CHATBOT_WORKER_URL = BOEKEN_WORKER_URL;
-let chatbotGeschiedenis = []; // [{role: "user"|"assistant", content: "..."}]
+let hulpBegroet = false;
+var hulpOpenRecept = null; // recept dat na het inloggen open moet
+
+const HULP_SNELKNOPPEN = ["Verras me", "Maak een menu", "Iets snels", "Iets met chocolade", "Vertel een grapje"];
+
+// Zelf aanpassen mag! Zet elk grapje tussen aanhalingstekens, met een komma erachter.
+const HULP_GRAPJES = [
+  "Wat zegt een brood tegen een ander brood? Jij ziet er goed gerezen uit!",
+  "Waarom ging het koekje naar de dokter? Het voelde zich kruimelig.",
+  "Welke taart is altijd te laat? De slak-room-taart!",
+  "Waarom is de pizza zo populair? Hij heeft voor iedereen een punt.",
+];
+
+const HULP_CATEGORIEEN = {
+  voorgerecht: "voorgerecht", voorgerechten: "voorgerecht", voorgerechtje: "voorgerecht",
+  hoofdgerecht: "hoofdgerecht", hoofdgerechten: "hoofdgerecht", avondeten: "hoofdgerecht",
+  toetje: "dessert", toetjes: "dessert", nagerecht: "dessert", nagerechten: "dessert", dessert: "dessert", desserts: "dessert",
+  koekje: "koekjes", koekjes: "koekjes", koek: "koekjes",
+  taart: "taart", taarten: "taart", taartje: "taart", cake: "cake", cakes: "cake", cakeje: "cake",
+  brood: "brood", broden: "brood", broodje: "brood", broodjes: "brood",
+  muffin: "muffins", muffins: "muffins", cupcake: "muffins", cupcakes: "muffins",
+  pizza: "pizza", pizzas: "pizza", pasta: "pasta", pastas: "pasta", kerst: "kerst", kerstmis: "kerst",
+  pannenkoek: "pannenkoeken", pannenkoeken: "pannenkoeken", pannekoek: "pannenkoeken", pannekoeken: "pannenkoeken",
+};
+
+const HULP_SYNONIEMEN = {
+  chocola: ["choco"], chocolade: ["choco"], choco: ["choco"],
+  vis: ["vis", "zalm", "tonijn", "kabeljauw", "garnalen", "makreel", "rivierkreeft"],
+  noten: ["noten", "noot", "amandel", "pecan", "pistache", "pinda", "marsepein", "spijs"],
+  aardbeien: ["aardbei"], appels: ["appel"], bananen: ["banaan", "bananen"], banaan: ["banaan", "bananen"],
+  citroenen: ["citroen"], tomaten: ["tomaat", "tomaten"], tomaat: ["tomaat", "tomaten"],
+  eieren: ["ei", "eieren", "eidooier", "eiwit"], ei: ["ei", "eieren", "eidooier", "eiwit"],
+  soepen: ["soep"], salades: ["salade"], frambozen: ["framboos", "frambozen"],
+};
+
+const HULP_VULWOORDEN = new Set(("ik wil graag heb zin in iets wat een de het met van voor en of er is zijn kan kun je jij mij me mijn " +
+  "geef zoek laat zien recept recepten recepte lekker lekkers lekkere maken bakken koken eten om te dat die uit op aan bij als " +
+  "nog ook wel maar vandaag vanavond heel erg leuk leuke weet hebt welke hoe maak alsjeblieft aub gerecht gerechten").split(" "));
+
+function hulpNormaal(t) {
+  return String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+}
+
+function hulpBib() { return window.BAKKEN_BIBLIOTHEEK || []; }
+
+// Korte woorden moeten precies kloppen ("ei" zit anders ook in "klein").
+function hulpBevat(woorden, term) {
+  return woorden.some(w => w === term || (term.length >= 4 && w.includes(term)) || (term.length === 3 && w.startsWith(term)));
+}
+
+function hulpIngredienten(r) {
+  const m = r.markdown.match(/## Ingrediënten\n([\s\S]*?)\n## /);
+  return hulpNormaal(m ? m[1] : "").split(" ");
+}
+
+function hulpMinuten(r) {
+  const tijd = (r.markdown.match(/\*\*Tijd:\*\* ([^·]*)/) || [])[1] || "";
+  if (/dag|nacht|\+|met |-/.test(tijd)) return Infinity;
+  const uur = tijd.match(/(\d+)\s*u/), min = tijd.match(/(\d+)\s*min/);
+  if (!uur && !min) return Infinity;
+  return (uur ? +uur[1] * 60 : 0) + (min ? +min[1] : 0);
+}
+
+function hulpKies(lijst, aantal) {
+  const over = lijst.slice(), uit = [];
+  while (over.length && uit.length < aantal) uit.push(over.splice(Math.floor(Math.random() * over.length), 1)[0]);
+  return uit;
+}
+
+function hulpZoek(vraag) {
+  const alles = hulpNormaal(vraag).split(" ").filter(Boolean);
+  const wel = [], niet = [];
+  let snel = false, categorie = null, zonder = false;
+  for (const w of alles) {
+    if (w === "zonder" || w === "geen") { zonder = true; continue; }
+    if (/^snel/.test(w) || w === "vlug") { snel = true; continue; }
+    if (HULP_VULWOORDEN.has(w)) { if (w === "met") zonder = false; continue; }
+    if (!zonder && !categorie && HULP_CATEGORIEEN[w]) { categorie = HULP_CATEGORIEEN[w]; continue; }
+    (zonder ? niet : wel).push(HULP_SYNONIEMEN[w] || [w]);
+  }
+  if (!wel.length && !niet.length && !snel && !categorie) return null;
+
+  const treffers = [];
+  for (const r of hulpBib()) {
+    const naam = hulpNormaal(r.naam).split(" ");
+    const info = hulpNormaal([r.categorie, r.beschrijving, ...(r.tags || [])].join(" ")).split(" ");
+    const ing = hulpIngredienten(r);
+    if (categorie && r.categorie !== categorie && !hulpBevat(info, categorie) && !hulpBevat(naam, categorie)) continue;
+    if (snel && hulpMinuten(r) > 30) continue;
+    if (niet.some(ts => ts.some(t => hulpBevat(naam, t) || hulpBevat(info, t) || hulpBevat(ing, t)))) continue;
+    let punten = categorie && r.categorie === categorie ? 2 : 0;
+    const past = wel.every(ts => {
+      const p = ts.some(t => hulpBevat(naam, t)) ? 10 : ts.some(t => hulpBevat(info, t)) ? 5 : ts.some(t => hulpBevat(ing, t)) ? 1 : 0;
+      punten += p;
+      return p > 0;
+    });
+    if (past) treffers.push({ r, punten });
+  }
+  treffers.sort((a, b) => b.punten - a.punten);
+  return { recepten: treffers.map(t => t.r), zonder: niet.length > 0 };
+}
+
+function hulpAntwoord(vraag) {
+  const v = hulpNormaal(vraag);
+  if (/allergi|gluten|lactose/.test(v)) {
+    return { tekst: "Op allergieën kan ik niet veilig zoeken. Lees altijd zelf alle ingrediënten en de verpakking, en vraag het bij twijfel aan iemand die het zeker weet." };
+  }
+  if (/grap|mop/.test(v)) return { tekst: hulpKies(HULP_GRAPJES, 1)[0] };
+  if (/verras|random|willekeurig|weet (ik )?niet/.test(v)) {
+    return { tekst: "Wat dacht je van deze?", recepten: hulpKies(hulpBib(), 1) };
+  }
+  if (/\bmenu\b|driegangen/.test(v)) {
+    const gang = c => hulpKies(hulpBib().filter(r => r.categorie === c), 1);
+    return { tekst: "Jouw menu: een voorgerecht, een hoofdgerecht en een toetje. Eet smakelijk!",
+      recepten: [...gang("voorgerecht"), ...gang("hoofdgerecht"), ...gang("dessert")] };
+  }
+  if (/^(hoi|hallo|hey|hai|hee|goede\w*)( |$)/.test(v) && v.split(" ").length <= 2) return { tekst: "Hoi! Waar heb je zin in?" };
+  if (/dank|bedankt|thanks/.test(v)) return { tekst: "Graag gedaan! Veel plezier in de keuken. 👩‍🍳" };
+  if (/^help$|wat kun je|wat kan je|wie ben je/.test(v)) {
+    return { tekst: "Ik ben een robotje dat zoekt in alle recepten van Olliebet. Typ bijvoorbeeld \"soep met tomaat\", \"snel toetje\" of \"koekjes zonder noten\"." };
+  }
+  const uitslag = hulpZoek(vraag);
+  if (!uitslag) return { tekst: "Dat snap ik niet helemaal. Noem een ingrediënt of gerecht, zoals \"iets met zalm\"." };
+  const n = uitslag.recepten.length;
+  if (!n) return { tekst: "Daar heb ik geen recept voor gevonden. Probeer eens één woord, zoals \"appel\" of \"pasta\"." };
+  let tekst = n === 1 ? "Ik heb er één gevonden:" : `Ik heb er ${n} gevonden:`;
+  if (uitslag.zonder) tekst += " (Heb je een allergie? Controleer dan altijd zelf de ingrediënten.)";
+  return { tekst, recepten: uitslag.recepten };
+}
+
+function hulpOpen(id) {
+  hulpOpenRecept = id;
+  chatbotToggle();
+  kiesApp("bakken"); // opent het recept meteen, of zodra je bent ingelogd
+}
+
+function hulpToonRecepten(recepten) {
+  const lijst = document.getElementById("chatbot-berichten");
+  if (!lijst || !recepten || !recepten.length) return;
+  const vak = document.createElement("div");
+  vak.className = "hulp-recepten";
+  lijst.appendChild(vak);
+  let getoond = 0;
+  const toonMeer = () => {
+    vak.querySelector(".hulp-meer")?.remove();
+    for (const r of recepten.slice(getoond, getoond + 5)) {
+      const knop = document.createElement("button");
+      knop.className = "hulp-recept";
+      knop.textContent = `${r.emoji || "🍰"} ${r.naam}`;
+      knop.onclick = () => hulpOpen(r.id);
+      vak.appendChild(knop);
+    }
+    getoond += 5;
+    if (getoond < recepten.length) {
+      const meer = document.createElement("button");
+      meer.className = "hulp-meer";
+      meer.textContent = `Toon meer (nog ${recepten.length - getoond})`;
+      meer.onclick = toonMeer;
+      vak.appendChild(meer);
+    }
+  };
+  toonMeer();
+}
 
 function chatbotToggle() {
   const wrap = document.getElementById("chatbot");
   const paneel = document.getElementById("chatbot-paneel");
   if (!wrap || !paneel) return;
   const open = !paneel.classList.contains("hidden");
-  if (open) {
-    paneel.classList.add("hidden");
-    wrap.classList.remove("open");
-  } else {
-    paneel.classList.remove("hidden");
-    wrap.classList.add("open");
-    if (chatbotGeschiedenis.length === 0) {
-      chatbotRenderBericht("bot", "Hoi! Ik ben de chatbot van Olliebet. Vraag me alles over bakken, recepten of wat je maar wil weten. 🍞");
+  paneel.classList.toggle("hidden", open);
+  wrap.classList.toggle("open", !open);
+  if (open) return;
+  if (!hulpBegroet) {
+    hulpBegroet = true;
+    chatbotRenderBericht("bot", `Hoi! Ik ben de receptenhulp. Ik ken ${hulpBib().length} recepten. Waar heb je zin in?`);
+    const rij = document.getElementById("hulp-snel");
+    for (const t of HULP_SNELKNOPPEN) {
+      const knop = document.createElement("button");
+      knop.textContent = t;
+      knop.onclick = () => hulpVraag(t);
+      rij?.appendChild(knop);
     }
-    setTimeout(() => document.getElementById("chatbot-input")?.focus(), 100);
   }
+  setTimeout(() => document.getElementById("chatbot-input")?.focus(), 100);
 }
 
-function chatbotRenderBericht(rol, tekst, laden) {
+function chatbotRenderBericht(rol, tekst) {
   const lijst = document.getElementById("chatbot-berichten");
   if (!lijst) return null;
   const el = document.createElement("div");
-  el.className = `chatbot-bericht ${rol === "user" ? "gebruiker" : "bot"}${laden ? " laden" : ""}`;
+  el.className = `chatbot-bericht ${rol === "user" ? "gebruiker" : "bot"}`;
   el.textContent = tekst;
   lijst.appendChild(el);
-  lijst.scrollTop = lijst.scrollHeight;
   return el;
 }
 
-async function chatbotStuur() {
+function hulpVraag(vraag) {
+  const eigen = chatbotRenderBericht("user", vraag);
+  const a = hulpAntwoord(vraag);
+  chatbotRenderBericht("bot", a.tekst);
+  hulpToonRecepten(a.recepten);
+  const lijst = document.getElementById("chatbot-berichten");
+  if (lijst && eigen) lijst.scrollTop = eigen.offsetTop - lijst.offsetTop - 10;
+}
+
+function chatbotStuur() {
   const inp = document.getElementById("chatbot-input");
-  const verstuur = document.querySelector(".chatbot-verstuur");
-  if (!inp) return;
-  const vraag = inp.value.trim();
+  const vraag = inp ? inp.value.trim() : "";
   if (!vraag) return;
-
   inp.value = "";
-  inp.disabled = true;
-  if (verstuur) verstuur.disabled = true;
-
-  chatbotRenderBericht("user", vraag);
-  chatbotGeschiedenis.push({ role: "user", content: vraag });
-
-  const ladenEl = chatbotRenderBericht("bot", "Even denken…", true);
-
-  try {
-    const resp = await fetch(CHATBOT_WORKER_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        type: "chat",
-        messages: chatbotGeschiedenis.slice(-12), // laatste 12 berichten
-      }),
-    });
-    const data = await resp.json();
-    if (!resp.ok || data.error) throw new Error(data.error || "Er ging iets mis.");
-    const antwoord = data.tekst || "(leeg antwoord)";
-    if (ladenEl) ladenEl.remove();
-    chatbotRenderBericht("bot", antwoord);
-    chatbotGeschiedenis.push({ role: "assistant", content: antwoord });
-  } catch (e) {
-    if (ladenEl) ladenEl.remove();
-    chatbotRenderBericht("bot", `Oeps: ${String(e.message || e)}`);
-  } finally {
-    inp.disabled = false;
-    if (verstuur) verstuur.disabled = false;
-    inp.focus();
-  }
+  hulpVraag(vraag);
+  inp.focus();
 }
