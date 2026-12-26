@@ -6214,5 +6214,390 @@ Topping:
 ## Tips
 - Eieren van een week oud pellen makkelijker dan heel verse.
 - Eet ze dezelfde dag op.`
+},
+
+// ─── HOOFDGERECHTEN ──────────────────────────────────────────
+{
+  id: "zalm-groente-oven", naam: "Zalm met groente uit de oven", categorie: "hoofdgerecht", emoji: "🐟",
+  tags: ["hoofdgerechten","zalm","vis","groente","oven","avondeten","makkelijk"],
+  beschrijving: "Alles op één bakplaat, dus weinig afwas.",
+  markdown: `# Zalm met groente uit de oven
+
+**Tijd:** 50min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 750 g krieltjes, gehalveerd
+- 2 rode paprika's, in stukken
+- 1 courgette, in plakken
+- 3 el olijfolie
+- 1 tl Italiaanse kruiden
+- 4 zalmfilets (ongeveer 125 g per stuk)
+- 1 citroen
+- Zout en peper
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en bekleed een bakplaat met bakpapier.
+2. Meng de krieltjes met 2 el olie, kruiden, zout en peper en rooster 20 minuten.
+3. Schep paprika en courgette met de rest van de olie erdoor en rooster nog 10 minuten.
+4. Leg de zalm ertussen, met plakjes citroen erop.
+5. Bak 12-15 minuten, tot de zalm gaar is en makkelijk uit elkaar valt.
+
+## Tips
+- Controleer de zalm op graatjes.
+- Lekker met yoghurt-dillesaus.`
+},
+{
+  id: "vissticks", naam: "Zelfgemaakte vissticks", categorie: "hoofdgerecht", emoji: "🐠",
+  tags: ["hoofdgerechten","vis","kabeljauw","oven","kinderen","avondeten"],
+  beschrijving: "Krokante vissticks uit de oven.",
+  markdown: `# Zelfgemaakte vissticks
+
+**Tijd:** 35min · **Oven:** 220°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 500 g kabeljauwfilet
+- 50 g bloem
+- 2 eieren, losgeklopt
+- 125 g panko of paneermeel
+- 1 tl paprikapoeder
+- 1/2 tl zout
+- 2 el zonnebloemolie
+
+## Bereiding
+1. Verwarm de oven voor op 220°C en bekleed een bakplaat met bakpapier.
+2. Meng de panko met paprikapoeder, zout en olie.
+3. Dep de vis droog, controleer op graatjes en snijd in repen.
+4. Haal elke reep door de bloem, dan door het ei en dan door de panko.
+5. Bak 12-15 minuten goudbruin en keer ze halverwege om.
+
+## Tips
+- Gebruik één hand voor nat en één voor droog, dan plakt het minder.
+- Lekker met doperwten en puree.`
+},
+{
+  id: "paella-garnalen", naam: "Paella met garnalen", categorie: "hoofdgerecht", emoji: "🥘",
+  tags: ["hoofdgerechten","rijst","garnalen","vis","spaans","avondeten"],
+  beschrijving: "Spaanse rijst uit één pan.",
+  markdown: `# Paella met garnalen
+
+**Tijd:** 50min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 1 rode paprika, in reepjes
+- 2 tenen knoflook, fijngehakt
+- 3 el olijfolie
+- 300 g paellarijst
+- 1 tl gerookt paprikapoeder
+- 1 tl kurkuma
+- 200 g tomatenblokjes
+- 900 ml warme visbouillon
+- 300 g rauwe gepelde garnalen
+- 150 g doperwten (diepvries)
+- 1 citroen
+
+## Bereiding
+1. Bak ui en paprika 6 minuten in de olie in een brede pan.
+2. Bak knoflook, paprikapoeder, kurkuma en rijst 1 minuut mee.
+3. Voeg tomaten en bouillon toe, roer één keer en laat 18 minuten zacht koken zonder roeren.
+4. Verdeel garnalen en doperwten erover en gaar 5-6 minuten met deksel, tot de garnalen roze zijn.
+5. Laat 5 minuten staan en serveer met citroen.
+
+## Tips
+- Een korstje op de bodem hoort erbij.
+- Is de rijst nog hard? Voeg een scheut bouillon toe.`
+},
+{
+  id: "kikkererwtencurry", naam: "Kikkererwtencurry met spinazie", categorie: "hoofdgerecht", emoji: "🍛",
+  tags: ["hoofdgerechten","curry","kikkererwten","spinazie","vegan","vegetarisch","avondeten","snel"],
+  beschrijving: "Milde romige curry met kokosmelk.",
+  markdown: `# Kikkererwtencurry met spinazie
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g basmatirijst
+- 1 ui, gesnipperd
+- 2 tenen knoflook, fijngehakt
+- 2 cm verse gember, geraspt
+- 2 el zonnebloemolie
+- 2 el milde kerriepoeder
+- 400 g tomatenblokjes (blik)
+- 400 ml kokosmelk
+- 800 g kikkererwten (blik), uitgelekt
+- 200 g verse spinazie
+- Zout
+
+## Bereiding
+1. Kook de rijst volgens het pak.
+2. Bak de ui 5 minuten in de olie. Bak knoflook, gember en kerrie 1 minuut mee.
+3. Voeg tomaten, kokosmelk en kikkererwten toe en kook 15 minuten zacht.
+4. Roer de spinazie erdoor tot hij geslonken is en breng op smaak met zout.
+5. Serveer met de rijst.
+
+## Tips
+- Lekker met zelfgemaakt naanbrood.
+- Houd je van pittig? Voeg een beetje chilipoeder toe.`
+},
+{
+  id: "chili-sin-carne", naam: "Chili sin carne", categorie: "hoofdgerecht", emoji: "🌶️",
+  tags: ["hoofdgerechten","bonen","mexicaans","vegan","vegetarisch","avondeten"],
+  beschrijving: "Goed gevulde bonenschotel zonder vlees.",
+  markdown: `# Chili sin carne
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1 ui, gesnipperd
+- 2 tenen knoflook, fijngehakt
+- 2 paprika's, in blokjes
+- 1 wortel, in kleine blokjes
+- 2 el olijfolie
+- 2 tl gemalen komijn
+- 2 tl paprikapoeder
+- 1/2 tl chilipoeder
+- 800 g tomatenblokjes (blik)
+- 400 g kidneybonen (blik), uitgelekt
+- 400 g zwarte bonen (blik), uitgelekt
+- 150 g maïs
+- Zout
+
+## Bereiding
+1. Bak ui, paprika en wortel 8 minuten in de olie.
+2. Bak knoflook en specerijen 1 minuut mee.
+3. Voeg tomaten en bonen toe en kook 25 minuten zacht. Roer af en toe.
+4. Roer de maïs erdoor en verwarm nog 3 minuten. Breng op smaak met zout.
+
+## Tips
+- Lekker met rijst, maïsbrood en een lepel zure room.
+- Een blokje pure chocola maakt de smaak voller.`
+},
+{
+  id: "shakshuka", naam: "Shakshuka", categorie: "hoofdgerecht", emoji: "🍳",
+  tags: ["hoofdgerechten","ei","tomaat","paprika","vegetarisch","snel"],
+  beschrijving: "Eieren gegaard in kruidige tomatensaus.",
+  markdown: `# Shakshuka
+
+**Tijd:** 35min · **Oven:** niet nodig · **Porties:** 3 personen
+
+## Ingrediënten
+- 1 ui, in ringen
+- 2 rode paprika's, in reepjes
+- 2 tenen knoflook, fijngehakt
+- 2 el olijfolie
+- 1 tl gemalen komijn
+- 1 tl paprikapoeder
+- 800 g tomatenblokjes (blik)
+- 6 eieren
+- 75 g feta
+- Zout, peper en peterselie
+
+## Bereiding
+1. Bak ui en paprika 10 minuten zacht in de olie in een brede pan.
+2. Bak knoflook, komijn en paprikapoeder 1 minuut mee.
+3. Voeg de tomaten toe en laat 10 minuten inkoken. Breng op smaak.
+4. Maak 6 kuiltjes en breek in elk een ei.
+5. Leg het deksel erop en gaar 7-9 minuten, tot het ei gestold is.
+6. Verkruimel de feta erover en bestrooi met peterselie.
+
+## Tips
+- Dip met brood, zo van de pan.
+- Breek elk ei eerst in een kopje, dan vis je makkelijk schaal eruit.`
+},
+{
+  id: "champignonrisotto", naam: "Risotto met champignons", categorie: "hoofdgerecht", emoji: "🍚",
+  tags: ["hoofdgerechten","risotto","rijst","champignons","italiaans","vegetarisch","avondeten"],
+  beschrijving: "Romige rijst waar je even voor moet roeren.",
+  markdown: `# Risotto met champignons
+
+**Tijd:** 45min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 400 g kastanjechampignons, in plakjes
+- 50 g boter
+- 1 ui, fijngesnipperd
+- 2 tenen knoflook, fijngehakt
+- 300 g risottorijst
+- 1,2 liter warme groentebouillon
+- 1 el citroensap
+- 60 g vegetarische Italiaanse harde kaas, geraspt
+- Zout, peper en peterselie
+
+## Bereiding
+1. Bak de champignons in de helft van de boter goudbruin en leg apart.
+2. Bak de ui 5 minuten zacht in de rest van de boter. Bak de knoflook 1 minuut mee.
+3. Roer de rijst erdoor en bak 2 minuten.
+4. Voeg steeds een soeplepel bouillon toe en roer tot die is opgenomen. Ga door tot de rijst gaar is, ongeveer 20 minuten.
+5. Roer van het vuur af champignons, citroensap en kaas erdoor en breng op smaak.
+6. Laat 2 minuten staan en bestrooi met peterselie.
+
+## Tips
+- Houd de bouillon warm, anders stopt het koken steeds.
+- Risotto moet een beetje uitlopen op je bord.`
+},
+{
+  id: "moussaka-linzen", naam: "Moussaka met linzen", categorie: "hoofdgerecht", emoji: "🍆",
+  tags: ["hoofdgerechten","aubergine","linzen","grieks","ovenschotel","vegetarisch","avondeten"],
+  beschrijving: "Griekse ovenschotel met aubergine en zachte saus.",
+  markdown: `# Moussaka met linzen
+
+**Tijd:** 1u 40min · **Oven:** 190°C · **Porties:** 6 personen
+
+## Ingrediënten
+- 3 aubergines, in plakken van 1 cm
+- 5 el olijfolie
+- 1 ui, gesnipperd
+- 2 tenen knoflook, fijngehakt
+- 400 g tomatenblokjes (blik)
+- 2 el tomatenpuree
+- 1 tl kaneel
+- 1 tl oregano
+- 800 g linzen (blik), uitgelekt
+- 50 g boter
+- 50 g bloem
+- 500 ml melk
+- 1 ei
+- 75 g geraspte kaas
+- Zout en peper
+
+## Bereiding
+1. Verwarm de oven voor op 200°C. Bestrijk de aubergine met 4 el olie en rooster 25 minuten.
+2. Bak de ui 5 minuten in de rest van de olie en de knoflook 1 minuut mee. Voeg tomaten, puree, kaneel, oregano en linzen toe en kook 15 minuten.
+3. Smelt de boter, roer de bloem erdoor en gaar 2 minuten. Giet al kloppend de melk erbij en kook tot de saus dik is.
+4. Laat de saus 5 minuten afkoelen en klop het ei erdoor.
+5. Leg de helft van de aubergine in een ovenschaal, daarna alle linzen en de rest van de aubergine.
+6. Giet de saus erover, bestrooi met kaas en bak 35-40 minuten op 190°C.
+7. Laat 15 minuten staan voor je snijdt.
+
+## Tips
+- De volgende dag is hij nog lekkerder.
+- Lekker met een Griekse salade.`
+},
+{
+  id: "bonenburgers", naam: "Bonenburgers", categorie: "hoofdgerecht", emoji: "🍔",
+  tags: ["hoofdgerechten","burger","bonen","vegetarisch","avondeten"],
+  beschrijving: "Stevige burgers van zwarte bonen.",
+  markdown: `# Bonenburgers
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 burgers
+
+## Ingrediënten
+- 800 g zwarte bonen (blik), uitgelekt
+- 1 kleine ui, heel fijngesnipperd
+- 1 teen knoflook, geperst
+- 1 ei
+- 75 g paneermeel
+- 1 tl gerookt paprikapoeder
+- 1 tl gemalen komijn
+- 1/2 tl zout
+- 2 el zonnebloemolie
+- 4 broodjes, sla, tomaat en saus
+
+## Bereiding
+1. Dep de bonen goed droog en prak ze grof.
+2. Meng met ui, knoflook, ei, paneermeel, specerijen en zout.
+3. Vorm 4 burgers en leg ze 15 minuten in de koelkast.
+4. Bak ze in de olie op middelhoog vuur 5-6 minuten per kant, tot ze door en door heet zijn.
+5. Beleg de broodjes met sla, burger, tomaat en saus.
+
+## Tips
+- Vallen ze uit elkaar? Voeg extra paneermeel toe.
+- Je kunt de rauwe burgers invriezen.`
+},
+{
+  id: "groente-nasi", naam: "Nasi met groente en ei", categorie: "hoofdgerecht", emoji: "🍳",
+  tags: ["hoofdgerechten","nasi","rijst","indonesisch","ei","vegetarisch","avondeten"],
+  beschrijving: "Gebakken rijst vol groente.",
+  markdown: `# Nasi met groente en ei
+
+**Tijd:** 30min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 300 g rijst
+- 3 el zonnebloemolie
+- 4 eieren
+- 1 ui, gesnipperd
+- 2 tenen knoflook, fijngehakt
+- 2 cm verse gember, geraspt
+- 1 prei, in ringen
+- 2 wortels, in dunne reepjes
+- 200 g spitskool, in reepjes
+- 3 el ketjap manis
+- 1 el sojasaus
+- Kroepoek of gebakken uitjes
+
+## Bereiding
+1. Kook de rijst, spreid uit op een bord en laat snel afkoelen.
+2. Bak ui en wortel 4 minuten in 2 el olie op hoog vuur. Bak knoflook en gember 1 minuut mee.
+3. Voeg prei en spitskool toe en bak 4 minuten.
+4. Schep rijst, ketjap en sojasaus erdoor en bak 5 minuten, tot alles goed heet is.
+5. Bak de eieren in de rest van de olie en leg op de nasi. Serveer met uitjes of kroepoek.
+
+## Tips
+- Koude rijst bakt beter dan warme. Bewaar gekookte rijst altijd in de koelkast, hoogstens een dag.
+- Kroepoek bevat vaak garnaal, dus niet geven aan vegetariërs.`
+},
+{
+  id: "boerenkoolstamppot", naam: "Boerenkoolstamppot met kaas", categorie: "hoofdgerecht", emoji: "🥬",
+  tags: ["hoofdgerechten","stamppot","boerenkool","aardappel","hollands","winter","vegetarisch","avondeten"],
+  beschrijving: "Echte winterkost met gebakken champignons.",
+  markdown: `# Boerenkoolstamppot met kaas
+
+**Tijd:** 40min · **Oven:** niet nodig · **Porties:** 4 personen
+
+## Ingrediënten
+- 1,5 kg kruimige aardappels, in stukken
+- 500 g gesneden boerenkool
+- 1 ui, gesnipperd
+- 250 g champignons, in plakjes
+- 50 g boter
+- 150 ml warme melk
+- 1 el mosterd
+- 150 g oude kaas, in blokjes
+- Zout en peper
+
+## Bereiding
+1. Leg aardappels met daarop de boerenkool in een grote pan. Zet onder water met een snuf zout en kook 20 minuten.
+2. Bak intussen ui en champignons in de helft van de boter goudbruin.
+3. Giet de aardappels af en stamp ze met melk, mosterd en de rest van de boter.
+4. Schep de kaas, ui en champignons erdoor en breng op smaak.
+
+## Tips
+- Maak een kuiltje voor vegetarische jus.
+- Ook lekker met een vegetarische rookworst.`
+},
+{
+  id: "vistacos", naam: "Tacos met krokante vis", categorie: "hoofdgerecht", emoji: "🌮",
+  tags: ["hoofdgerechten","taco","vis","mexicaans","avondeten","snel"],
+  beschrijving: "Gevulde tortillas met vis, kool en limoensaus.",
+  markdown: `# Tacos met krokante vis
+
+**Tijd:** 35min · **Oven:** 220°C · **Porties:** 8 tacos
+
+## Ingrediënten
+- 400 g kabeljauwfilet, in repen
+- 2 el olijfolie
+- 1 tl paprikapoeder
+- 1 tl gemalen komijn
+- 1/2 tl zout
+- 50 g panko
+- 200 g rodekool, heel fijn gesneden
+- 1 avocado, in plakjes
+- 150 g Griekse yoghurt
+- 1 limoen
+- 8 kleine tortillas
+- Verse koriander
+
+## Bereiding
+1. Verwarm de oven voor op 220°C en bekleed een bakplaat met bakpapier.
+2. Controleer de vis op graatjes. Meng met olie, paprikapoeder, komijn en zout en druk in de panko.
+3. Bak 12 minuten, tot de vis gaar en krokant is.
+4. Meng yoghurt met de helft van het limoensap en een snuf zout. Meng de kool met de rest van het sap.
+5. Verwarm de tortillas kort in een droge pan.
+6. Vul met kool, vis, avocado en saus en maak af met koriander.
+
+## Tips
+- Zet alles in schaaltjes op tafel, dan maakt iedereen zijn eigen taco.
+- Lust je geen koriander? Neem peterselie.`
 }
 ];
