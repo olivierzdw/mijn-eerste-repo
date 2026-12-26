@@ -4447,5 +4447,374 @@ Topping:
 ## Tips
 - Perenhelften uit blik werken ook (uitlekken!).
 - Variatie: pruimen, abrikozen of appels.`
+},
+
+// ─── BATCH 6 ──────────────────────────────────────────
+{
+  id: "pizza-quattro-formaggi", naam: "Pizza quattro formaggi", categorie: "pizza", emoji: "🧀",
+  tags: ["pizza","kaas","italiaans","vegetarisch","mozzarella"],
+  beschrijving: "Witte pizza met vier soorten kaas.",
+  markdown: `# Pizza quattro formaggi
+
+**Tijd:** 30min (met kant-en-klaar deeg) · **Oven:** 250°C · **Porties:** 2 pizza's
+
+## Ingrediënten
+- 2 bollen pizzadeeg (zie recept Pizzadeeg)
+- 125 ml crème fraîche
+- 150 g mozzarella, goed uitgelekt
+- 75 g gorgonzola
+- 75 g geraspte belegen kaas
+- 50 g vegetarische Italiaanse harde kaas, geraspt
+- Zwarte peper
+- Handje rucola
+
+## Bereiding
+1. Verwarm de oven met de bakplaat erin voor op 250°C.
+2. Rol of druk elke deegbol op een vel bakpapier uit tot een ronde pizza van ongeveer 28 cm.
+3. Besmeer met crème fraîche en laat een rand van 1 cm vrij.
+4. Scheur de mozzarella in stukjes en verdeel alle kazen over de pizza's.
+5. Schuif één pizza met bakpapier op de hete bakplaat en bak 8-10 minuten, tot de rand goudbruin is. Doe daarna hetzelfde met de tweede.
+6. Maak af met peper en rucola.
+
+## Tips
+- Vind je gorgonzola te sterk? Neem dan brie.
+- Een beetje honing erover is verrassend lekker.`
+},
+{
+  id: "calzone-spinazie-ricotta", naam: "Calzone met spinazie en ricotta", categorie: "pizza", emoji: "🥟",
+  tags: ["pizza","calzone","spinazie","ricotta","italiaans","vegetarisch"],
+  beschrijving: "Dichtgevouwen pizza met een zachte vulling.",
+  markdown: `# Calzone met spinazie en ricotta
+
+**Tijd:** 40min (met kant-en-klaar deeg) · **Oven:** 220°C · **Porties:** 2 calzones
+
+## Ingrediënten
+- 2 bollen pizzadeeg (zie recept Pizzadeeg)
+- 300 g verse spinazie
+- 1 teen knoflook, fijngehakt
+- 1 el olijfolie
+- 200 g ricotta
+- 100 g geraspte mozzarella
+- Snufje nootmuskaat, zout en peper
+- 1 ei, losgeklopt
+- Tomatensaus om te dippen
+
+## Bereiding
+1. Verwarm de oven voor op 220°C en bekleed een bakplaat met bakpapier.
+2. Fruit de knoflook 1 minuut in de olie en laat de spinazie erbij slinken.
+3. Laat de spinazie afkoelen en knijp het vocht er heel goed uit. Hak hem grof.
+4. Meng met ricotta, mozzarella, nootmuskaat, zout en peper.
+5. Rol het deeg uit tot twee cirkels van 25 cm. Leg de vulling op één helft en houd 2 cm rand vrij.
+6. Vouw dicht en druk de rand stevig aan met een vork. Bestrijk met ei en prik bovenin een paar gaatjes.
+7. Bak 18-20 minuten goudbruin. Laat 5 minuten rusten, want de vulling is heet.
+
+## Tips
+- Natte spinazie maakt de bodem slap, dus knijp goed.
+- Ook lekker met tonijn en ui.`
+},
+{
+  id: "wafels", naam: "Luchtige wafels", categorie: "pannenkoeken", emoji: "🧇",
+  tags: ["wafels","ontbijt","zoet","snel"],
+  beschrijving: "Knapperig van buiten, zacht van binnen.",
+  markdown: `# Luchtige wafels
+
+**Tijd:** 35min · **Oven:** niet nodig (wafelijzer) · **Porties:** 8 wafels
+
+## Ingrediënten
+- 250 g bloem
+- 2 tl bakpoeder
+- Snufje zout
+- 40 g suiker
+- 2 eieren, gesplitst
+- 350 ml melk
+- 100 g boter, gesmolten
+- 1 tl vanille-extract
+
+## Bereiding
+1. Meng bloem, bakpoeder, zout en suiker.
+2. Klop eidooiers, melk, gesmolten boter en vanille los en roer kort door de bloem.
+3. Klop de eiwitten stijf in een schone kom en spatel ze voorzichtig door het beslag.
+4. Verwarm het wafelijzer en vet het licht in.
+5. Bak de wafels in 4-5 minuten goudbruin. Laat ze uitdampen op een rooster.
+
+## Tips
+- Stapel warme wafels niet op, dan worden ze slap.
+- Lekker met aardbeien en poedersuiker.`
+},
+{
+  id: "crepes", naam: "Franse crêpes", categorie: "pannenkoeken", emoji: "🥞",
+  tags: ["crepes","flensjes","pannenkoek","frans","dun"],
+  beschrijving: "Flinterdunne pannenkoekjes voor zoet of hartig.",
+  markdown: `# Franse crêpes
+
+**Tijd:** 30min + 30min rusten · **Oven:** niet nodig · **Porties:** 10 crêpes
+
+## Ingrediënten
+- 125 g bloem
+- Snufje zout
+- 2 eieren
+- 300 ml melk
+- 25 g boter, gesmolten
+- Extra boter om in te bakken
+
+## Bereiding
+1. Klop bloem, zout, eieren en de helft van de melk tot een glad beslag.
+2. Roer de rest van de melk en de gesmolten boter erdoor. Laat 30 minuten rusten.
+3. Verhit een koekenpan op middelhoog vuur met een klein beetje boter.
+4. Giet er een dun laagje beslag in en draai de pan meteen rond.
+5. Bak ongeveer 1 minuut, keer om en bak nog 30 seconden.
+
+## Tips
+- De eerste mislukt vaak: dan is de pan nog niet heet genoeg.
+- Zoet met citroen en suiker, hartig met kaas en champignons.`
+},
+{
+  id: "groentelasagne", naam: "Groentelasagne", categorie: "pasta", emoji: "🍝",
+  tags: ["lasagne","pasta","groente","courgette","aubergine","vegetarisch","avondeten"],
+  beschrijving: "Ovenschotel vol groente met romige kaassaus.",
+  markdown: `# Groentelasagne
+
+**Tijd:** 1u 30min · **Oven:** 190°C · **Porties:** 6 personen
+
+## Ingrediënten
+- 250 g lasagnebladen
+- 1 aubergine, in blokjes
+- 1 courgette, in blokjes
+- 1 rode paprika, in blokjes
+- 1 ui en 2 tenen knoflook, gesnipperd
+- 3 el olijfolie
+- 800 g tomatenblokjes (blik)
+- 2 tl Italiaanse kruiden
+- 50 g boter
+- 50 g bloem
+- 600 ml melk
+- 150 g geraspte kaas
+- Zout, peper en nootmuskaat
+
+## Bereiding
+1. Verwarm de oven voor op 190°C.
+2. Bak ui, aubergine, courgette en paprika 10 minuten in de olie. Bak de knoflook 1 minuut mee.
+3. Voeg tomaten, kruiden, zout en peper toe en laat 15 minuten zacht koken.
+4. Smelt voor de saus de boter, roer de bloem erdoor en gaar 2 minuten. Giet al kloppend de melk erbij en kook tot de saus dik is.
+5. Roer 100 g kaas en wat nootmuskaat door de saus.
+6. Leg in een ovenschaal om en om groentesaus, lasagnebladen en kaassaus. Eindig met kaassaus en de rest van de kaas.
+7. Bak 40 minuten goudbruin en laat 10 minuten staan voor je snijdt.
+
+## Tips
+- Met zelfgemaakt lasagnedeeg is hij nog lekkerder.
+- De volgende dag opgewarmd smaakt hij minstens zo goed.`
+},
+{
+  id: "macaroni-kaas-oven", naam: "Macaroni met kaas uit de oven", categorie: "pasta", emoji: "🧀",
+  tags: ["macaroni","mac and cheese","pasta","kaas","vegetarisch","avondeten"],
+  beschrijving: "Romige macaroni met een krokant korstje.",
+  markdown: `# Macaroni met kaas uit de oven
+
+**Tijd:** 45min · **Oven:** 200°C · **Porties:** 4 personen
+
+## Ingrediënten
+- 350 g macaroni
+- 40 g boter
+- 40 g bloem
+- 600 ml melk
+- 200 g geraspte belegen kaas
+- 1 tl mosterd
+- Zout en peper
+- 40 g broodkruim of paneermeel
+- 1 el olijfolie
+
+## Bereiding
+1. Verwarm de oven voor op 200°C.
+2. Kook de macaroni 2 minuten korter dan op het pak staat en giet af.
+3. Smelt de boter, roer de bloem erdoor en gaar 2 minuten.
+4. Giet al kloppend de melk erbij en kook tot een gladde, dikke saus.
+5. Roer van het vuur af de mosterd en 150 g kaas erdoor. Breng op smaak.
+6. Meng met de macaroni en schep in een ovenschaal.
+7. Meng broodkruim, olie en de rest van de kaas en strooi erover. Bak 20 minuten goudbruin.
+
+## Tips
+- Lekker met broccoliroosjes erdoor.
+- Is de saus te dik? Roer er een scheutje melk door.`
+},
+{
+  id: "kaasstengels", naam: "Kaasstengels van bladerdeeg", categorie: "hartig", emoji: "🥨",
+  tags: ["kaas","borrel","snack","bladerdeeg","snel","vegetarisch"],
+  beschrijving: "Krokante gedraaide stengels voor bij de soep of borrel.",
+  markdown: `# Kaasstengels van bladerdeeg
+
+**Tijd:** 30min · **Oven:** 200°C · **Porties:** 16 stengels
+
+## Ingrediënten
+- 8 plakjes bladerdeeg, ontdooid
+- 1 ei, losgeklopt
+- 120 g geraspte oude kaas
+- 1 tl paprikapoeder
+- 1 el sesamzaad
+
+## Bereiding
+1. Verwarm de oven voor op 200°C en bekleed een bakplaat met bakpapier.
+2. Bestrijk de plakjes met ei en bestrooi met paprikapoeder en kaas. Druk de kaas licht aan.
+3. Snijd elk plakje in 2 repen.
+4. Draai elke reep een paar keer rond en leg op de bakplaat.
+5. Bestrooi met sesamzaad en bak 12-15 minuten goudbruin.
+
+## Tips
+- Werk met koud deeg, dat draait makkelijker.
+- Op de dag zelf zijn ze het knapperigst.`
+},
+{
+  id: "quiche-broccoli-cheddar", naam: "Quiche met broccoli en cheddar", categorie: "hartig", emoji: "🥦",
+  tags: ["quiche","broccoli","kaas","groente","vegetarisch","avondeten"],
+  beschrijving: "Hartige taart met groente en smeuïge kaas.",
+  markdown: `# Quiche met broccoli en cheddar
+
+**Tijd:** 1u · **Oven:** 190°C · **Porties:** 6 punten
+
+## Ingrediënten
+- 6 plakjes hartig taartdeeg, ontdooid
+- 400 g broccoli, in kleine roosjes
+- 1 ui, in ringen
+- 1 el olijfolie
+- 4 eieren
+- 200 ml kookroom
+- 120 g geraspte cheddar
+- Zout, peper en nootmuskaat
+
+## Bereiding
+1. Verwarm de oven voor op 190°C en vet een taartvorm (26 cm) in.
+2. Kook de broccoli 3 minuten, giet af en laat goed uitdampen.
+3. Bak de ui 8 minuten zacht in de olie.
+4. Bekleed de vorm met het deeg en prik gaatjes in de bodem.
+5. Klop eieren, room, zout, peper en nootmuskaat los. Roer de helft van de kaas erdoor.
+6. Verdeel broccoli en ui over de bodem, giet het eimengsel erover en bestrooi met de rest van de kaas.
+7. Bak 35-40 minuten, tot het midden gestold is. Laat 10 minuten staan.
+
+## Tips
+- Strooi wat paneermeel op de bodem, dan blijft die droog.
+- Ook koud lekker in je lunchtrommel.`
+},
+{
+  id: "appel-kaneelmuffins", naam: "Appel-kaneelmuffins", categorie: "muffins", emoji: "🍎",
+  tags: ["muffins","appel","kaneel","herfst"],
+  beschrijving: "Zachte muffins met stukjes appel.",
+  markdown: `# Appel-kaneelmuffins
+
+**Tijd:** 40min · **Oven:** 180°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 250 g bloem
+- 2 tl bakpoeder
+- 2 tl kaneel
+- Snufje zout
+- 125 g lichtbruine basterdsuiker
+- 2 eieren
+- 150 ml melk
+- 100 g boter, gesmolten
+- 2 appels, geschild en in kleine blokjes
+- 1 el suiker met 1/2 tl kaneel voor bovenop
+
+## Bereiding
+1. Verwarm de oven voor op 180°C en zet 12 papieren vormpjes in een muffinblik.
+2. Meng bloem, bakpoeder, kaneel, zout en basterdsuiker.
+3. Klop eieren, melk en gesmolten boter los.
+4. Roer het natte mengsel kort door het droge en spatel de appel erdoor.
+5. Verdeel over de vormpjes en bestrooi met kaneelsuiker.
+6. Bak 20-25 minuten. Een prikker moet er schoon uit komen.
+
+## Tips
+- Niet te lang roeren, dan blijven ze luchtig.
+- Goudreinet of Elstar werkt het best.`
+},
+{
+  id: "hartige-muffins-feta", naam: "Hartige muffins met feta en tomaat", categorie: "muffins", emoji: "🍅",
+  tags: ["muffins","hartig","feta","tomaat","lunch","vegetarisch"],
+  beschrijving: "Handige hartige muffins voor lunch of picknick.",
+  markdown: `# Hartige muffins met feta en tomaat
+
+**Tijd:** 40min · **Oven:** 180°C · **Porties:** 12 muffins
+
+## Ingrediënten
+- 250 g bloem
+- 1 el bakpoeder
+- 1/2 tl zout
+- 1 tl gedroogde oregano
+- 2 eieren
+- 200 ml melk
+- 80 ml olijfolie
+- 150 g feta, verkruimeld
+- 80 g zongedroogde tomaatjes, in stukjes
+- 2 lente-uitjes, in ringetjes
+
+## Bereiding
+1. Verwarm de oven voor op 180°C en vet een muffinblik in.
+2. Meng bloem, bakpoeder, zout en oregano.
+3. Klop eieren, melk en olie los en roer kort door de bloem.
+4. Spatel feta, tomaat en lente-ui erdoor.
+5. Verdeel over het blik en bak 20-25 minuten goudbruin.
+6. Laat 5 minuten afkoelen voor je ze uit het blik haalt.
+
+## Tips
+- Feta is al zout, dus doe niet te veel zout in het beslag.
+- Je kunt ze goed invriezen.`
+},
+{
+  id: "broodpudding", naam: "Broodpudding met rozijnen", categorie: "dessert", emoji: "🍮",
+  tags: ["dessert","toetje","brood","restjes","rozijnen","kaneel"],
+  beschrijving: "Oud brood wordt een warm toetje.",
+  markdown: `# Broodpudding met rozijnen
+
+**Tijd:** 1u 10min · **Oven:** 170°C · **Porties:** 6 personen
+
+## Ingrediënten
+- 300 g oud witbrood of brioche, in blokjes
+- 75 g rozijnen
+- 3 eieren
+- 500 ml melk
+- 75 g suiker
+- 1 tl vanille-extract
+- 1 tl kaneel
+- 30 g boter, gesmolten
+- 1 el suiker voor bovenop
+
+## Bereiding
+1. Vet een ovenschaal in en verdeel brood en rozijnen erover.
+2. Klop eieren, melk, suiker, vanille en kaneel los en giet over het brood.
+3. Druk het brood onder en laat 20 minuten intrekken.
+4. Verwarm intussen de oven voor op 170°C.
+5. Druppel de boter erover en bestrooi met suiker.
+6. Bak 40-45 minuten, tot de bovenkant goudbruin en het midden gestold is.
+
+## Tips
+- Lekker met vanillesaus of een bolletje ijs.
+- Vervang de rozijnen door stukjes chocola als je dat liever hebt.`
+},
+{
+  id: "kruidnoten", naam: "Kruidnoten", categorie: "koekjes", emoji: "🍪",
+  tags: ["sinterklaas","speculaaskruiden","kruidnootjes","koekjes"],
+  beschrijving: "Knapperige kleine nootjes, niet alleen voor Sinterklaas.",
+  markdown: `# Kruidnoten
+
+**Tijd:** 45min + 1u koelen · **Oven:** 170°C · **Porties:** ongeveer 80 stuks
+
+## Ingrediënten
+- 250 g bloem
+- 1 1/2 tl bakpoeder
+- 125 g donkerbruine basterdsuiker
+- 1 el speculaaskruiden
+- Snufje zout
+- 125 g koude boter, in blokjes
+- 3 el melk
+
+## Bereiding
+1. Meng bloem, bakpoeder, basterdsuiker, kruiden en zout.
+2. Wrijf de boter erdoor tot kruimels en kneed met de melk tot een stevig deeg.
+3. Verpak het deeg en leg het 1 uur in de koelkast.
+4. Verwarm de oven voor op 170°C en bekleed een bakplaat met bakpapier.
+5. Rol balletjes van ongeveer 6 g, leg ze op de bakplaat en druk ze heel licht plat.
+6. Bak 15-18 minuten. Ze worden pas hard als ze afkoelen.
+
+## Tips
+- Doop ze in gesmolten chocola voor een extra feestelijke versie.
+- In een gesloten trommel blijven ze 2 weken goed.`
 }
 ];
