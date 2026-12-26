@@ -4193,7 +4193,7 @@ function toonBakkenOverOns() {
 
 (function startOlliebet() {
   const app = sessionStorage.getItem("olliebet-app");
-  if (app === "voetbal" || app === "boeken" || app === "bakken") kiesApp(app);
+  if (app === "bakken") kiesApp(app); // boeken en voetbal zijn verborgen
   else toonAppKeuze();
   toonChatbot();
 })();

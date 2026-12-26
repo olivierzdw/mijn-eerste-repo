@@ -24,11 +24,16 @@
       <h1>Welkom bij Olliebet</h1>
       <p>Zin om te bakken of te koken? Hier vind je meer dan 240 recepten zonder vlees, van appeltaart en stroopwafels tot paella. Weet je niet wat je wilt eten? Vraag het robotje rechtsonder.</p>
     </header>
-    <div class="app-tiles">
+    <div class="app-tiles app-tiles-solo">
+      <!-- BOEKEN-TEGEL — tijdelijk verborgen: elk boek kost geld van de API-key
+           en de betaalstap wordt alleen in de browser gecontroleerd.
+           Om terug te zetten: verwijder deze comment-wrapper, haal
+           app-tiles-solo hierboven weg en voeg "boeken" toe in startOlliebet.
       <button class="app-tile boeken" onclick="kiesApp('boeken')">
         <div class="app-tile-icoon">📖</div>
         <div class="app-tile-naam">AI Boekenschrijver</div>
       </button>
+      -->
       <button class="app-tile bakken" onclick="kiesApp('bakken')">
         <div class="app-tile-icoon">🍞</div>
         <div class="app-tile-naam">Bakken</div>
@@ -52,10 +57,6 @@
         <div>
           <h3>Een menu uit één land</h3>
           <p>De receptenhulp kiest een voorgerecht, hoofdgerecht en toetje uit Italië, Frankrijk, Spanje, Griekenland, Nederland, Engeland, Mexico, Indonesië of India.</p>
-        </div>
-        <div>
-          <h3>Je eigen boek</h3>
-          <p>Bedenk de hoofdpersonen en het onderwerp, en laat de AI Boekenschrijver er een verhaal van maken.</p>
         </div>
       </div>
     </section>
@@ -232,6 +233,6 @@
   </div>
 
   <script src="data/bakken-recepten.js?v=15"></script>
-  <script src="script.js?v=73"></script>
+  <script src="script.js?v=74"></script>
 </body>
 </html>
