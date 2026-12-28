@@ -4,14 +4,14 @@
       "positie": 1,
       "club": "Arsenal FC",
       "logo": "https://crests.football-data.org/57.png",
-      "gespeeld": 16,
-      "punten": 37,
+      "gespeeld": 17,
+      "punten": 38,
       "gewonnen": 11,
-      "gelijk": 4,
+      "gelijk": 5,
       "verloren": 1,
       "doelsaldo": 14,
-      "voor": 28,
-      "tegen": 14
+      "voor": 29,
+      "tegen": 15
     },
     {
       "positie": 2,
@@ -93,6 +93,19 @@
     },
     {
       "positie": 8,
+      "club": "Chelsea FC",
+      "logo": "https://crests.football-data.org/61.png",
+      "gespeeld": 17,
+      "punten": 26,
+      "gewonnen": 8,
+      "gelijk": 2,
+      "verloren": 7,
+      "doelsaldo": 3,
+      "voor": 33,
+      "tegen": 30
+    },
+    {
+      "positie": 9,
       "club": "Hull City AFC",
       "logo": "https://crests.football-data.org/322.png",
       "gespeeld": 17,
@@ -105,7 +118,7 @@
       "tegen": 17
     },
     {
-      "positie": 9,
+      "positie": 10,
       "club": "Newcastle United FC",
       "logo": "https://crests.football-data.org/67.png",
       "gespeeld": 17,
@@ -116,19 +129,6 @@
       "doelsaldo": 3,
       "voor": 26,
       "tegen": 23
-    },
-    {
-      "positie": 10,
-      "club": "Chelsea FC",
-      "logo": "https://crests.football-data.org/61.png",
-      "gespeeld": 16,
-      "punten": 23,
-      "gewonnen": 7,
-      "gelijk": 2,
-      "verloren": 7,
-      "doelsaldo": 1,
-      "voor": 30,
-      "tegen": 29
     },
     {
       "positie": 11,
@@ -160,14 +160,14 @@
       "positie": 13,
       "club": "Nottingham Forest FC",
       "logo": "https://crests.football-data.org/351.png",
-      "gespeeld": 16,
+      "gespeeld": 17,
       "punten": 18,
       "gewonnen": 4,
       "gelijk": 6,
-      "verloren": 6,
-      "doelsaldo": -4,
+      "verloren": 7,
+      "doelsaldo": -6,
       "voor": 17,
-      "tegen": 21
+      "tegen": 23
     },
     {
       "positie": 14,
@@ -199,17 +199,30 @@
       "positie": 16,
       "club": "Coventry City FC",
       "logo": "https://crests.football-data.org/1076.png",
-      "gespeeld": 16,
+      "gespeeld": 17,
       "punten": 16,
       "gewonnen": 5,
       "gelijk": 1,
-      "verloren": 10,
-      "doelsaldo": -17,
-      "voor": 17,
-      "tegen": 34
+      "verloren": 11,
+      "doelsaldo": -19,
+      "voor": 18,
+      "tegen": 37
     },
     {
       "positie": 17,
+      "club": "Manchester United FC",
+      "logo": "https://crests.football-data.org/66.png",
+      "gespeeld": 17,
+      "punten": 14,
+      "gewonnen": 3,
+      "gelijk": 5,
+      "verloren": 9,
+      "doelsaldo": -12,
+      "voor": 23,
+      "tegen": 35
+    },
+    {
+      "positie": 18,
       "club": "Fulham FC",
       "logo": "https://crests.football-data.org/63.png",
       "gespeeld": 17,
@@ -222,7 +235,20 @@
       "tegen": 27
     },
     {
-      "positie": 18,
+      "positie": 19,
+      "club": "Crystal Palace FC",
+      "logo": "https://crests.football-data.org/354.png",
+      "gespeeld": 17,
+      "punten": 13,
+      "gewonnen": 3,
+      "gelijk": 4,
+      "verloren": 10,
+      "doelsaldo": -16,
+      "voor": 23,
+      "tegen": 39
+    },
+    {
+      "positie": 20,
       "club": "Ipswich Town FC",
       "logo": "https://crests.football-data.org/349.png",
       "gespeeld": 17,
@@ -232,32 +258,6 @@
       "verloren": 10,
       "doelsaldo": -17,
       "voor": 18,
-      "tegen": 35
-    },
-    {
-      "positie": 19,
-      "club": "Crystal Palace FC",
-      "logo": "https://crests.football-data.org/354.png",
-      "gespeeld": 16,
-      "punten": 12,
-      "gewonnen": 3,
-      "gelijk": 3,
-      "verloren": 10,
-      "doelsaldo": -16,
-      "voor": 22,
-      "tegen": 38
-    },
-    {
-      "positie": 20,
-      "club": "Manchester United FC",
-      "logo": "https://crests.football-data.org/66.png",
-      "gespeeld": 16,
-      "punten": 11,
-      "gewonnen": 2,
-      "gelijk": 5,
-      "verloren": 9,
-      "doelsaldo": -14,
-      "voor": 21,
       "tegen": 35
     }
   ],
@@ -1181,7 +1181,7 @@
     {
       "positie": 13,
       "club": "Le Mans FC",
-      "logo": "https://crests.football-data.org/535.png",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
       "gespeeld": 14,
       "punten": 15,
       "gewonnen": 3,
@@ -1537,13 +1537,13 @@
       "positie": 4,
       "club": "CD Santa Clara",
       "logo": "https://crests.football-data.org/5530.png",
-      "gespeeld": 15,
-      "punten": 26,
-      "gewonnen": 7,
+      "gespeeld": 16,
+      "punten": 29,
+      "gewonnen": 8,
       "gelijk": 5,
       "verloren": 3,
-      "doelsaldo": 8,
-      "voor": 21,
+      "doelsaldo": 12,
+      "voor": 25,
       "tegen": 13
     },
     {
@@ -1667,14 +1667,14 @@
       "positie": 14,
       "club": "CF Estrela da Amadora",
       "logo": "https://crests.football-data.org/9136.png",
-      "gespeeld": 15,
+      "gespeeld": 16,
       "punten": 15,
       "gewonnen": 3,
       "gelijk": 6,
-      "verloren": 6,
-      "doelsaldo": -5,
+      "verloren": 7,
+      "doelsaldo": -9,
       "voor": 22,
-      "tegen": 27
+      "tegen": 31
     },
     {
       "positie": 15,
