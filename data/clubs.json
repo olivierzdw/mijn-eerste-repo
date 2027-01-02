@@ -208,14 +208,6 @@
     "competitieNaam": "Bundesliga"
   },
   {
-    "id": 1770,
-    "naam": "Botafogo FR",
-    "logo": "https://crests.football-data.org/1770.png",
-    "land": "Brazil",
-    "competitie": "BSA",
-    "competitieNaam": "Brasileirão"
-  },
-  {
     "id": 402,
     "naam": "Brentford FC",
     "logo": "https://crests.football-data.org/402.png",
@@ -344,14 +336,6 @@
     "competitieNaam": "Primeira Liga"
   },
   {
-    "id": 1772,
-    "naam": "Chapecoense AF",
-    "logo": "https://crests.football-data.org/1772_large.png",
-    "land": "Brazil",
-    "competitie": "BSA",
-    "competitieNaam": "Brasileirão"
-  },
-  {
     "id": 348,
     "naam": "Charlton Athletic FC",
     "logo": "https://crests.football-data.org/348.png",
@@ -382,14 +366,6 @@
     "land": "Belgium",
     "competitie": "CL",
     "competitieNaam": "Champions League"
-  },
-  {
-    "id": 4287,
-    "naam": "Clube do Remo",
-    "logo": "https://crests.football-data.org/4287.png",
-    "land": "Brazil",
-    "competitie": "BSA",
-    "competitieNaam": "Brasileirão"
   },
   {
     "id": 7397,
@@ -451,6 +427,14 @@
     "id": 1777,
     "naam": "EC Bahia",
     "logo": "https://crests.football-data.org/1777.png",
+    "land": "Brazil",
+    "competitie": "BSA",
+    "competitieNaam": "Brasileirão"
+  },
+  {
+    "id": 4245,
+    "naam": "EC Juventude",
+    "logo": "https://crests.football-data.org/4245_large.png",
     "land": "Brazil",
     "competitie": "BSA",
     "competitieNaam": "Brasileirão"
@@ -640,6 +624,14 @@
     "competitieNaam": "Brasileirão"
   },
   {
+    "id": 3984,
+    "naam": "Fortaleza EC",
+    "logo": "https://crests.football-data.org/3984.png",
+    "land": "Brazil",
+    "competitie": "BSA",
+    "competitieNaam": "Brasileirão"
+  },
+  {
     "id": 1920,
     "naam": "Fortuna Sittard",
     "logo": "https://crests.football-data.org/1920.png",
@@ -715,6 +707,14 @@
     "id": 1767,
     "naam": "Grêmio FBPA",
     "logo": "https://crests.football-data.org/1767.png",
+    "land": "Brazil",
+    "competitie": "BSA",
+    "competitieNaam": "Brasileirão"
+  },
+  {
+    "id": 4358,
+    "naam": "Grêmio Novorizontino",
+    "logo": "https://crests.football-data.org/4358.png",
     "land": "Brazil",
     "competitie": "BSA",
     "competitieNaam": "Brasileirão"
@@ -1144,14 +1144,6 @@
     "competitieNaam": "Eredivisie"
   },
   {
-    "id": 6684,
-    "naam": "SC Internacional",
-    "logo": "https://crests.football-data.org/6684.png",
-    "land": "Brazil",
-    "competitie": "BSA",
-    "competitieNaam": "Brasileirão"
-  },
-  {
     "id": 29,
     "naam": "SC Paderborn 07",
     "logo": "https://crests.football-data.org/29.png",
@@ -1422,6 +1414,14 @@
     "land": "Norway",
     "competitie": "CL",
     "competitieNaam": "Champions League"
+  },
+  {
+    "id": 4000,
+    "naam": "Vila Nova FC",
+    "logo": "https://crests.football-data.org/4000.png",
+    "land": "Brazil",
+    "competitie": "BSA",
+    "competitieNaam": "Brasileirão"
   },
   {
     "id": 94,
